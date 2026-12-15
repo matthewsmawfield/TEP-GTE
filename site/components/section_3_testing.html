@@ -15,7 +15,7 @@
 </p>
 
 <p>
-    The correlation length in raw data (λ ≈ 700–1,100 km) is shorter than in precise products (λ ≈ 4,000 km), consistent with ionospheric noise masking the long-range structure. When ionospheric effects are removed (Ionofree mode), the raw correlation length increases, supporting a "Ladder of Precision" where the signal scale converges toward the CODE benchmark as noise is mitigated. Orbital velocity coupling is detected at r = −0.763 (nominal 5.4σ; ≈3.0σ autocorrelation-corrected in Paper 3) in multi-GNSS mode, and the directional scan recovers RA = 8°, Dec = +5° under the corrected orbital-velocity convention — ~160° from the CMB apex as an arrow, ~20° from the dipole axis, and ~4° from the aphelion velocity tangent — consistent with the 25-year analysis. The signal therefore exists in the fundamental observables and is difficult to attribute solely to tested processing artifacts.
+    The correlation length in raw data (λ ≈ 700–1,100 km) is shorter than in precise products (λ ≈ 4,000 km), consistent with ionospheric noise masking the long-range structure. When ionospheric effects are removed (Ionofree mode), the raw correlation length increases, supporting a "Ladder of Precision" where the signal scale converges toward the CODE benchmark as noise is mitigated. Orbital velocity coupling is detected at r = −0.763 (nominal 5.4σ; ≈2.8σ autocorrelation-corrected in Paper 3) in multi-GNSS mode, and the directional scan recovers RA = 8°, Dec = +5° under the corrected orbital-velocity convention — ~160° from the CMB apex as an arrow, ~20° from the dipole axis, and ~4° from the aphelion velocity tangent — consistent with the 25-year analysis. The signal therefore exists in the fundamental observables and is difficult to attribute solely to tested processing artifacts.
 </p>
 
 <h2>3.2 Ionospheric Hypothesis</h2>
@@ -59,7 +59,7 @@
 </p>
 
 <p>
-    The data reveal clear coupling to multiple geophysical cycles. The 18.6-year lunar nutation shows R² = 0.641 &plusmn; 0.10 (p = 0.010, F-test with N = 12 phase bins; permutation test p = 0.0016, N = 100,000; 1.36 complete cycles observed — cycle-limited: each phase bin carries at most two independent cycle realizations). The semiannual coherence component shows R² = 0.904 (p = 2.7 &times; 10<sup>−5</sup>, F-test; permutation p = 2.7 &times; 10<sup>−4</sup>; AR(1) red-noise surrogate p = 2 &times; 10<sup>−5</sup>, N = 100,000; over 50 complete cycles; apsidal-locked, compatible with nutation term or orbital second harmonic). The Chandler wobble (433 days) shows R² = 0.096 with phase stability of 0.72 across more than 21 cycles. Core signatures—correlation length, anisotropy, and orbital coupling—remain consistent across the full 25-year span. The signal is therefore temporally stable across multiple geophysical cycles. Surrogate validation confirms that the nutation p-values are not inflated by treating the 165 million station-pair observations as independent: the F-test uses N = 12 phase bins (not N = 165 million), and non-parametric permutation and AR(1) red-noise surrogate tests confirm the significance without Gaussian or independence assumptions.
+    The data reveal coupling to multiple geophysical cycles. The 18.6-year lunar nutation shows preliminary R² = 0.6523 in exact circular-mean phase coordinates (0.5920 pair-weighted; F-test p = 0.0086 with N = 12 phase bins; 100,000-shuffle permutation p = 0.0014). Only 1.36 cycles are observed, so each phase bin carries at most two independent cycle realizations and fuller red-noise validation remains necessary. The physical semiannual component at 182.625 days shows R² = 0.9261 (0.9253 pair-weighted; F-test p = 8.1×10<sup>−6</sup>; 100,000-shuffle permutation p = 0.00013) over 50 complete cycles. On identical unfiltered data, the 175.7-day GPS draconitic/2 control gives R² = 0.3593 and permutation p = 0.133; the physical period is favoured by 8.74× in daily forced-sinusoid variance and 8.75× in weighted Lomb–Scargle power. The Chandler wobble (433 days) shows R² = 0.096 with phase stability of 0.72 across more than 21 cycles. Core signatures—correlation length, anisotropy, and orbital coupling—remain consistent across the full 25-year span. The phase-bin tests do not treat the 165 million station-pair observations as independent; the semiannual same-data period control separately discriminates the physical period from the GPS draconitic harmonic.
 </p>
 
 <h2>3.6 Most Plausible Remaining Conventional Explanation</h2>
@@ -93,9 +93,9 @@
 
 <h2>3.7 SLR Check: Optical Sensitivity and Sampling Controls</h2>
 <p>Satellite Laser Ranging (SLR) supplies an optical test through passive retroreflectors and an orbit-determination chain that consumes no GNSS products. Under conformal null-cone invariance the ground event timer reads the clock-amplitude channel. This instrument and product independence makes SLR a useful test pathway; a common physical signal must still be established at adequate sensitivity.</p>
-<p>Paper 8 analyses 11 years (2015–2025) under sampling-matched controls. The observed 10–500 µHz spectral ratio of 14.12 is reproduced by white noise passed through the same sparse-sampling and resampling pipeline (13.97; Fisher-combined p = 0.199). A real-epoch Lomb–Scargle estimator gives 1.04 against a white-noise null of 1.05. The earlier spectral concentration therefore supplies no optical detection. The clock-amplitude channel is bounded at approximately δA ≲ 2×10<sup>−8</sup>; the roughly 5 mm excursion from the surface-depth benchmark remains below the residual floor.</p>
-<p>The nominal same-satellite inter-station result (Fisher p = 0.0025) shares an orbit-model common mode. Different-satellite pairings yield a candidate anticorrelation in the 5,000–7,500 km bin (mean r = −0.23; label-swap p = 0.046; station-clustered 95% interval [−0.43, −0.06]). It appears in only one of nine threshold/bin-width configurations, weakens to −0.054 with at least five shared bins, and changes sign across years. It is retained as an exploratory tail event. The daily-aggregation diagnostic also reverses sign between orbit solutions.</p>
-<p>The present SLR contribution is a sampling-artifact correction, an optical sensitivity bound and a defined route to an independent instrument test. It establishes neither achromatic replication of the GNSS signal nor its absence at the smaller benchmark amplitude. A stronger cross-instrument inference requires stable inter-station recovery and a demonstrated signal-amplitude transfer.</p>
+<p>Paper 8 analyses 11 years (2015–2025; 1,493,694 deduplicated observations, 1,473,119 below 0.5 m, 98.62%) under sampling-matched controls. On the cleaned two-way reduction, the 10–500 µHz spectral ratio is 10.12 (vs. 4.35 sampling-matched white null) and the real-epoch Lomb–Scargle ratio is 3.03 (vs. 1.05 white null), confirming low-frequency power above white noise while sitting below every conventional red-noise family (AR(1): 5.04; flicker: 10.21; matched power law: 9.55). The spectral channel therefore supplies an optical bound rather than a detection: the clock-amplitude channel is bounded at δA &lt; 1.82×10<sup>−8</sup>, while the roughly 5 mm excursion from the surface-depth benchmark remains below the ~103 mm residual floor.</p>
+<p>Inter-station pass-correlation analysis under 15-minute contemporaneous binning separates shared-orbit and cross-satellite channels. Same-satellite pairs ($N=593$) decay from $\bar r=+0.413$ at 0–500 km to $-0.069$ at 7,500–10,000 km. Cross-satellite pairings ($N=830$), which remove the shared-orbit common mode by construction, remain positive in all five bins below 5,000 km ($+0.041$ to $+0.082$) and turn over beyond $R_T(M_\oplus)\approx4{,}146$ km ($+0.007$, $-0.016$, $-0.019$; label-swap $z=-2.40,-4.87,-2.77$, combined $z=-5.80$). The time-dependent two-branch real-epoch replay (Paper 8, Step 3.5) reproduces the observed cross-satellite sign pattern bin for bin at fixed SNR, with eight-bin RMSE $0.0399$. Its frozen gate requires two negative far bins in that arm, while the measured signs are positive then negative, so the registered status is <code>PARTIAL</code>. The corrected replay includes weekly station range-bias estimation. The superseded decade-static replay had fixed-SNR RMSE $0.0419$.</p>
+<p>The SLR contribution therefore combines a monopole spectral sensitivity bound ($\delta A \lt 1.82\times 10^{-8}$) with a hardware-independent empirical cross-satellite turnover and conditional real-epoch morphology agreement. The replay is not an independent detection proof or physical-amplitude derivation: its field spectrum and normalization are model inputs, standard ILRS observation weights are not refitted, and no ILRS precision-orbit-determination solution is rerun. Full-POD attribution between the optical-path and ground-timer channels remains open.</p>
 
 <h2>3.8 Why the Signal Was Not Previously Identified</h2>
 
@@ -208,7 +208,7 @@
         <tr>
             <td></td>
             <td>Orbital velocity coupling</td>
-            <td>r = −0.888, 3.65σ (autocorr.-corrected)</td>
+            <td>r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051)</td>
             <td>Phase-stable over 25 years; multi-constellation</td>
         </tr>
         <tr>
@@ -220,20 +220,20 @@
         <tr>
             <td></td>
             <td>Semiannual coherence component</td>
-            <td>R² = 0.904, p = 2.7 &times; 10<sup>−5</sup> (F-test)</td>
-            <td>50+ complete cycles; apsidal-locked (nutation/orbital harmonic)</td>
+            <td>R² = 0.9261 at 182.625 d, F-test p = 8.1×10<sup>−6</sup>; permutation p = 0.00013</td>
+            <td>50+ cycles; same-data 175.7 d control R² = 0.3593, p = 0.133</td>
         </tr>
         <tr>
             <td></td>
             <td>Planetary event catalogue (bounded channel)</td>
-            <td>56/156 events ≥2σ (descriptive); opposition subset null-validated 5.5×; continuous r = +0.116, p = 0.012</td>
+            <td>56/156 events ≥2σ (descriptive); 47 eligible oppositions null under estimator- and season-matched controls (1.07×, p = 0.43; same-DOY p = 0.69); continuous r = +0.116, p = 0.012</td>
             <td>GM/r² and GM/r³ scaling null bounds unmodelled transient perturbations; catalogue excess reproduced by calendar position (Paper 3)</td>
         </tr>
         <tr>
             <td></td>
             <td>18.6-year lunar nutation</td>
-            <td>R² = 0.641 &plusmn; 0.10, p = 0.010 (surrogate-validated)</td>
-            <td>1.36 complete cycles; cycle-limited, longer baseline needed</td>
+            <td>R² = 0.6523 exact-phase (0.5920 pair-weighted), F-test p = 0.0086; permutation p = 0.0014</td>
+            <td>Preliminary: 1.36 cycles; longer baseline and fuller red-noise validation needed</td>
         </tr>
         <tr>
             <td></td>
@@ -244,7 +244,7 @@
         <tr>
             <td><strong>Tier C</strong><br>(Optical-domain consistency check)</td>
             <td>SLR spectral bound; exploratory correlations</td>
-            <td>14.12 observed versus 13.97 sampling-matched white null</td>
+            <td>10.12 stitched / 3.03 Lomb–Scargle vs. white null (4.35 / 1.05), bounded below red-noise families; δA &lt; 1.82×10<sup>−8</sup></td>
             <td>Instrument-orthogonal; passive retroreflectors; same conformal clock channel</td>
         </tr>
     </tbody>

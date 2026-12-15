@@ -64,10 +64,10 @@
     This metric is invariant under common-mode amplitude rescaling because it depends only on relative phases, not absolute amplitudes. The datum constraint removes A<sub>k=0</sub> (amplitude information) but preserves the phase structure encoded in the k ≠ 0 components.
 </p>
 
-<h2>B.5 Exponential Correlation Function</h2>
+<h2>B.5 Effective Correlation Kernel</h2>
 
 <p>
-    The exponential decay C(r) ∝ exp(−r/λ) reflects the two-point correlation function of the underlying φ field:
+    The two-point correlation function of the underlying φ field decays with distance on the saturation scale. The exact terrestrial covariance is the Yukawa/Green-function shell convolution derived in TEP-UCD Step 14 and exported as a numerical kernel (<code>step_14b_theory_covariance_kernel.json</code>); the exponential form
 </p>
 
 <div class="equation">
@@ -75,7 +75,7 @@
 </div>
 
 <p>
-    where λ = R<sub>T</sub>(M<sub>⊕</sub>) is the geometric saturation radius (§4.4.2); under the mass-completion interpretation this would correspond to the Compton wavelength λ = ℏ/(m<sub>φ</sub>c). This correlation function has nonzero spatial gradients (k ≠ 0 in Fourier space) and therefore survives network adjustment, which only removes the k = 0 component.
+    is the effective one-scale surrogate, with λ = R<sub>T</sub>(M<sub>⊕</sub>) the geometric saturation radius (§4.4.2); under the mass-completion interpretation this would correspond to the Compton wavelength λ = ℏ/(m<sub>φ</sub>c). The surrogate fixes the scale but not the shape: fitted to the derived surface kernel it reaches only R² = 0.9269, and the derived kernel family-classifies as Matérn/Gaussian rather than exponential under the pipeline's own AIC rule. This correlation function has nonzero spatial gradients (k ≠ 0 in Fourier space) and therefore survives network adjustment, which only removes the k = 0 component.
 </p>
 
 <h2>B.6 Tidal vs. TEP Signal Discrimination</h2>
@@ -93,7 +93,7 @@
 </p>
 
 <p>
-    The TEP correlation is a distance-dependent phase coherence:
+    The TEP correlation is a distance-dependent phase coherence, written in the effective-surrogate form:
 </p>
 
 <div class="equation">
@@ -101,5 +101,5 @@
 </div>
 
 <p>
-    This functional form is not decomposable into the standard tidal spherical harmonic basis. The processing removes what it models (tidal harmonics) but preserves what it does not model (exponential distance correlations in phase space).
+    (the derived shell-convolution kernel of §B.5 is the exact shape; the exponential is the historical search template). This functional form is not decomposable into the standard tidal spherical harmonic basis. The processing removes what it models (tidal harmonics) but preserves what it does not model (distance-decaying correlations in phase space).
 </p>

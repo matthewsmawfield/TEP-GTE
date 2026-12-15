@@ -1,0 +1,242 @@
+{
+  "generated_utc": "2026-12-08T08:52:31.527225+00:00",
+  "purpose": "Verified SHA-256 and commit-pinned traceability manifest for TEP-GTE (Paper 5) headline claims",
+  "artifacts": [
+    {
+      "claim": "Multi-center correlation length (Paper 1 CODE/IGS/ESA R^2=0.92-0.97)",
+      "paper": "Paper 1 (TEP-GNSS)",
+      "repo": "TEP-GNSS",
+      "source_repo_commit": "d424c3e51016a876026246fb843bf44d1d4e2375",
+      "source_path": "TEP-GNSS/results/outputs/step_2_0_correlation_analysis_summary.json",
+      "synthesis_link": "results/paper_1_TEP-GNSS/step_2_0_correlation_analysis_summary.json",
+      "size_bytes": 14670,
+      "sha256": "e1d5abb7113dd86ca8165d09e9c3ffbdfc88f98ede44000435f0785f8b48fd48",
+      "verified_top_level_keys": [
+        "code",
+        "igs_combined",
+        "esa_final"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Corrected same-kernel cross-center meta-analysis (Paper 1)",
+      "paper": "Paper 1 (TEP-GNSS)",
+      "repo": "TEP-GNSS",
+      "source_repo_commit": "d424c3e51016a876026246fb843bf44d1d4e2375",
+      "source_path": "TEP-GNSS/results/outputs/meta_analysis_comprehensive_corrected.json",
+      "synthesis_link": "results/paper_1_TEP-GNSS/meta_analysis_comprehensive_corrected.json",
+      "size_bytes": 5010,
+      "sha256": "a4a0080337a717e3db1a64f1f5538d4f8b8d08677d91b24364637cf5e6844be8",
+      "verified_top_level_keys": [
+        "same_kernel_exponential_combination",
+        "center_level_results"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "25-year CODE long-span headline correlation length (Paper 2)",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/step_2_0_correlation_analysis_summary.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/step_2_0_correlation_analysis_summary.json",
+      "size_bytes": 4887,
+      "sha256": "d5e2490f153cc53499da1b9fb5fab642b4501236672c41fcf30db0803581660d",
+      "verified_top_level_keys": [
+        "code"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "25-year EW/NS spatial anisotropy (2.16 +/- 0.23) and orbital velocity coupling (r=-0.888, 3.65 sigma)",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/step_2_2_geospatial_temporal_analysis_code.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/step_2_2_geospatial_temporal_analysis_code.json",
+      "size_bytes": 38985076,
+      "sha256": "5fb28b06a856b3764012753ad42f7437f9931044a38859ec75e9e416faf533cc",
+      "verified_top_level_keys": [
+        "enhanced_anisotropy_analysis",
+        "temporal_orbital_tracking"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Exploratory annual-phase direction scan (RA=6, Dec=+4, r=0.7465; LEE-calibrated surrogates; physical 369.82 km/s CMB template)",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/step_2_5_dual_motion_geometry.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/step_2_5_dual_motion_geometry.json",
+      "size_bytes": 5807223,
+      "sha256": "531f18c3d466369b406e7aaad43d7cbe88ab23f5b4207fba8ea1c42a9ae344ef",
+      "verified_top_level_keys": [
+        "galactic_vector_search",
+        "permutation_test",
+        "model_comparison",
+        "background_comparison"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Estimator- and season-matched outer-planet opposition null controls (47 eligible oppositions, 2000-2024)",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/step_2_6_validation_tests_code.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/step_2_6_validation_tests_code.json",
+      "size_bytes": 100605,
+      "sha256": "90ec575bcc081f806976ef8f6b8745f77d9e9670690a3eb5ca75c7709a3eadbc",
+      "verified_top_level_keys": [
+        "analysis_center",
+        "timestamp",
+        "tests_run",
+        "tidal_scaling",
+        "null_event_control",
+        "summary"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Velocity-tracking vs calendar-phase discriminator and hemispheric/direction uniqueness audit",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/code_longspan/step_2_10_velocity_calendar_discriminator.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/step_2_10_velocity_calendar_discriminator.json",
+      "size_bytes": 25917,
+      "sha256": "bd8cbe49a746f92befbf73fee875d155c2de3bbd736bff63dee48ba57155ef5a",
+      "verified_top_level_keys": [
+        "buckets",
+        "global_frame_uniqueness_audit",
+        "hemispheric_consistency_audit"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "18.6-year and semiannual nutation harmonic surrogate validation",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/nutation_surrogate_validation.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/nutation_surrogate_validation.json",
+      "size_bytes": 2583,
+      "sha256": "6396fcdc512f78e8bc2635fdbadbed100b3f60f03310e8472def1ab974c2e9e5",
+      "verified_top_level_keys": [
+        "analysis",
+        "description",
+        "date",
+        "methods",
+        "results",
+        "notes"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Dependence-aware event and cycle-count pricing (Paper 2 Step 2.9)",
+      "paper": "Paper 2 (TEP-GNSS-II)",
+      "repo": "TEP-GNSS-II",
+      "source_repo_commit": "79cf3a235bb8c4c8581c361260b4dca30ef3edff",
+      "source_path": "TEP-GNSS-II/results/outputs/step_2_9_dependence_pricing.json",
+      "synthesis_link": "results/paper_2_TEP-GNSS-II/step_2_9_dependence_pricing.json",
+      "size_bytes": 3174,
+      "sha256": "8d21a167e08307b11f03efa17b9870c99324dac2dcd6a46903fd74f1a91e01cb",
+      "verified_top_level_keys": [
+        "step",
+        "name",
+        "timestamp",
+        "planetary_event_dependence",
+        "nutation_cycle_pricing",
+        "success"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Raw RINEX SPP control tests across 72 metric combinations (Paper 3)",
+      "paper": "Paper 3 (TEP-GNSS-RINEX)",
+      "repo": "TEP-GNSS-RINEX",
+      "source_repo_commit": "f15df216dc9d3f7dc0b7a8708f02f6ae6953e010",
+      "source_path": "TEP-GNSS-RINEX/results/outputs/step_2_1_control_tests_summary.json",
+      "synthesis_link": "results/paper_3_TEP-GNSS-RINEX/step_2_1_control_tests_summary.json",
+      "size_bytes": 357150,
+      "sha256": "a4c7fc02308c431ff43fc66c40fc1456c4895fae60df3fdf340c9bc6358d0fbf",
+      "verified_top_level_keys": [
+        "step",
+        "name",
+        "timestamp",
+        "filters_tested",
+        "modes_tested",
+        "results_by_filter"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Raw RINEX elevation-dependent consistency summary (Paper 3)",
+      "paper": "Paper 3 (TEP-GNSS-RINEX)",
+      "repo": "TEP-GNSS-RINEX",
+      "source_repo_commit": "f15df216dc9d3f7dc0b7a8708f02f6ae6953e010",
+      "source_path": "TEP-GNSS-RINEX/results/outputs/step_2_1_elevation_analysis_summary.json",
+      "synthesis_link": "results/paper_3_TEP-GNSS-RINEX/step_2_1_elevation_analysis_summary.json",
+      "size_bytes": 527602,
+      "sha256": "f6a1455572ecb7aef5c143be577ab4b7c25c1f0c8eecbb2530b27ec2c53a344a",
+      "verified_top_level_keys": [
+        "step",
+        "name",
+        "timestamp",
+        "filters_tested",
+        "modes_tested",
+        "results_by_filter"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Passive optical SLR spectral-concentration null control and sensitivity bound (Paper 8)",
+      "paper": "Paper 8 (TEP-SLR)",
+      "repo": "TEP-SLR",
+      "source_repo_commit": "e47b8246a05bd27ab4f1b9c95cb41c4172b16f57",
+      "source_path": "TEP-SLR/results/outputs/step_2_3_mwpc_analysis.json",
+      "synthesis_link": "results/paper_8_TEP-SLR/step_2_3_mwpc_analysis.json",
+      "size_bytes": 1915005,
+      "sha256": "90c9cf24140dc1cc732a5e2203f3c2c9b8759a7ccc0632cf27fa5979fc3fdc91",
+      "verified_top_level_keys": [
+        "analysis_timestamp",
+        "input_file",
+        "methodology",
+        "tep_parameters",
+        "run_parameters",
+        "data_summary",
+        "pass_correlations",
+        "interstation_irregular_phase_by_satellite"
+      ],
+      "status": "authoritative"
+    },
+    {
+      "claim": "Derived Yukawa/Green terrestrial covariance theory kernel (TEP-UCD Step 14b)",
+      "paper": "TEP-UCD",
+      "repo": "TEP-UCD",
+      "source_repo_commit": "0bcf7502f83df74bde8e00f4d454a23a3745f3c7",
+      "source_path": "TEP-UCD/results/outputs/step_14b_theory_covariance_kernel.json",
+      "synthesis_link": "results/theory_kernel/step_14b_theory_covariance_kernel.json",
+      "size_bytes": 12018,
+      "sha256": "c0a396f6f9970148c06bda652874cd8de79ce80fcd2b2b9319b575d49c987a53",
+      "verified_top_level_keys": [
+        "step",
+        "purpose",
+        "provenance",
+        "constants",
+        "kernels",
+        "family_classification",
+        "usage_note"
+      ],
+      "status": "authoritative"
+    }
+  ],
+  "deprecated_artifacts": [
+    {
+      "synthesis_link": "results/paper_1_TEP-GNSS/meta_analysis_comprehensive.json",
+      "present": true,
+      "reason": "Deprecated three-study curve-amplitude pooling artifact (superseded by meta_analysis_comprehensive_corrected.json); does NOT contain orbital-velocity, directional-scan, or EW/NS anisotropy analyses."
+    }
+  ]
+}

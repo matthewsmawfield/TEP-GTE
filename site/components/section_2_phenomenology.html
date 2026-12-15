@@ -31,7 +31,7 @@
 <h2>2.1 Spatial Correlation Structure</h2>
 
 <p>
-    Clock frequency residuals exhibit systematic spatial structure that persists after removal of all modeled relativistic effects. The phase coherence between station pairs decays exponentially with geodesic distance according to:
+    Clock frequency residuals exhibit systematic spatial structure that persists after removal of all modeled relativistic effects. The phase coherence between station pairs decays with geodesic distance and is well described by the effective one-scale kernel introduced as the pre-analysis search template:
 </p>
 
 <div class="equation">
@@ -39,7 +39,7 @@
 </div>
 
 <p>
-    where r denotes the inter-station distance, λ<sub>T</sub> the Temporal Topology correlation length, A the amplitude, and C<sub>0</sub> the baseline offset. Fits to distance-binned means across approximately 28 bins achieve R² = 0.920–0.970 across all three analysis centers.
+    where r denotes the inter-station distance, λ<sub>T</sub> the Temporal Topology correlation length, A the amplitude, and C<sub>0</sub> the baseline offset. Fits to distance-binned means across approximately 28 bins achieve R² = 0.920–0.970 across all three analysis centers. The exact exponential is the historical search template, not the derived shape: the corpus's terrestrial covariance (TEP-UCD Step 14) is computed as a Yukawa/Green-function convolution over interior scalar shells, which an exponential fits only imperfectly (surface-kernel fit R² = 0.9269) and whose exact shape lies in the Matérn/Gaussian family — on the exported theory kernel the Gaussian family beats the exponential surrogate by the same AIC rule the data analyses use (§4, Table 5). The correlation length λ<sub>T</sub> is therefore an effective scale of a non-exponential kernel, and kernel-shape comparisons are scored against the derived family rather than the surrogate (Appendix B.5).
 </p>
 
 <p>
@@ -47,7 +47,7 @@
 </p>
 
 <p>
-    The primary result from the CODE 25-year analysis is a Temporal Topology correlation length of λ<sub>T</sub> = 4,201 ± 1,967 km. Cross-center validation on the 2023–2025 multi-center sample (exponential fits to binned phase-alignment means) yields: CODE λ<sub>T</sub> = 4,549 km (95% CI: 1,198–5,918 km); IGS λ<sub>T</sub> = 3,764 km (95% CI: 3,197–4,871 km); ESA λ<sub>T</sub> = 3,330 km (95% CI: 2,532–3,984 km). The 25-year CODE long-span headline is a separate estimand from these center-specific exponential fits. The coefficient of variation across the three center fits is ~13%, indicating consistency across software-diverse processing chains and substantially reducing the likelihood of a CODE-specific implementation artifact (shared IGS network/datum systematics remain live alternatives).
+    The primary spatial-scale result from the CODE 25-year analysis is the cross-sector mean and directional dispersion λ<sub>T</sub> = 4,201 ± 1,967 km, taken over the eight azimuthal-sector exponential fits — an anisotropy measure across directions, not a 1σ measurement uncertainty on a single isotropic scale. The direct azimuth-averaged exponential fit gives λ = 3,210 ± 389 km; the two estimands answer different questions (sector-to-sector spread versus pooled scale), and a naive inverse-variance reweighting of the sector fits (2,784 ± 288 km) is reported only as a diagnostic because the sectors share stations and observing days, so their fit errors are not independent. Cross-center validation on the 2023–2025 multi-center sample (exponential fits to binned phase-alignment means) yields: CODE λ<sub>T</sub> = 4,549 km (95% CI: 1,198–5,918 km); IGS λ<sub>T</sub> = 3,764 km (95% CI: 3,197–4,871 km); ESA λ<sub>T</sub> = 3,330 km (95% CI: 2,532–3,984 km). The 25-year CODE long-span headline is a separate estimand from these center-specific exponential fits. The coefficient of variation across the three center fits is ~13%, indicating consistency across software-diverse processing chains and substantially reducing the likelihood of a CODE-specific implementation artifact (shared IGS network/datum systematics remain live alternatives).
 </p>
 
 <h2>2.2 Timing Signatures and Cross-Domain Checks</h2>
@@ -85,27 +85,27 @@
         <tr>
             <td>Orbital Velocity Coupling</td>
             <td>r = −0.888</td>
-            <td>3.65σ (autocorr.-corrected); surrogate p $\lt$ 2×10⁻⁷ (resolution bound)</td>
+            <td>non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ (3.37–4.38σ); boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ (3.72σ), MC p<sub>2s</sub> = 1.5×10⁻⁵ (4.33σ); residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ (3.99σ); conditional FFT dir. 0.080 / IAAFT 0.051; Southern exact shift p = 0.0294</td>
         </tr>
         <tr>
             <td>Annual-Phase Direction Recovery</td>
-            <td>RA = 6°, Dec = +4°; ~6° from Earth's aphelion velocity tangent</td>
-            <td>Directional-rank permutation p $\lt$ 10⁻⁵; CMB apex anti-phase; Solar Apex null; no global full-sky-search surrogate reported</td>
+            <td>RA = 6°, Dec = +4° (r = +0.7465); ~6° from Earth's aphelion velocity tangent (fixed r = +0.7377)</td>
+            <td>Descriptive geometric phase specificity on the folded 34-bin curve (top 26/65,341 directions); full-sky LEE FFT surrogate p = 0.88; physical 369.82 km/s CMB template r = −0.257; Solar Apex null (r = +0.006)</td>
         </tr>
         <tr>
-            <td>Optical-Domain Sensitivity Bound</td>
-            <td>Microwave-to-optical product chains (GNSS/SLR)</td>
-            <td>Sampling-matched spectral null; exploratory inter-station candidate. Independent hardware and orbit provenance; physical corroboration remains pending (Paper 8)</td>
+            <td>Optical-Domain Consistency Test</td>
+            <td>Passive ILRS ranging (Paper 8): spectral bound $\delta A \lt 1.82\times 10^{-8}$; cross-satellite $+0.041$ to $+0.082$ below 5,000 km, turning over to $+0.007$, $-0.016$, $-0.019$ at longer baselines (combined label-swap $z=-5.80$)</td>
+            <td>Independent hardware and orbit provenance. The time-dependent two-branch real-epoch replay (Paper 8, Step 3.5) reproduces the observed cross-satellite sign pattern bin for bin at fixed SNR, with eight-bin RMSE $0.0399$. Its frozen gate requires two negative far bins in that arm, while the measured signs are positive then negative, so the registered status is <code>PARTIAL</code>.</td>
         </tr>
         <tr>
-            <td>Planetary Alignment Coupling</td>
-            <td>40-event opposition subset: 5.5× over random dates (p $\lt$ 10<sup>−17</sup>); continuous r = +0.116 (p = 0.012)</td>
-            <td>Opposition subset null-validated; GM/r² and GM/r³ scaling null bounds transient Newtonian impulses; broader 156-event free-centre scan (56/156 ≥2σ) descriptive of seasonal-curve sampling (Paper 3)</td>
+            <td>Planetary Alignment Control</td>
+            <td>47 eligible oppositions (2000–2024): matched ±15-day contrast 1.07× (p = 0.43), same-DOY twins p = 0.69; continuous r = +0.116 (p = 0.012)</td>
+            <td>Estimator- and season-matched opposition null consistent with GNSS datum absorption; GM/r² and GM/r³ scaling null (p &gt; 0.5) rules out Newtonian/tidal impulse forcing; broader 156-event free-centre scan reflects seasonal-curve sampling (Papers 2–3)</td>
         </tr>
         <tr>
             <td>18.6-Year Nutation</td>
-            <td>R² = 0.641 &plusmn; 0.10</td>
-            <td>p = 0.010; permutation p = 0.0016 (1.36 cycles, cycle-limited)</td>
+            <td>R² = 0.6523 exact-phase (0.5920 pair-weighted)</td>
+            <td>Preliminary: F-test p = 0.0086; permutation p = 0.0014 (1.36 cycles, cycle-limited)</td>
         </tr>
         <tr>
             <td>Pulsar Spin-Down Excess</td>
@@ -127,11 +127,11 @@
 </p>
 
 <p>
-    The recovered direction lies ~6° from Earth's aphelion velocity tangent, ~161.8° from the directed CMB apex, and ~92° from the Solar Apex. Its Pearson correlation is r = 0.7465 (local parametric p = 4.0 × 10<sup>−7</sup>). At the CMB-apex direction the signed correlation is r = −0.5455 (anti-phase); at the Solar Apex it is r = 0.0059 (null). The best-fit direction explains about 16,000 times the variance of the Solar-Apex template.
+    The recovered direction lies ~6° from Earth's aphelion velocity tangent (RA = 11.9°, Dec = +5.1°), ~161.8° from the directed CMB apex, and ~91.5° from the Solar Apex. Its scan-selected Pearson correlation at the 20 km/s Solar-apex diagnostic speed is r = +0.7465, while the fixed, zero-free-parameter aphelion-velocity tangent achieves r = +0.7377 — within 0.009 of the full-sky scan maximum, with only 26 of 65,341 grid directions matching or exceeding it (top 0.04% of the fixed seasonal curve). Evaluated at the physical Planck-2018 CMB dipole speed of 369.82 km/s, the CMB-apex template yields r = −0.2566 (R² = 6.6%, weak anti-phase; at the 20 km/s Solar-apex toy speed comparator it yields r = −0.5455), while the Solar Apex remains statistically null at r = +0.0059 (R² = 0.003%).
 </p>
 
 <p>
-    A 100,000-draw directional-rank permutation test produced no exceedance of the observed r, giving a finite-resolution plus-one bound p $\lt$ 10<sup>−5</sup>. This test ranks the observed annual phase against sampled directions; it is not a surrogate-data calibration of the maximum over a complete full-sky search. No global full-sky-search p-value is therefore claimed. The undirected axis happens to lie ~18° from the CMB axis, but that geometric proximity cannot be used as directed CMB evidence when the CMB-apex template has the opposite sign.
+    Significance calibration separates descriptive sky-specificity from look-elsewhere-corrected detection (Paper 2, Step 2.5). Because the 34 seasonal windows span a single folded annual cycle, scanning RA across all 360° freely sweeps the annual phase: rescanning the full 5° sky grid on 100,000 autocorrelation-preserving FFT phase-randomized surrogates yields a surrogate 95th-percentile scan maximum of r = 0.935 and a look-elsewhere-corrected scan p-value of p = 0.882 (confirming that a scan-selected maximum compared against single random directions is not a valid significance test). For the fixed, zero-free-parameter orbital-speed template without sky scanning, the inference is instead strong once the deterministic Keplerian predictor is separated from window-overlap and estimation noise (Paper 2, Step 2.2c): strictly non-overlapping 30-day decimated subsets give r = −0.930 to −0.857 (two-sided p = 1.19×10⁻⁵–7.51×10⁻⁴, 3.37–4.38σ), the exact 30-day boxcar window-overlap null gives N<sub>eff</sub> = 11.33 (parametric p = 2.00×10⁻⁴, 3.72σ; covariance Monte Carlo p<sub>2s</sub> = 1.5×10⁻⁵, 4.33σ), and Paper 14-consistent regression-residual AR(1) surrogates give p<sub>2s</sub> = 6.5×10⁻⁵ (3.99σ). Only under conditional single-cycle phase-only nulls — which grant the existence and 84.3% amplitude of the annual wave a priori and test phase alignment alone on a single circle (where raw-series Bartlett N<sub>eff</sub> = 1.96) — does the global curve appear marginal: FFT two-sided p = 0.160 and directional p = 0.080 for direct orbital speed |v<sub>orb</sub>|, IAAFT directional p = 0.051, exact circular shifts rank 4/34 (directional p = 0.118), and FFT one-sided p = 0.141 for the aphelion tangent. All three Southern Hemisphere strata instead lock to perihelion anti-phase within 0.32–0.85° (p<sub>phase</sub> = 0.0018–0.0047) and hit the exact 1/34 = 0.0294 circular-shift resolution floor. The orbital-velocity coupling is therefore a strong standalone detection (3.4–4.3σ across overlap-aware and residual-aware nulls), while the directional grid scan serves as a descriptive phase characterization showing proximity to Earth's aphelion tangent rather than a CMB-frame identification.
 </p>
 
 <p>
@@ -144,9 +144,14 @@
     three-dimensional axis nor provides CMB-frame confirmation. What MGEX does
     establish is the spatial scale: it independently reproduces the bounded
     thousands-of-kilometres correlation length in a distinct combined
-    multi-GNSS product; its standard anisotropy and primary orbital estimators
-    are null, while an exploratory model-free PA-difference statistic recovers
-    the expected annual association.
+    multi-GNSS product. Its orbital evidence is estimator-specific rather than
+    broadly null: the longitude-matched scale-ratio gives r = −0.623
+    (p = 0.010), and the model-free PA difference gives r = −0.881
+    (p = 6.6×10⁻⁶), whereas monthly isotropic-scale modulation (p = 0.647),
+    distance-matched anisotropy (p = 0.132), and scale-ratio anisotropy
+    (p = 0.198) are non-decisive. This is cross-product corroboration of
+    orbital coupling, not an independent repetition of the 25-year CODE
+    experiment.
 </p>
 
 <p>
@@ -158,17 +163,17 @@
 </p>
 
 <p>
-    Reference-frame discrimination under the corrected convention no longer identifies the CMB arrow: evaluated at the CMB-apex direction the model anti-aligns (r = −0.55), while the Solar Apex remains statistically null (r = 0.007, R² = 0.0054%). The recovered best fit instead sits ~6° from Earth's aphelion velocity tangent — the orbital-velocity direction the predictor principally encodes. The geometric argument against the Solar Apex is unchanged: its +30° Dec predicts North-South anisotropy, directly contradicting the observed East-West dominance (EW/NS = 2.16), whereas both the recovered axis and the CMB dipole axis lie near the ecliptic plane. Hemisphere asymmetry corroborates the velocity-channel reading: Southern stations couple at |r| = 0.79 against |r| = 0.25 in the North.
+    Reference-frame discrimination under the corrected convention does not identify the CMB arrow: evaluated at the physical 369.82 km/s CMB dipole speed the CMB-apex template is weak and anti-aligned (r = −0.257; r = −0.546 only under the 20 km/s toy speed comparator), while the Solar Apex remains statistically null (r = +0.006, R² = 0.003%). The recovered best fit instead sits ~6° from Earth's aphelion velocity tangent — the orbital-velocity direction the predictor principally encodes. The geometric argument against the Solar Apex is unchanged: its +30° Dec predicts North-South anisotropy, directly contradicting the observed East-West dominance (EW/NS = 2.16), whereas both the recovered axis and the CMB dipole axis lie near the ecliptic plane. Hemisphere asymmetry corroborates the heliocentric velocity-channel reading: Southern stations couple strongly to pure orbital speed (|r| = 0.79, outperforming the CMB net-speed composite by ΔAIC = +8.25 in Step 2.10) against |r| = 0.25 in the North.
 </p>
 
-<h2>2.4 Planetary Event Catalogue: Bounded Channel</h2>
+<h2>2.4 Planetary Event Catalogue: Bounded Control Channel</h2>
 
 <p>
     Analysis of 156 planetary conjunction and opposition events yields 56 events (35.9%) exceeding 2σ under the pre-specified free-centre pulse statistic, with 19 surviving family-wide Bonferroni correction. These counts quantify the repeatability of the estimator on the seasonal coherence series rather than event-locked physics, for two reasons established in the audit: (i) the fitted Gaussian pulse centre is unconstrained across the ±120-day window and can latch onto off-event seasonal excursions; (ii) the date-shuffled null destroys the autocorrelation of the seasonal curve and therefore under-controls for calendar position. The season-preserving controls of Paper 3 (Step 2.6b) make this explicit in the raw-RINEX channel: uniform-date nulls on the real 3-year series reproduce a 65.5% pulse-fit rate against 59.5% for real events (p = 0.805), and same-day-of-year calendar twins in non-event years reproduce the event rate exactly (59.46% versus 59.46%), for both the mean-coherence and phase-alignment metrics. The apparent catalogue excess is thus attributable to calendar-position sampling of the underlying annual modulation rather than to discrete planetary impulses.
 </p>
 
 <p>
-    What survives is narrower but well-defined. The matched-null control validates event specificity for the 40-event outer-planet opposition subset under a ±15-day model-free window (5.5× effect-size ratio over 155 random dates, Mann-Whitney p $\lt$ 10<sup>−17</sup>), and a maximal non-overlapping-window subset shows 13/29 significant events versus 1.3 expected (binomial tail p ≈ 10<sup>−10</sup>; Paper 2 Step 2.9) — evidence of repeatable seasonal-window structure, though not separable from calendar position. Separately, the continuous channel is distinct: the daily network-coherence variability correlates with the composite planetary potential at r = +0.116 (autocorrelation-corrected p = 0.012, N<sub>eff</sub> ≈ 472), a long-baseline association that does not reduce to discrete event locking. Individual events can remain anomalous (the March 2025 Venus conjunction stayed date-locked at +3.3 days under a sliding-window placebo test), but such cases are isolated observations, not a catalogue-level detection.
+    In the 25-year CODE long-span series (Paper 2, Step 2.6), estimator- and season-matched null controls across all 47 eligible JPL outer-planet oppositions (2000–2024; excluding the post-coverage 2025 Saturn opposition) confirm the absence of a zero-lag ±15-day mean-coherence pulse excess: fixed-centre contrast is 1.07× versus 155 uniform random dates (Mann-Whitney p = 0.43), exact same-DOY seasonal twins return p = 0.69 (overlap-free p = 0.71), and the matched free-centre Gaussian SNR contrast is 1.20× (p = 0.41). This null is consistent with GNSS datum absorption of common-mode static potentials. Separately, the continuous daily network-coherence variability correlates with the composite planetary potential at r = +0.116 (autocorrelation-corrected p = 0.012, N<sub>eff</sub> ≈ 472; mean coherence r = −0.099, p = 0.032), a secondary baseline association that does not reduce to discrete opposition impulses.
 </p>
 
 <p>
@@ -178,7 +183,7 @@
 <h3>2.4.1 Candidate Mechanism (Hypothesis): Velocity-Field Gradient Modulation</h3>
 
 <p>
-    The residual planetary phenomenology—the validated opposition subset, isolated date-locked events such as Venus March 2025, and the continuous r = +0.116 correlation with the composite potential—could, within TEP's velocity-dependent framework, reflect geometric modulation of Earth's motion through the scalar-field gradient rather than gravitational amplitude. This is presented strictly as a candidate interpretation of the surviving channels, not as an explanation of the full catalogue, whose apparent excess is attributable to calendar-position sampling.
+    The residual planetary phenomenology—the continuous r = +0.116 correlation with the composite potential and isolated date-locked candidates such as Venus March 2025—could, within TEP's velocity-dependent framework, reflect geometric modulation of Earth's motion through the scalar-field gradient rather than gravitational amplitude. This is presented strictly as a candidate interpretation of those residual channels, not as an explanation of the full catalogue or the matched opposition subset, whose apparent excesses are attributable to calendar-position sampling or are null under season-preserving controls.
 </p>
 
 <p>
@@ -198,7 +203,7 @@
 </p>
 
 <p>
-    <strong>Testable Prediction:</strong> Within the surviving channels (the opposition subset and the continuous correlation), response measures should track the alignment angle between planetary position and the preferred direction. A catalogue-wide version of this test must first pass the season-preserving null: stratifying the 156 events by alignment angle provides a falsifiable check only where event locking has been established, since calendar-position effects must be removed before any angular dependence can be read out.
+    <strong>Testable Prediction:</strong> Within the surviving continuous-potential channel, and within any event subset that subsequently establishes locking under estimator- and season-preserving controls, response measures should track the alignment angle between planetary position and the preferred direction. A catalogue-wide version of this test must first pass the season-preserving null: stratifying the 156 events by alignment angle provides a falsifiable check only where event locking has been established, since calendar-position effects must be removed before any angular dependence can be read out.
 </p>
 
 <h2>2.5 Selectivity Profile: Inertial Interferometer</h2>
@@ -219,18 +224,18 @@
     <tbody>
         <tr>
             <td>Orbital velocity</td>
-            <td>r = −0.888, 3.65σ (autocorr.-corrected)</td>
+            <td>r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051; Southern exact shift p = 0.0294)</td>
             <td>Sensitive to kinematic dynamics</td>
         </tr>
         <tr>
             <td>Semiannual coherence component</td>
-            <td>R² = 0.904</td>
-            <td>Sensitive to inertial orientation (nutation/orbital harmonic)</td>
+            <td>R² = 0.9261 at 182.625 d (0.9253 pair-weighted)</td>
+            <td>F-test p = 8.1×10⁻⁶; permutation p = 0.00013; same-data 175.7 d control R² = 0.3593, p = 0.133</td>
         </tr>
         <tr>
             <td>18.6-year nutation</td>
-            <td>R² = 0.641</td>
-            <td>Sensitive to long-period dynamics</td>
+            <td>R² = 0.6523 exact-phase (0.5920 pair-weighted)</td>
+            <td>Preliminary long-period coupling; 1.36 cycles</td>
         </tr>
         <tr>
             <td>Preferred direction</td>
@@ -239,7 +244,7 @@
         </tr>
         <tr>
             <td>Planetary alignments</td>
-            <td>Catalogue excess reproduced by calendar position; opposition subset 5.5× over random dates</td>
+            <td>Catalogue excess reproduced by calendar position; 47 eligible oppositions null under matched controls (1.07×, p = 0.43; same-DOY p = 0.69)</td>
             <td>Bounded/control channel — bounds unmodelled transient planetary perturbations; continuous potential correlation r = +0.116 (p = 0.012) remains</td>
         </tr>
         <tr>

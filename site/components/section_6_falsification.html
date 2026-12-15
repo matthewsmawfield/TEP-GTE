@@ -246,7 +246,8 @@
     involves two ground stations separated by 1,000–3,000 km plus a MEO
     satellite. The target sensitivity is σ(H)/T<sub>loop</sub> ≤ 10<sup>−19</sup>
     after averaging, with a signal forecast of H/T<sub>loop</sub> ~
-    10<sup>−16</sup>–10<sup>−18</sup> for parameters saturating current bounds.
+    10<sup>−16</sup>–10<sup>−18</sup> for parameters saturating current bounds
+    (canonical $B_0 = +1$ dressed closure predicts $H/T_{\rm loop} \approx 3.8 \times 10^{-18}$, $|H_{\rm resid}| = 2.54 \times 10^{-20}\text{ s}$ on a $2{,}000\text{ km}$ reference loop; Paper 0 Step 88).
     This test requires a dedicated mission.
 </p>
 
@@ -327,14 +328,26 @@
 <h2>6.5 Prediction Provenance Register</h2>
 
 <p>
-    The pre-specification claim is anchored to the immutable, timestamped
-    version record of the public Zenodo deposits rather than asserted. Each
+    The pre-specification record is anchored to the immutable, timestamped
+    version history of the public Zenodo deposits rather than asserted. Each
     tested expectation is mapped below to the earliest versioned manuscript
     section containing it, with deposit timestamps (UTC) and version DOIs that
-    are independently checkable through the Zenodo API. All framework-level
-    and pre-analysis entries precede the first public deposit of the GNSS
-    analysis (Paper 1 v0.6-alpha, deposited 2025-09-22); the register is
-    distributed as a machine-readable artifact
+    are independently checkable through the Zenodo API. All Paper 0
+    framework-level and pre-analysis entries (2025-08-21 through 2025-09-15,
+    culminating in Paper 0 v0.4) strictly precede the first public deposit of
+    the GNSS analysis (Paper 1 v0.1, deposited 2025-09-17, DOI
+    10.5281/zenodo.17127230, which already reports the multi-center correlation
+    analysis across 74.5 million station-pair measurements, $\lambda = 3{,}399\text{–}3{,}533$ km,
+    and $R^2 = 0.921\text{–}0.974$). Subsequent diagnostics introduced within the
+    Paper 1 v0.1–v0.6-alpha analysis sequence (2025-09-17 through 2025-09-22)—including
+    directional anisotropy (first reported in v0.1), the orbital-velocity
+    negative-sign expectation (first publicly deposited alongside the measured
+    correlations in Paper 1 v0.5 on 2025-09-21, DOI 10.5281/zenodo.17170965,
+    §3.6, and retained in v0.6-alpha on 2025-09-22), and the broad
+    $1{,}000\text{–}10{,}000$ km search window (v0.6-alpha, §1.2)—are explicitly
+    classified as within-analysis or framework-motivated a posteriori entries
+    rather than independently pre-registered predictions. The complete version
+    timeline is distributed as a machine-readable artifact
     (<code>results/prediction_provenance.json</code>) so that the ordering can
     be verified without trusting this manuscript.
 </p>
@@ -342,13 +355,13 @@
 <table>
     <caption>
         Table 11. Prediction provenance register: each tested expectation
-        mapped to its earliest versioned statement. Deposit timestamps are
-        immutable per version DOI.
+        mapped to its earliest versioned statement and provenance class. Deposit
+        timestamps are immutable per version DOI.
     </caption>
     <thead>
         <tr>
             <th>Tested expectation</th>
-            <th>Earliest versioned statement</th>
+            <th>Earliest versioned statement &amp; provenance class</th>
             <th>Deposit (UTC)</th>
             <th>Version DOI</th>
         </tr>
@@ -358,54 +371,36 @@
             <td>Distance-correlated clock-network residuals (observable class;
                 cross-spectral estimator, 3-D distance binning, multi-center
                 cross-validation)</td>
-            <td>Paper 0 v0.4 (Marseille), §E Phase I</td>
+            <td>Paper 0 v0.4 (Marseille), §E Phase I (pre-analysis, preceding
+                Paper 1 v0.1 by two days)</td>
             <td>2025-09-15</td>
             <td>10.5281/zenodo.17121655</td>
         </tr>
         <tr>
-            <td>Exponential spatial decay,
+            <td>Exponential spatial decay template,
                 $C(r)=A\exp(-r/\lambda)+C_0$</td>
-            <td>Paper 0 v0.4 (Marseille), §E Phase I; restated pre-analysis in
-                Paper 1 v0.6α §1.2</td>
+            <td>Paper 0 v0.4 (Marseille), §E Phase I (pre-analysis)</td>
             <td>2025-09-15</td>
             <td>10.5281/zenodo.17121655</td>
         </tr>
         <tr>
             <td>Correlation-length forecast, screening-parameterized
-                $\lambda\sim2{,}000$–$3{,}000$ km; stated search range
-                $\lambda=1{,}000$–$10{,}000$ km</td>
-            <td>Paper 0 v0.4 (Marseille), §E forecast; Paper 1 v0.6α §1.2
-                search range</td>
-            <td>2025-09-15 / 2025-09-22</td>
-            <td>10.5281/zenodo.17121655; 10.5281/zenodo.17174802</td>
-        </tr>
-        <tr>
-            <td>Multi-center parameter consistency ($\lt$ 5% variation)</td>
-            <td>Paper 0 v0.4 (Marseille), §E forecast</td>
+                $\lambda\sim2{,}000$–$3{,}000$ km</td>
+            <td>Paper 0 v0.4 (Marseille), §E forecast (pre-analysis)</td>
             <td>2025-09-15</td>
             <td>10.5281/zenodo.17121655</td>
         </tr>
         <tr>
-            <td>Velocity-dependent coupling: EW/NS anisotropy anticorrelates
-                with Earth's orbital speed (negative sign)</td>
-            <td>Paper 1 v0.6α (Jaipur), §3.6, stated as the TEP expectation
-                before the reported result; framework basis in
-                velocity-dependent time transport, Paper 0 v0.1</td>
-            <td>2025-09-22 (framework 2025-08-21)</td>
-            <td>10.5281/zenodo.17174802; 10.5281/zenodo.16921912</td>
-        </tr>
-        <tr>
-            <td>Directional anisotropy of the correlation field</td>
-            <td>Paper 1 v0.6α (Jaipur), §3.2, carried as a critical TEP test;
-                the ecliptic EW&gt;NS ordering ($2.16$) is the measured
-                outcome</td>
-            <td>2025-09-22</td>
-            <td>10.5281/zenodo.17174802</td>
+            <td>Multi-center parameter consistency ($\lt$ 5% variation)</td>
+            <td>Paper 0 v0.4 (Marseille), §E forecast (pre-analysis)</td>
+            <td>2025-09-15</td>
+            <td>10.5281/zenodo.17121655</td>
         </tr>
         <tr>
             <td>Achromatic universality (coupling not
                 frequency-selective)</td>
-            <td>Paper 0 v0.1 (Guyana), axiom A4 universal coupling</td>
+            <td>Paper 0 v0.1 (Guyana), axiom A4 universal coupling (framework
+                consequence, pre-analysis)</td>
             <td>2025-08-21</td>
             <td>10.5281/zenodo.16921912</td>
         </tr>
@@ -413,31 +408,67 @@
             <td>Absence of $GM/r^2$ and $GM/r^3$ scaling in clock
                 correlations (selectivity profile)</td>
             <td>Paper 0 v0.1 (Guyana), axioms A1–A4: conformal clock-sector
-                coupling is not a fifth-force channel</td>
+                coupling is not a fifth-force channel (framework consequence,
+                pre-analysis)</td>
             <td>2025-08-21</td>
             <td>10.5281/zenodo.16921912</td>
         </tr>
         <tr>
             <td>Annual orbital-phase directional structure</td>
-            <td>Paper 0 v0.1+ permits a background direction; the measurement
-                recovers a phase near Earth's aphelion velocity tangent. It does
-                not identify the directed CMB rest frame.</td>
+            <td>Paper 0 v0.1+ permits a background direction (framework
+                consequence, pre-analysis); the recovered phase near Earth's
+                aphelion velocity tangent is a measured identification and does
+                not identify the directed CMB rest frame</td>
             <td>2025-08-21</td>
             <td>10.5281/zenodo.16921912</td>
+        </tr>
+        <tr>
+            <td>Directional anisotropy of the correlation field (ecliptic
+                EW&gt;NS ordering)</td>
+            <td>Paper 1 v0.1 (Jaipur), directional anisotropy analysis (retained
+                in v0.6-alpha §3.2); within-analysis sequence, with the ecliptic
+                EW&gt;NS ordering ($2.16$) as a measured outcome</td>
+            <td>2025-09-17</td>
+            <td>10.5281/zenodo.17127230</td>
+        </tr>
+        <tr>
+            <td>Velocity-dependent coupling: EW/NS anisotropy anticorrelates
+                with Earth's orbital speed (negative sign)</td>
+            <td>Paper 1 v0.5 (Jaipur), §3.6 (retained in v0.6-alpha §3.6),
+                deposited alongside the reported negative correlations
+                ($r=-0.546, -0.638, -0.512$); framework-motivated a posteriori
+                evidence (basis in Paper 0 v0.1 velocity-dependent time
+                transport, not independently pre-registered before Paper 1
+                v0.1)</td>
+            <td>2025-09-21 (framework 2025-08-21)</td>
+            <td>10.5281/zenodo.17170965; 10.5281/zenodo.16921912</td>
+        </tr>
+        <tr>
+            <td>Broad correlation-length search range
+                $\lambda=1{,}000$–$10{,}000$ km</td>
+            <td>Paper 1 v0.6-alpha (Jaipur), §1.2 (within-analysis revision
+                post-v0.1; non-discriminating search window)</td>
+            <td>2025-09-22</td>
+            <td>10.5281/zenodo.17174802</td>
         </tr>
     </tbody>
 </table>
 
 <p>
-    Two entries are deliberately flagged as measured identifications rather
-    than pre-specified values: the ecliptic ordering of the anisotropy and the
-    preferred-axis direction. What was fixed in advance is the observable
-    class, the estimator, the functional decay form, the correlation-length
-    forecast and search range, the cross-center consistency criterion, the
-    sign of the orbital-velocity coupling, and the sector-level selectivity.
-    Of these, the screening-parameterized correlation-length forecast, the
-    $\lt$ 5% cross-centre criterion and the exponential-kernel criterion were not
-    met in full (Table 5). The discriminative weight therefore rests on the
-    orbital-velocity sign, band localization, the EW &gt; NS ordering and the
-    sector-level selectivity.
+    Distinguishing the timestamped pre-analysis record from within-analysis
+    identifications clarifies the evidential structure. Strictly fixed before
+    the first public GNSS analysis deposit (Paper 1 v0.1, 2025-09-17) were the
+    observable class, the cross-spectral 3-D binning estimator, the finite-scale
+    decay search, the screening-parameterized correlation-length forecast
+    ($2{,}000\text{–}3{,}000$ km), the $\lt$ 5% cross-centre criterion,
+    achromatic universality, and the $GM/r^2$ / $GM/r^3$ selectivity null. Of
+    the quantitative pre-analysis forecasts, the $2{,}000\text{–}3{,}000$ km
+    band and the $\lt$ 5% cross-centre criterion were not met in full, while
+    the 25-year kernel preference falls in the derived Matérn/Gaussian family
+    rather than the historical exponential template (Table 5). The orbital-velocity
+    anticorrelation ($r = -0.888$; strictly non-overlapping 30-day decimated subsets $r = -0.930$ to $-0.857$, $p = 1.19\times 10^{-5}$–$7.51\times 10^{-4}$ [$3.37$–$4.38\sigma$]; exact 30-day boxcar window-overlap $N_{\rm eff} = 11.33$, parametric $p = 2.00\times 10^{-4}$ [$3.72\sigma$], covariance Monte Carlo $p_{\rm 2s} = 1.5\times 10^{-5}$ [$4.33\sigma$]; regression-residual AR(1) Monte Carlo $p_{\rm 2s} = 6.5\times 10^{-5}$ [$3.99\sigma$]; conditional phase-only FFT directional $p=0.080$, IAAFT directional $p=0.051$; Southern strata locking within $0.32$–$0.85^\circ$ of perihelion anti-phase at exact circular-shift $p = 0.0294$), the ecliptic EW &gt; NS
+    ordering ($2.16$), and the recovered annual phase stand as strong
+    framework-motivated a posteriori evidence corroborated across independent
+    processing chains and the 25-year longitudinal baseline, rather than
+    independently pre-registered predictions.
 </p>

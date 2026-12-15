@@ -16,22 +16,23 @@
 
 <p>
     TEP posits that spacetime is endowed with two metrics related by a scalar
-    field φ:
+    field φ—written in isotropic conformal–disformal shorthand as:
 </p>
 
 <div class="equation">
-    $$\tilde{g}_{\mu\nu} = A^2(\phi)\, g_{\mu\nu} + B(\phi)\, \nabla_\mu \phi\,
+    $$\tilde{g}_{\mu\nu} = A^2(\phi)\, g_{\mu\nu} + B_{\rm eff}\, \nabla_\mu \phi\,
     \nabla_\nu \phi$$
 </div>
 
 <p>
-    The gravitational metric g<sub>μν</sub> determines geodesics of test masses
-    and gravitational wave propagation. The matter metric g̃<sub>μν</sub>
+    and realized operatively on the canonical $\sigma = 1$ Causal Area Reciprocity branch (Paper 0 §2.2, Appendix A) as $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi - (U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$.
+    The gravitational metric g<sub>μν</sub> determines gravitational geometry
+    and, via the shared foliated principal wave operator ($F_{\rm TT} = A_{\rm loc}^2/A_{\rm sp}$), aligns transverse-traceless gravitational-wave cones with electromagnetic null cones ($c_{\rm GW} = c_\gamma$ at $B_{\rm eff}=0$). The matter metric g̃<sub>μν</sub>
     determines atomic clock rates, electromagnetic propagation, and all Standard
-    Model physics. The conformal factor A(ϕ) = exp(β<sub>A</sub>ϕ/M<sub>Pl</sub>) provides
-    isotropic rescaling of proper time, while the disformal factor B(φ)
-    introduces anisotropic light-cone tilts and is tightly constrained by
-    GW170817.
+    Model physics. The conformal factor A(ϕ) = exp(β<sub>A</sub>ϕ/M<sub>Pl</sub>) modulates
+    local proper time, while the kinetically dressed disformal factor $B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})$
+    introduces small directional time-transport non-integrability within
+    Cassini and GW170817 bounds.
 </p>
 
 <p>
@@ -45,14 +46,14 @@
 <h2>4.2 Physical Interpretation</h2>
 
 <p>
-    The framework is formulated as a scalar-tensor theory in the Einstein frame
+    The framework is formulated as a noncanonical scalar-tensor theory in the Einstein frame
     where gravity remains canonical. The scalar field φ couples to matter
     through the conformal factor A(φ), modulating the rate of proper time
-    accumulation. The bare conformal coupling is $\beta_A = -1.0$ universally. In the near-Earth clock sector, $S_A^{(\oplus)} = \min[1, (\bar{\rho}_\oplus/\rho_T)^{1/3}] \approx 0.65$ characterizes static conformal depth, while the measured time-dependent covariance $C_A$ has a distinct environmental and processing transfer; the local shear sector is pairwise-screened by the kinetic operator (Paper 0 §2.2). The scalar field obeys a Klein-Gordon equation
-    with source terms from matter density and a screening potential V(φ) that,
-    in concert with derivative self-interactions, suppresses Temporal Shear in
-    high-acceleration regions through the kinetic operator.
-    (Full action and field equations are provided in Appendix A.)
+    accumulation. The bare conformal coupling is $\beta_A = -1.0$ universally. In the near-Earth clock sector, $S_A^{(\oplus)} = \min[1, (\bar{\rho}_\oplus/\rho_T)^{1/3}] \approx 0.65$ characterizes static conformal depth, while the measured time-dependent covariance $C_A$ has a distinct environmental and processing transfer; the local shear sector is pairwise-screened by the kinetic operator (Paper 0 §2.2). The scalar field obeys the noncanonical chronometric field equation $\nabla_\mu(P_{,X}\nabla^\mu\phi) + P_{,\phi} = -\mathcal{Q}$,
+    with matter-density source terms and a screening potential V(φ) that,
+    in concert with two-branch derivative self-interactions $P_{,X}(\xi) = k\sqrt{\xi} + 2\xi$, suppresses Temporal Shear in
+    high-acceleration regions.
+    (Full operative $P(X,\phi)$ action and field equations are provided in Appendix A.)
 </p>
 
 <h2>4.3 Foundational Axioms</h2>
@@ -239,8 +240,8 @@
         subtracting all known relativistic effects (Sagnac, Shapiro,
         gravitational redshift, Lense-Thirring), the accumulated time difference
         returns to zero—proper time is integrable. Panel B (TEP): A residual
-        time gap ℋ<sub>resid</sub> ~ 10<sup>−18</sup>–10<sup>−16</sup> s
-        remains, scaling as (B/A²)(u·∇φ) P<sub>μ</sub><sup>ν</sup> ∇<sub>ν</sub>φ · Area. Target sensitivity: σ(ℋ)/T<sub>loop</sub> ≤ 10<sup>−19</sup>.
+        time gap ℋ<sub>resid</sub> remains ($\sim 10^{-18}\text{–}10^{-16}\text{ s}$ for parameters saturating current experimental bounds; canonical $B_0 = +1$ dressed closure predicts $|H_{\rm resid}| = 2.54 \times 10^{-20}\text{ s}$, or $\sim 3.8 \times 10^{-18}$ fractional, on a $2{,}000\text{ km}$ loop; Paper 0 Step 88),
+        scaling as (B/A²)(u·∇φ) P<sub>μ</sub><sup>ν</sup> ∇<sub>ν</sub>φ · Area. Target sensitivity: σ(ℋ)/T<sub>loop</sub> ≤ 10<sup>−19</sup>.
     </figcaption>
 </figure>
 
@@ -289,15 +290,13 @@
 </p>
 
 <p>
-    <strong>Why GW170817 Does Not Constrain the GNSS Signal:</strong> The
+    <em>Why GW170817 Does Not Constrain the GNSS Signal:</em> The
     multi-messenger constraint |c<sub>γ</sub> − c<sub>g</sub>|/c ≲ 10<sup
         >−15</sup
     >
-    bounds the disformal sector B(φ), which affects propagation speeds. The GNSS
-    correlation structure arises from the conformal sector A(φ), which affects
-    clock rates but preserves null cones. These are distinct physical effects
-    constrained by different observables. GW170817 establishes that light and
-    gravity travel at the same speed; it does not constrain whether clocks at
+    bounds differential photon–graviton cone tilting in the disformal sector $B_{\rm eff}$. On the canonical $\sigma = 1$ Causal Area Reciprocity branch ($F_{\rm TT} = A_{\rm loc}^2/A_{\rm sp}$), photons and gravitational waves share the same principal null cone along any common trajectory ($c_{\rm GW} = c_\gamma$ identically at $B_{\rm eff}=0$). The GNSS
+    correlation structure arises from the conformal clock-rate sector $A_{\rm loc}(u_{\rm grav})$, which modulates distributed proper-time rates without splitting photon and graviton arrival times. GW170817 establishes that light and
+    gravity travel at the same speed along a single shared line of sight; it does not constrain whether clocks at
     different locations tick at correlated rates due to sampling a common scalar
     field.
 </p>
@@ -316,12 +315,12 @@
 <h2>4.6 Prediction Comparison</h2>
 
 <p>
-    TEP established pre-specified expectations and theoretical search ranges
+    TEP established pre-specified expectations and theoretical search targets
     before the GNSS analysis was conducted: the framework was first deposited in
     August 2025 (Smawfield 2025a, v0.1) and the clock-network correlation
-    forecast was versioned on 15 September 2025 (v0.4 §E), preceding the first
-    public deposit of the GNSS analysis by one week (provenance register,
-    Section 6.5). Table 5 compares these forecasts to
+    forecast was versioned on 15 September 2025 (v0.4 §E), strictly preceding the first
+    public deposit of the GNSS analysis (Paper 1 v0.1, 17 September 2025) by two days (provenance register,
+    Section 6.5). Table 5 compares both these pre-analysis forecasts and the within-analysis/a posteriori diagnostics (directional anisotropy first reported in Paper 1 v0.1 and orbital-velocity coupling first deposited in Paper 1 v0.5 on 21 September 2025) to
     observations.
 </p>
 
@@ -352,9 +351,9 @@
         </tr>
         <tr>
             <td>Spatial decay form</td>
-            <td>Exponential; Gaussian-family preference would disfavour the screened-field reading (Paper 1, criterion iii)</td>
+            <td>Historical template: exponential (Paper 1, criterion iii). Derived covariance: Yukawa shell convolution in the Matérn/Gaussian family (TEP-UCD Step 14) — the exponential fits the derived surface kernel at only R² = 0.9269, and under the pipeline's own AIC rule the Gaussian family beats the exponential surrogate by ΔAIC ≈ 220 on the exported theory kernel</td>
             <td>Gaussian/squared-exponential preferred; exponential ΔAIC = +12.8; power law ΔAIC &gt; 30</td>
-            <td>Met in Paper 1; not met in the 25-year dataset</td>
+            <td>Met in the derived-kernel reading: the 25-year Gaussian-family preference matches the family the theory's own covariance belongs to; the ΔAIC = +12.8 mismatch is against the early exponential surrogate, not the derived shape. Direct numerical-kernel refit registered as the follow-up</td>
         </tr>
         <tr>
             <td>Multi-centre consistency</td>
@@ -365,8 +364,8 @@
         <tr>
             <td>Velocity-dependent anisotropy</td>
             <td>Modulates with v/c</td>
-            <td>r = −0.888 (3.65σ, autocorr.-corrected)</td>
-            <td>Consistent in sign (pre-stated in Paper 1 v0.6α); coupling magnitude not derived in the current framework</td>
+            <td>r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051; Southern exact shift p = 0.0294)</td>
+            <td>Consistent in sign (framework-motivated a posteriori; first publicly deposited in Paper 1 v0.5 alongside the measured correlations, not independently pre-registered before v0.1); coupling magnitude not derived in the current framework</td>
         </tr>
         <tr>
             <td>Geometric alignment</td>
@@ -404,12 +403,13 @@
     Single Point Positioning. Since SPP processes each station independently
     without network adjustment or common-mode filtering, the persistence of the
     null in SPP data rules out the hypothesis that the absence of mass scaling
-    is merely a processing artifact. The TEP coupling appears to be
-    intrinsically geometric rather than energetic—responding to alignment
-    configuration regardless of mass. Mercury (42.5% detection rate) produces
-    comparable responses to Jupiter (34.8%) despite ~10<sup>6</sup>× smaller
-    gravitational influence, consistent with a threshold-dependent or
-    alignment-driven mechanism rather than continuous force scaling.
+    is merely a processing artifact. The observed network covariance
+    reflects geometric field coupling rather than energetic potential scaling. As detailed
+    in Table 5 and demonstrated by the season-preserving controls of Papers 2 and 3,
+    nominal event-catalog detection excesses arise from calendar-position sampling of
+    the autocorrelated seasonal curve rather than discrete impulsive planetary pulses,
+    while continuous tidal-gradient ($GM/r^3$) and acceleration ($GM/r^2$) scaling
+    remains null across all metrics.
 </p>
 
 <h2>4.7 Why Existing Tests Do Not Directly Test the Target TEP Observables</h2>
@@ -651,7 +651,7 @@
 <h2>4.8 Relation to Established Scalar-Tensor Theory</h2>
 
 <p>
-    In the canonical non-screened limit, TEP shares structural similarities with scalar-tensor theories, but its physical realization is defined by the non-canonical two-branch kinetic sector $P(X,\phi) = -V(\phi) + \frac{2k}{3\Lambda_X^2}X|X|^{1/2} + X|X|/\Lambda_X^4$ and universal matter-metric coupling.
+    In the canonical non-screened limit, TEP shares structural similarities with scalar-tensor theories, but its physical realization is defined by the two-branch chronometric kinetic sector $\Lambda_T^4\mathcal{P}(\xi) - V(\phi) = -V(\phi) + \frac{2k}{3\Lambda_T^2}X|X|^{1/2} + X|X|/\Lambda_T^4$ ($\Lambda_T = \sqrt{M_{\text{Pl}}H_{\text{drift}}/c} = 1.91\text{ meV}$) and universal Causal Area Reciprocity matter-metric coupling.
     In the limit B = 0, V = 0, Λ<sub>X</sub> → ∞, TEP with A(ϕ) = exp(β<sub>A</sub>ϕ/M<sub>Pl</sub>) reduces to Brans-Dicke
     gravity in the Jordan frame, with the coupling β<sub>A</sub> related to the Brans-Dicke
     parameter ω<sub>BD</sub>. However, the full TEP framework requires disformal or otherwise non-exact transport for the synchronization holonomy observable (Section 4.6); the B = 0 case is a limiting benchmark, not the operative theory. In the master
@@ -743,10 +743,13 @@
     common-mode amplitude rescaling because they depend only on relative phases,
     not absolute amplitudes. The datum constraint removes monopole amplitude
     information but preserves the phase structure encoded in higher-order
-    spatial modes. The exponential decay C(r) ∝ exp(−r/λ) reflects the two-point
+    spatial modes. The distance-decaying phase coherence C(r) reflects the two-point
     correlation function of the underlying φ field, which has nonzero spatial
-    gradients and therefore survives network adjustment. (Detailed mathematical
-    formulation is provided in Appendix B.)
+    gradients and therefore survives network adjustment. Its derived terrestrial
+    shape is the Yukawa/Green shell convolution of TEP-UCD Step 14 — only
+    effectively fit by the historical exponential template and classified in the
+    Matérn/Gaussian family — rather than an exact exponential. (Detailed
+    mathematical formulation is provided in Appendix B.)
 </p>
 
 <p>
@@ -832,9 +835,9 @@
 </table>
 
 <p>
-    For parameters saturating current bounds, the predicted signal is H/T<sub
+    For parameters saturating current bounds, the predicted signal ceiling is H/T<sub
         >loop</sub
     >
-    ~ 10<sup>−16</sup>–10<sup>−18</sup>. The error budget demonstrates that a
+    ~ 10<sup>−16</sup>–10<sup>−18</sup> (with canonical $B_0 = +1$ dressed closure yielding $H/T_{\rm loop} \approx 3.8 \times 10^{-18}$, $|H_{\rm resid}| = 2.54 \times 10^{-20}\text{ s}$ on a $2{,}000\text{ km}$ loop; Paper 0 Step 88). The error budget demonstrates that a
     definitive test is achievable with current technology.
 </p>

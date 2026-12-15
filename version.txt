@@ -1,5 +1,6 @@
-v0.8 (Singapore) — 17 October 2026 — Two-branch kinetic sector, action-derived SPARC force-law synthesis, and ADM optical-refraction alignment
+v0.9 (Singapore) — 15 December 2026 — Standalone chronometric cross-scale synthesis and updated optical-ranging and multi-GNSS integration
 
-- Updated the theoretical framework and cross-scale synthesis to the selected two-branch kinetic sector P(X,phi) = -V + (2k/3 Lambda_X^2) X|X|^{1/2} + X|X|/Lambda_X^4 (k = 16.03, zero-gradient regulator eps_reg = 10^-3), reporting the action-derived additive SPARC fit (0.2185 dex at Upsilon_d = 0.5, 0.2004 dex at Upsilon_d = 0.35) alongside the quadrature comparator (0.1974 dex)
-- Integrated the unified (3+1) ADM unstretched-space metric g_tilde_munu = -A_loc^2(u_grav) U_mu U_nu + A_sp^2(u_drift) Pi_munu and baryon-only refractive index n(x) = 1 - 2 Phi_N(x)/c^2 - beta_A u_grav(x) across the cosmological-implications and ΛCDM-comparison sections
-- Reframed the cubic-Galileon appendix as a historical candidate completion and synchronized the shared core library
+- Formulated the cross-scale geodetic and galactic synthesis natively within the standalone two-metric chronometric action without external effective-field-theory or preferred-frame labels
+- Integrated the updated Satellite Laser Ranging cross-satellite and weekly station range-bias controls alongside the multi-constellation inter-system-bias filter-transfer reconciliation
+- Added cross-repository traceability verification linking every synthesized statistic directly to primary geodetic and galactic outputs
+- Updated the propagated GNSS orbital-velocity coupling evidence to the corrected overlap-aware inference (3.37-4.38 sigma strictly non-overlapping subsets; 3.72-4.33 sigma exact window-overlap nulls), separating the strong standalone detection from the descriptive sky-direction scan

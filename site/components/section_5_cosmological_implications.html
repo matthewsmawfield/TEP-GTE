@@ -28,10 +28,10 @@
         rays, leaving only the Planck-suppressed scalar stress tensor
         ($\kappa_\phi\simeq6.5\times10^{-6}$ on the selected two-branch sector in
         Paper 19, Step 64) and the bounded disformal transport term. Under TEP's
-        unstretched-space temporal metric
-        $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$, rescaling the shared $(3+1)$ ADM spacetime lapse $N_{\rm TEP}=A(\phi)N_{\rm GR}$ at fixed spatial 3-metric $\gamma_{ij}$ so $c_{\rm GW}=c_\gamma$ identically), intermediate
-        clock rates $A(\phi(x))$ along the photon path do not cancel, refracting
-        light by $n(x)\simeq1-2\Phi_N(x)/c^2-\beta_A u_{\rm grav}(x)$ and reproducing the
+        canonical $\sigma=1$ reciprocal temporal metric
+        $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, rescaling the $(3+1)$ ADM spacetime lapse $N_{\rm TEP}=A_{\rm loc}N_{\rm GR}$ with reciprocal spatial factor $\tilde\gamma_{ij}=A_{\rm loc}^{-2}\gamma_{ij}$ and shared tensor weight $F_{\rm TT}=A_{\rm loc}^2/A_{\rm sp}$ so $c_{\rm GW}=c_\gamma$ identically), intermediate
+        clock rates $A_{\rm loc}(u_{\rm grav}(x))$ along the photon path do not cancel, refracting
+        light by $n(x)\simeq 1-2\Phi_N(x)/c^2-2\beta_A u_{\rm grav}(x)=1-2\Phi_{\rm dyn}(x)/c^2$ and reproducing the
         Bullet Cluster galaxy-peak convergence (Paper 4, Step 02), the SN Refsdal
         Fermat delay and arrival order (Paper 19, Step 64), and the Planck CMB
         lensing cosmic-web amplification (Paper 18, Step 21) from baryons and the
@@ -438,7 +438,7 @@
 <h3>5.6.1 Cepheids as Environmental Clocks</h3>
 
 <p>
-    Cepheid pulsation periods are governed by stellar-envelope dynamics in local matter-frame proper time. A direct conformal period shift from host potential alone does not reproduce the measured environmental response after the full matter-frame observing chain is imposed: the bare core-to-disk clock-ratio contribution is bounded well below the fitted Cepheid coefficient (Paper 11, Step 61). Paper 11 instead tests a period-dependent amplitude-sector response with an inferred stellar transport weight; its absolute normalization from a common stellar and ambient-field solution remains outstanding.
+    Cepheid pulsation periods are governed by stellar-envelope dynamics in local matter-frame proper time. A direct conformal period shift from host potential alone does not reproduce the measured environmental response after the full matter-frame observing chain is imposed: the bare core-to-disk clock-ratio contribution is bounded well below the fitted Cepheid coefficient (Paper 11, Step 61). Paper 11 tests a period-dependent amplitude-sector response. Step 67 now constrains its host-independent absolute normalization to $\lambda_0=0.00995\pm0.00401$, matching the outer He II envelope mass fraction at $0.47\sigma$; full nonlinear MESA/RSP pulsation modelling remains the next stellar-structure refinement.
 </p>
 
 <h3>5.6.2 Empirical Detection of the Bias</h3>
@@ -454,7 +454,7 @@
 <div class="equation">$$H_0 = 67.83 \pm 1.56 \text{ km/s/Mpc}$$</div>
 
 <p>
-    The Cepheid host-potential correlation is an empirical environmental result, while its causal normalization remains model-dependent. Paper 11 finds that the bare conformal core-to-disk clock ratio cannot supply the fitted response; the revised amplitude-sector, period-dependent carrier has an inferred transport weight but awaits an absolute stellar/ambient-field normalization. Its corrected local $H_0 = 67.83 \pm 1.56$ km/s/Mpc agrees with the companion TEP-CMB value $66.70 \pm 0.58$ km/s/Mpc at 0.68σ within the framework, not as an independent confirmation of the mechanism. The joint-ladder bookkeeping assigns the fitted response predominantly to the endpoint distance-modulus channel rather than propagation along the Hubble-flow leg (Paper 11, Appendix C.4). Host-uniform shifts can be absorbed into latent distance moduli, so the prespecified full-ladder matrix projection retains an identifiability-limited residual ($H_0 = 70.46 \pm 0.97$ km/s/Mpc, $2.80\sigma$ from Planck); the host-level reconstruction, which does not suffer that degeneracy, reaches $0.26\sigma$ statistical concordance — the route by which Paper 11 resolves the tension.
+    The Cepheid host-potential correlation is an empirical environmental result, while its causal interpretation remains model-dependent. Paper 11 finds that the bare conformal core-to-disk clock ratio cannot supply the fitted response. For the revised amplitude-sector, period-dependent carrier, Step 67 derives a host-independent $\lambda_0=0.00995\pm0.00401$ from the direct SH0ES fit ($\lambda_0\rho_T=0.199\pm0.080$ g cm⁻³), agreeing with the outer He II driving-zone mass fraction at $0.47\sigma$; nonlinear MESA/RSP pulsation modelling remains future work. The corrected local $H_0 = 67.83 \pm 1.56$ km/s/Mpc agrees with the companion TEP-CMB value $66.70 \pm 0.58$ km/s/Mpc at 0.68σ within the framework, not as an independent confirmation of the mechanism. The joint-ladder bookkeeping assigns the fitted response predominantly to the endpoint distance-modulus channel rather than propagation along the Hubble-flow leg (Paper 11, Appendix C.4). Host-uniform shifts can be absorbed into latent distance moduli, so the prespecified full-ladder matrix projection retains an identifiability-limited residual ($H_0 = 70.420 \pm 0.971$ km/s/Mpc, $2.77\sigma$ from Planck); the host-level reconstruction, which does not suffer that degeneracy, reaches $0.26\sigma$ statistical concordance — the route by which Paper 11 resolves the tension.
 </p>
 
 <h2>5.7 Observational Predictions</h2>
@@ -531,8 +531,8 @@
     source-dependent reconstruction covariance absent from the CMB
     source-evolution channel. Paper 4 bounds this temporal-composite
     contribution far below the percent-level mean-amplitude discrepancy;
-    meanwhile, under the unstretched-space temporal metric
-    $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$), intermediate
+    meanwhile, under the canonical $\sigma=1$ reciprocal temporal metric
+    $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$), intermediate
     temporal depth along the photon path amplifies baryon-only cosmic-web
     and cluster-outskirt potentials by $9.4\times$–$129\times$ in
     $C_\ell^{\phi\phi}$ on the selected two-branch action (Paper 18, Step 21),

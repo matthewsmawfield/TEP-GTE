@@ -1,7 +1,7 @@
 {
   "register": "TEP prediction provenance \u2014 earliest versioned statements of each tested expectation",
-  "compiled": "2026-09-26",
-  "verification_method": "Zenodo REST API record/version metadata; deposit timestamps are immutable per version DOI",
+  "compiled": "2026-12-07",
+  "verification_method": "Zenodo REST API record/version metadata and immutable deposited PDFs; deposit timestamps are immutable per version DOI",
   "concept_dois": {
     "paper_0_theory": "10.5281/zenodo.16921911",
     "paper_1_gnss": "10.5281/zenodo.17127229",
@@ -30,13 +30,40 @@
       "doi": "10.5281/zenodo.17121655",
       "record": "Paper 0 v0.4 (Marseille)",
       "created": "2025-09-15T18:33:12Z",
-      "content": "Adds Sec. E 'Clock Network Correlation Analysis and Environmental Screening Maps': GNSS clock-residual correlation analysis, exponential fit C(r)=A exp(-r/lam)+C0, forecast lambda~2,000-3,000 km, multi-center cross-validation <5%"
+      "content": "Pre-analysis specification: adds Sec. E 'Clock Network Correlation Analysis and Environmental Screening Maps' with GNSS clock-residual correlation estimator, exponential template C(r)=A exp(-r/lam)+C0, forecast lambda~2,000-3,000 km, and multi-center cross-validation <5%"
+    },
+    {
+      "doi": "10.5281/zenodo.17127230",
+      "record": "Paper 1 v0.1 (Jaipur)",
+      "created": "2025-09-17T17:58:58Z",
+      "content": "First public GNSS analysis deposit: reports completed multi-center analysis (74.5 million station-pair measurements, lambda=3,399-3,533 km, R^2=0.921-0.974, null tests, phase-coherence validation, elevation analysis, and directional anisotropy)"
+    },
+    {
+      "doi": "10.5281/zenodo.17148714",
+      "record": "Paper 1 v0.2 (Jaipur)",
+      "created": "2025-09-18T09:04:56Z"
+    },
+    {
+      "doi": "10.5281/zenodo.17170350",
+      "record": "Paper 1 v0.3 (Jaipur)",
+      "created": "2025-09-21T12:41:31Z"
+    },
+    {
+      "doi": "10.5281/zenodo.17170928",
+      "record": "Paper 1 v0.4 (Jaipur)",
+      "created": "2025-09-21T15:35:40Z"
+    },
+    {
+      "doi": "10.5281/zenodo.17170965",
+      "record": "Paper 1 v0.5 (Jaipur)",
+      "created": "2025-09-21T15:55:40Z",
+      "content": "Adds Sec. 3.6 orbital-velocity coupling test (EW/NS anisotropy vs Earth's orbital speed), stating the expected negative sign alongside the reported negative correlations r=-0.546 (CODE), -0.638 (IGS), and -0.512 (ESA)"
     },
     {
       "doi": "10.5281/zenodo.17174802",
-      "record": "Paper 1 v0.6 alpha (Jaipur)",
+      "record": "Paper 1 v0.6-alpha (Jaipur)",
       "created": "2025-09-22T08:45:28Z",
-      "content": "First public GNSS analysis deposit; Sec. 1.2 states pre-analysis expectations (exponential decay; lambda search range 1,000-10,000 km); Sec. 3.6 states orbital-velocity coupling prediction (negative E-W/N-S vs orbital-speed correlation)"
+      "content": "Subsequent Paper 1 revision tabulating the broad lambda=1,000-10,000 km search range in Sec. 1.2 and retaining the Sec. 3.6 orbital-velocity analysis first deposited in v0.5"
     },
     {
       "doi": "10.5281/zenodo.17127226",
@@ -73,7 +100,7 @@
       "provenance": "pre-analysis"
     },
     {
-      "expectation": "Exponential spatial decay form C(r)=A exp(-r/lambda)+C0",
+      "expectation": "Exponential spatial decay template C(r)=A exp(-r/lambda)+C0",
       "earliest_statement": "Paper 0 v0.4 (Marseille), Sec. E Phase I",
       "doi": "10.5281/zenodo.17121655",
       "deposit_utc": "2025-09-15",
@@ -87,13 +114,6 @@
       "provenance": "pre-analysis"
     },
     {
-      "expectation": "Correlation-length search range lambda = 1,000-10,000 km",
-      "earliest_statement": "Paper 1 v0.6 alpha (Jaipur), Sec. 1.2 'Testable Predictions'",
-      "doi": "10.5281/zenodo.17174802",
-      "deposit_utc": "2025-09-22",
-      "provenance": "stated-at-first-analysis-deposit"
-    },
-    {
       "expectation": "Multi-center parameter consistency (<5% variation forecast)",
       "earliest_statement": "Paper 0 v0.4 (Marseille), Sec. E forecast",
       "doi": "10.5281/zenodo.17121655",
@@ -101,40 +121,47 @@
       "provenance": "pre-analysis"
     },
     {
-      "expectation": "Velocity-dependent coupling: EW/NS anisotropy anticorrelates with Earth's orbital speed (negative sign)",
-      "earliest_statement": "Paper 1 v0.6 alpha (Jaipur), Sec. 3.6 ('as predicted by TEP theory'; expected significant negative correlation); framework basis: velocity-dependent time transport, Paper 0 v0.1 (2025-08-21)",
-      "doi": "10.5281/zenodo.17174802",
-      "deposit_utc": "2025-09-22",
-      "provenance": "stated-at-first-analysis-deposit + framework consequence"
-    },
-    {
-      "expectation": "Directional anisotropy of the correlation field",
-      "earliest_statement": "Paper 1 v0.6 alpha (Jaipur), Sec. 3.2 'critical test of TEP predictions'",
-      "doi": "10.5281/zenodo.17174802",
-      "deposit_utc": "2025-09-22",
-      "provenance": "stated-at-first-analysis-deposit; ecliptic EW>NS ordering measured"
-    },
-    {
       "expectation": "Achromatic universality (coupling not frequency-selective)",
       "earliest_statement": "Paper 0 v0.1 (Guyana), axiom A4 universal coupling",
       "doi": "10.5281/zenodo.16921912",
       "deposit_utc": "2025-08-21",
-      "provenance": "framework consequence"
+      "provenance": "framework consequence (pre-analysis)"
     },
     {
       "expectation": "Absence of GM/r^2 and GM/r^3 (Newtonian/tidal) scaling in clock correlations",
       "earliest_statement": "Paper 0 v0.1 (Guyana), axioms A1-A4 (conformal clock-sector coupling is not a fifth-force channel)",
       "doi": "10.5281/zenodo.16921912",
       "deposit_utc": "2025-08-21",
-      "provenance": "framework consequence"
+      "provenance": "framework consequence (pre-analysis)"
     },
     {
-      "expectation": "Preferred-frame structure (cosmological rest frame; recovered axis ~18 degrees from the CMB dipole axis)",
-      "earliest_statement": "Paper 0 v0.1+ (cosmological field background defines a preferred frame); the axis separation is a measured identification",
+      "expectation": "Annual orbital-phase / background-frame directional structure",
+      "earliest_statement": "Paper 0 v0.1 (Guyana) permits a background directional structure; recovered annual phase near Earth's aphelion velocity tangent is a measured identification",
       "doi": "10.5281/zenodo.16921912",
       "deposit_utc": "2025-08-21",
-      "provenance": "framework consequence; direction measured"
+      "provenance": "framework consequence (pre-analysis); direction measured"
+    },
+    {
+      "expectation": "Directional anisotropy of the correlation field (ecliptic EW>NS ordering)",
+      "earliest_statement": "Paper 1 v0.1 (Jaipur), directional anisotropy analysis (retained in v0.6-alpha Sec. 3.2); ecliptic EW>NS ordering (2.16) is a measured outcome",
+      "doi": "10.5281/zenodo.17127230",
+      "deposit_utc": "2025-09-17",
+      "provenance": "within-analysis-sequence (first reported in Paper 1 v0.1; EW>NS ordering measured)"
+    },
+    {
+      "expectation": "Velocity-dependent coupling: EW/NS anisotropy anticorrelates with Earth's orbital speed (negative sign)",
+      "earliest_statement": "Paper 1 v0.5 (Jaipur), Sec. 3.6 (retained in v0.6-alpha Sec. 3.6), stated alongside the reported negative correlations r=-0.546, -0.638, -0.512; framework basis in velocity-dependent time transport, Paper 0 v0.1 (2025-08-21)",
+      "doi": "10.5281/zenodo.17170965",
+      "deposit_utc": "2025-09-21",
+      "provenance": "framework-motivated a posteriori (first publicly deposited alongside measurement in Paper 1 v0.5; not independently pre-registered before Paper 1 v0.1)"
+    },
+    {
+      "expectation": "Broad correlation-length search range lambda = 1,000-10,000 km",
+      "earliest_statement": "Paper 1 v0.6-alpha (Jaipur), Sec. 1.2 'Testable Predictions' (post-v0.1 summary of search window)",
+      "doi": "10.5281/zenodo.17174802",
+      "deposit_utc": "2025-09-22",
+      "provenance": "within-analysis-sequence (post-v0.1 revision; non-discriminating search window)"
     }
   ],
-  "ordering_summary": "All framework-level and pre-analysis entries (2025-08-21 through 2025-09-15) precede the first public deposit of the GNSS analysis (Paper 1 v0.6 alpha, 2025-09-22). First deposits of subsequent analyses: Paper 2 (2025-11-03), Paper 3 (2025-12-09), Paper 5 (2025-12-21)."
+  "ordering_summary": "All Paper 0 framework-level and pre-analysis entries (2025-08-21 through 2025-09-15, culminating in Paper 0 v0.4) strictly precede the first public GNSS analysis deposit (Paper 1 v0.1, 2025-09-17). Entries introduced within the Paper 1 v0.1-v0.6-alpha analysis sequence (2025-09-17 through 2025-09-22)—including directional anisotropy (v0.1), the orbital-velocity negative-sign expectation (v0.5, 2025-09-21, deposited alongside the measured correlations), and the broad 1,000-10,000 km search window (v0.6-alpha, 2025-09-22)—are classified as within-analysis or framework-motivated a posteriori rather than independently pre-registered before Paper 1 v0.1. First deposits of subsequent analyses: Paper 2 (2025-11-03), Paper 3 (2025-12-09), Paper 5 (2025-12-21)."
 }

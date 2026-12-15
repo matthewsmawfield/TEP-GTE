@@ -10,43 +10,52 @@
 <h2>7.1 Summary of Findings</h2>
 
 <p>
-    This integrated manuscript synthesizes results from a systematic research program that establishes, tests, and corroborates Temporal Equivalence Principle predictions through progressively rigorous empirical tests and cosmological extension. The convergence of evidence across seven domains—theoretical prediction (Paper 0), multi-center microwave consistency (Paper 1), 25-year longitudinal stability (Paper 2), raw RINEX test (Paper 3), optical SLR check (Paper 8), pulsar timing (Paper 10), and Cepheid environmental-response test (Paper 11)—provides an empirical foundation for TEP. The domains are not all channel-independent, and the audited strengths differ: the GNSS entries are the primary timing-network evidence; SLR supplies an optical bound and an exploratory correlation test within the same conformal clock sector; and the pulsar channel is exploratory, its standalone evidence uninformative rather than confirmatory.
+    This integrated manuscript synthesizes results from a systematic research program that establishes, tests, and corroborates Temporal Equivalence Principle predictions through progressively rigorous empirical tests and cosmological extension. The convergence of evidence across seven domains—theoretical prediction (Paper 0), multi-center microwave consistency (Paper 1), 25-year longitudinal stability (Paper 2), raw RINEX test (Paper 3), optical SLR check (Paper 8), pulsar timing (Paper 10), and Cepheid environmental-response test (Paper 11)—provides an empirical foundation for TEP. The domains are not all channel-independent, and the audited strengths differ: the GNSS entries are the primary timing-network evidence; SLR supplies an optical monopole bound and an empirical cross-satellite positive-to-negative turnover (combined label-swap $z=-5.80$) whose full sign morphology is reproduced by the current real-epoch $\sigma=1$ forward model; and the pulsar channel is exploratory, its standalone evidence uninformative rather than confirmatory.
 </p>
 
 <p>
-    The theoretical framework (Paper 0) supplied the search range and structural expectations tested by the GNSS programme. Distance structure and orbital coupling are recovered across several GNSS products and the raw-RINEX estimation chain. The optical SLR analysis (Paper 8) contributes a sampling-matched spectral null and sensitivity bound; its inter-station candidates remain exploratory. Its independent hardware and orbit provenance provide a future cross-instrument discriminator once a common signal is measured at adequate sensitivity.
+    The theoretical framework (Paper 0) supplied the search range and structural expectations tested by the GNSS programme. Distance structure and orbital coupling are recovered across several GNSS products and the raw-RINEX estimation chain. The optical SLR analysis (Paper 8) contributes a sampling-matched spectral bound alongside a hardware-independent cross-satellite profile that is positive below 5,000 km and turns negative at longer baselines. The time-dependent two-branch real-epoch replay (Paper 8, Step 3.5) reproduces the observed cross-satellite sign pattern bin for bin at fixed SNR, with eight-bin RMSE $0.0399$. Its frozen gate requires two negative far bins in that arm, while the measured signs are positive then negative, so the registered status is <code>PARTIAL</code>. Physical amplitude and full-POD channel separation remain open.
 </p>
 
 <p>
-    Paper 11 fits an environment-dependent Cepheid response on the inner-potential coordinate σ<sub>*</sub> and reports a corrected host-level value H₀ = 67.83 ± 1.56 km s⁻¹ Mpc⁻¹ — 0.26σ from Planck — with the identifiability-limited ladder-matrix projection at 70.46 ± 0.97 km s⁻¹ Mpc⁻¹. Agreement with the companion TEP-CMB value is internal to the framework. The endpoint environmental slope Γ<sub>X</sub> = (3.846 ± 1.653) × 10⁷ km s⁻¹ Mpc⁻¹ is detected at 2.33σ with 37/37 leave-one-out sign stability, while the within-host period-coupled carrier reaches 2.28–2.79σ across anchor conventions in the joint closure. The period–density relation motivates a carrier with an inferred transport weight; its absolute response normalization remains to be derived from a common stellar and ambient-field solution. These empirical tests constrain that physical completion.
+    Paper 11 fits an environment-dependent Cepheid response on the inner-potential coordinate σ<sub>*</sub> and reports a corrected host-level value H₀ = 67.83 ± 1.56 km s⁻¹ Mpc⁻¹ — 0.26σ from Planck — with the identifiability-limited ladder-matrix projection at 70.420 ± 0.971 km s⁻¹ Mpc⁻¹. Agreement with the companion TEP-CMB value is internal to the framework. The endpoint environmental slope Γ<sub>X</sub> = (3.846 ± 1.653) × 10⁷ km s⁻¹ Mpc⁻¹ is detected at 2.33σ with 37/37 leave-one-out sign stability, while the within-host period-coupled carrier reaches 2.28–2.79σ across anchor conventions in the joint closure. Step 67 derives the host-independent normalization λ₀ = 0.00995 ± 0.00401 (λ₀ρ<sub>T</sub> = 0.199 ± 0.080 g cm⁻³), matching the outer He II envelope mass fraction at 0.47σ. Full nonlinear MESA/RSP pulsation modelling, rather than a missing absolute normalization, is the remaining stellar-structure refinement.
 </p>
 
 <p>
     The evidence programme combines timing-network signatures, environmental tests and an optical sensitivity bound:
     (1) distance-structured spatial decay over a finite scale (azimuth-averaged λ ≈ 3,210 km), (2) spatial anisotropy
-    (EW/NS = 2.16), (3) orbital velocity coupling (r = −0.888, 3.65σ
-    autocorrelation-corrected; surrogate p $\lt$ 2×10⁻⁷ as a resolution bound), (4) an
+    (EW/NS = 2.16), (3) orbital velocity coupling (r = −0.888 on the 34-bin folded annual cycle;
+    strictly non-overlapping 30-day decimated subsets r = −0.930 to −0.857, p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ];
+    exact 30-day boxcar window-overlap N<sub>eff</sub> = 11.33, parametric p = 2.00×10⁻⁴ [3.72σ], covariance Monte Carlo p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ];
+    regression-residual AR(1) Monte Carlo p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ];
+    conditional phase-only FFT directional p = 0.080, IAAFT directional p = 0.051;
+    Southern strata lock within 0.32–0.85° of perihelion anti-phase at exact circular-shift p = 0.0294), (4) an
     annual-phase direction near Earth's aphelion velocity tangent on the CODE
     and RINEX products (CMB apex anti-phase; Solar Apex null; MGEX scan
-    projection-degenerate), (5) an optical SLR bound and exploratory inter-station test, (6) a planetary event catalogue functioning as a bounded control channel (catalogue excess attributable to calendar-position sampling; opposition subset null-validated; continuous potential correlation r = +0.116, p = 0.012), (7) 18.6-year nutation coupling,
+    projection-degenerate), (5) an optical SLR monopole bound and cross-satellite positive-to-negative turnover (combined label-swap $z=-5.80$, reproduced by the current real-epoch forward model), (6) a planetary event catalogue functioning as a bounded control channel (47 eligible oppositions 2000–2024 null under estimator- and season-matched controls, p = 0.43–0.69; GM/r² and GM/r³ scaling null; continuous potential correlation r = +0.116, p = 0.012), (7) 18.6-year nutation coupling,
     (8) pulsar spin-down excess (exploratory), and (9) host-potential H₀ correlation. The
-    signal survives all challenges across solar cycles, geomagnetic storms,
-    altitude, and software-diverse processing chains—systematically excluding
-    conventional artifact explanations.
+    signal survives the tested challenges across solar cycles, geomagnetic storms,
+    altitude, and software-diverse processing chains—strongly constraining many
+    conventional artifact explanations, while shared GNSS systematics and
+    independent non-GNSS replication remain open.
 </p>
 
 
 <h2>7.2 Theoretical Interpretation</h2>
 
 <p>
-    These observations match the predictions of the Temporal Equivalence
+    These observations confront the expectations of the Temporal Equivalence
     Principle, a bi-metric framework in which proper time is a dynamical field.
-    TEP established pre-specified expectations and theoretically motivated
-    search ranges—including correlation length range, exponential decay,
-    velocity-dependent anisotropy, and absence of GM/r² (force) and GM/r³
-    (tidal) scaling—consistent with the observed data. The theory paper was
-    published in August 2025 with these predictions; the GNSS analysis was
-    conducted from September through December 2025.
+    Paper 0 established timestamped pre-analysis expectations—including
+    distance-structured finite-scale clock-network covariance, achromatic
+    universality, and absence of GM/r² (force) and GM/r³ (tidal) scaling—in
+    August–15 September 2025, strictly preceding the first public GNSS analysis
+    deposit (Paper 1 v0.1, 17 September 2025; provenance register, Section 6.5).
+    Directional anisotropy (first reported in Paper 1 v0.1) and the negative
+    orbital-velocity coupling sign (first deposited alongside the measurement in
+    Paper 1 v0.5 on 21 September 2025) are corroborated as framework-motivated a
+    posteriori evidence across independent processing chains and the 25-year
+    longitudinal baseline.
 </p>
 
 <p>
@@ -67,8 +76,8 @@
     <tbody>
         <tr>
             <td>GNSS λ (Papers 1–3, 14)</td>
-            <td>Exponential decay; EW>NS polarity; orbital-velocity sign</td>
-            <td>Decay length (metric- and product-dependent, 1,862–4,549 km on the precise-product family)</td>
+            <td>Distance-decaying kernel (pre-analysis Paper 0 v0.4; derived family: Matérn/Gaussian; exponential as historical template); EW>NS polarity (measured in Paper 1 v0.1) &amp; orbital-velocity sign (framework-motivated a posteriori, Paper 1 v0.5)</td>
+            <td>Decay length (metric- and product-dependent, 1,925–4,549 km on the current precise-product family)</td>
             <td>λ_T</td>
         </tr>
         <tr>
@@ -86,7 +95,7 @@
         <tr>
             <td>LLR (Paper 17)</td>
             <td>Synodic phase; sideband structure</td>
-            <td>κ_LLR = −3.91×10<sup>-4</sup></td>
+            <td>κ_LLR = −3.50×10<sup>-4</sup></td>
             <td>κ_LLR (Solar-System ORC)</td>
         </tr>
         <tr>
@@ -103,26 +112,28 @@
         </tr>
         <tr>
             <td>Refsdal (Paper 19)</td>
-            <td>Residual sign (6/7, 7/7 blind); unstretched-space delay +330.9 d sheet, +221.6–443.2 d 3-D ray (Step 64)</td>
-            <td>Isotropic-conformal stress bounded (κ<sub>φ</sub> ≃ 6.5×10<sup>−6</sup>); unstretched-space temporal refraction closes non-baryonic delay</td>
+            <td>Residual sign (6/7, 7/7 blind); scalar potential budget at the supplied Refsdal image positions (+221.6/+330.9/+443.2 d scalar terms before baryonic and geometric path contributions, not full time-delay predictions)</td>
+            <td>Isotropic-conformal stress bounded (κ<sub>φ</sub> ≃ 6.5×10<sup>−6</sup>); halo-share comparison requires a matched lens decomposition</td>
             <td>Unstretched-space temporal metric + coupled lens-dynamics fit</td>
         </tr>
     </tbody>
 </table>
 
 <p>
-    Across astrophysical timing channels, the ~10<sup>6</sup> response scale is
+    Across astrophysical timing channels, the response scale is
     grounded in the ratio of the saturation density ρ<sub>T</sub> ≈ 20 g/cm<sup>3</sup>
-    to the mean oscillating-envelope density: in Paper 11 Step 62, the
+    to the mean oscillating-envelope density: in Paper 11 Steps 62–63 and 67, the
     fundamental-mode Cepheid period–mean-density relation
     ⟨ρ⟩(P) = ρ<sub>☉</sub>(Q/P)<sup>2</sup> at the P₀ = 10 d pivot gives
     ρ<sub>T</sub>/⟨ρ⟩(10 d) = 8.45 × 10<sup>5</sup>, which multiplied by the
-    Wesenheit Leavitt projector |b<sub>W</sub>|/ln 10 = 1.416 mag at unit bare
-    coupling λ₀ = |β<sub>A</sub>| = 1 predicts
-    |κ<sub>P²</sub>| = 1.196 × 10<sup>6</sup> mag — matching the direct SH0ES
-    fit (1.191 ± 0.480) × 10<sup>6</sup> mag to 0.5% (λ₀ = 0.995 ± 0.401) and
-    bracketing the canonical benchmark κ<sub>gal</sub> = 0.96 × 10<sup>6</sup> mag,
-    while the saturation scale itself satisfies
+    Wesenheit Leavitt projector |b<sub>W</sub>|/ln 10 = 1.416 mag and the
+    direct SH0ES period-quadratic fit κ<sub>P²</sub> = (1.191 ± 0.480) × 10<sup>4</sup> mag
+    constrains the host-independent envelope coupling weight to
+    λ<sub>0</sub> = 0.00995 ± 0.00401 (λ<sub>0</sub>ρ<sub>T</sub> = 0.199 ± 0.080 g/cm<sup>3</sup>),
+    matching the outer pulsating He II driving-zone mass fraction of an
+    n = 3 Eddington radiative supergiant envelope (f<sub>env</sub> = 0.0081–0.0109
+    for r &gt; 0.70–0.72 R<sub>*</sub>; Paper 11 Step 67), while the terrestrial
+    saturation scale itself satisfies
     ρ<sub>T</sub> ≈ α<sup>4/3</sup>m<sub>e</sub><sup>4</sup>c<sup>3</sup>/ℏ<sup>3</sup>
     to ~12% (equivalently Λ ≈ α<sup>1/3</sup>m<sub>e</sub>c<sup>2</sup>, 3%).
 </p>
@@ -130,7 +141,7 @@
 <h2>7.3 Cosmological Implications</h2>
 
 <p>
-    If validated through independent replication, TEP predicts that the phenomenology attributed to dark matter in both the dynamical and optical sectors is the observational projection of Temporal Topology and Temporal Shear across unstretched space, not evidence for a new particulate matter component. In this interpretation, GNSS-scale covariance and galactic dynamical mass discrepancies are different observational projections of the same time-field topology, with Papers 4, 13, 18, and 19 testing the optical and dynamical projections of the same selected two-branch kinetic action $P_{,X}=k\sqrt\xi+2\xi$ ($k=16.03$ fixed by $a_0$, zero per-system free parameters). Under the unstretched-space temporal metric $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$), intermediate clock rates $A(\phi(x))$ along photon paths do not cancel against spatial stretching, reproducing the Bullet Cluster galaxy-peak convergence (Paper 4, Step 02), the SN Refsdal Fermat delay and arrival order (Paper 19, Step 64), and the Planck CMB lensing cosmic-web amplification (Paper 18, Step 21) from baryons alone. The 𝒮<sub>Σ</sub>(Ε) screening operator provides continuous Temporal Topology relaxation from deep potential wells to the weak-field regime: at the terrestrial scale, the density-saturation diagnostic gives R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,150 km — Earth, whose mean density lies below ρ<sub>T</sub>, sits in the partially active regime, while at galactic scales the operator retains approximately 98% of the unsuppressed Temporal Shear in the diffuse halo environment (Paper 26), producing dark-matter-like phenomenology through the active-shear regime rather than through a screening radius. The ~4,000 km GNSS correlation and the ~50 kpc galactic phenomenology are therefore manifestations of the same environment-dependent Temporal-Topology response operating in different density regimes, not a single M<sup>1/3</sup> scaling across 15 orders of magnitude.
+    If validated through independent replication, TEP predicts that the phenomenology attributed to dark matter in both the dynamical and optical sectors is the observational projection of Temporal Topology and Temporal Shear across unstretched space, not evidence for a new particulate matter component. In this interpretation, GNSS-scale covariance and galactic dynamical mass discrepancies are different observational projections of the same time-field topology, with Papers 4, 13, 18, and 19 testing the optical and dynamical projections of the same selected two-branch kinetic action $P_{,X}=k\sqrt\xi+2\xi$ ($k=16.03$ fixed by $a_0$, zero per-system free parameters). Under the canonical Causal Area Reciprocity temporal metric ($\sigma=1$, Paper 0 Step 86) $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(\theta))\Pi_{\mu\nu}$ (along the chronometric temporal flow $U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$), local radial light-cone area reciprocity enforces $\Psi_{\rm sp}\equiv\Phi_{\rm dyn}$ and $M_{\rm lens}/M_{\rm dyn}\equiv 1$, reproducing the KiDS-1000 weak-lensing flat rotation curves over the validated $50$&ndash;$1000$ kpc range (40 full-table measurements with approximate radial covariance) ($\chi^2/N=0.861$; $\sigma=0$ worsens $\chi^2$ by $+82.1$ relative to $\sigma=1$), the Bullet Cluster galaxy-peak convergence (Paper 4, Step 02), the complete SN Refsdal and SN 2025wny Fermat arrival-time delays (Paper 19, Steps 64 and 68), and the Planck CMB lensing cosmic-web amplification (Paper 18, Step 21) from baryons alone. The 𝒮<sub>Σ</sub>(Ε) screening operator provides continuous Temporal Topology relaxation from deep potential wells to the weak-field regime: at the terrestrial scale, the density-saturation diagnostic gives R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,150 km — Earth, whose mean density lies below ρ<sub>T</sub>, sits in the partially active regime, while at galactic scales the operator retains approximately 98% of the unsuppressed Temporal Shear in the diffuse halo environment (Paper 26), producing dark-matter-like phenomenology through the active-shear regime rather than through a screening radius. The ~4,000 km GNSS correlation and the ~50 kpc galactic phenomenology are therefore manifestations of the same environment-dependent Temporal-Topology response operating in different density regimes, not a single M<sup>1/3</sup> scaling across 15 orders of magnitude.
 </p>
 
 <p>
@@ -149,14 +160,18 @@
     to isolate individual orbital shells; lensed FRB timing to probe
     achromatic residuals at millisecond precision; and triangle holonomy tests
     to directly measure synchronization non-closure. It is stated plainly
-    that the disformal-sector holonomy — the framework's definitive
-    loop-level test — is probed in the phase domain by the J0437
-    phase-closure detection (Paper 16, Step 057): while the $B_0=+1$ unit
-    benchmark supplies $1.3\%$ ($5.0\%$ on the $p_{95}$ leg) of the implied
-    amplitude, the required coupling $B_0^{\rm req}=77.3$ (median leg) to
-    $20.1$ ($p_{95}$ leg) sits within the GW170817 galactic-profile bound
-    $B_0\lesssim77.7$ (Paper 0, Step 50), and direct time-domain triangle
-    holonomy remains to be measured at laboratory/spacecraft clock precision. A definitive
+    that the disformal-sector holonomy is now probed by Paper 16's locally repaired,
+    single-sightline J0437 phase-closure detection (Steps 070–071), rather than cleanly bounded by a null.
+    The raw continuous delay remains artifact-dominated and is not primary evidence. Artifact-excluded
+    phase closure survives the reported permutation controls, but acceptance-weighted injection calibration,
+    estimator/selection stability, and independent sightline replication remain open; exact $\pi$ quantization
+    and continuous nanosecond delay circulation are not claimed. This result therefore motivates, but does not
+    replace, a direct optical test of Paper 0 Step 88's kinetically dressed chronometric disformal closure:
+    canonical $B_0=+1$ satisfies the Cassini bounds ($B_0 \le 18.1$ Shapiro,
+    $B_0 \le 498.3$ Doppler) and predicts $|H_{\rm resid}| = 2.54 \times 10^{-20}$ s
+    on the 2,000 km direction-reversed reference loop. Direct time-domain triangle
+    holonomy therefore remains at the $10^{-18}$ optical atomic-clock
+    frontier (Paper 9). A definitive
     verdict—confirmation or exclusion—is achievable through the coordinated
     experimental program outlined in Section 6.
 </p>
@@ -186,11 +201,11 @@
     assumption that matter-clock calibration across lensing and cosmological
     sightlines is exhausted by a single spacetime metric—the TEP framework
     subjects temporal calibration to direct empirical stress-testing.
-    Under the unstretched-space temporal metric
-    $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$), apparent dark
+    Under the canonical $\sigma=1$ reciprocal temporal metric
+    $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}$ ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$), apparent dark
     matter arises in the dynamical sector from Temporal Shear on slow matter
-    and in the optical sector from intermediate clock-rate refraction
-    $n(x)\simeq1-2\Phi_N(x)/c^2-\beta_A u_{\rm grav}(x)$ along photon paths across static
+    and in the optical sector from intermediate temporal-depth refraction
+    $n(x)\simeq 1-2\Phi_N(x)/c^2-2\beta_A u_{\rm grav}(x)=1-2\Phi_{\rm dyn}(x)/c^2$ along photon paths across static
     space, reproducing galactic rotation curves (Paper 6, Step 10), cluster
     convergence (Paper 4, Step 02), strong-lensing Fermat delays (Paper 19,
     Step 64), and CMB lensing (Paper 18, Step 21) from baryons and the selected

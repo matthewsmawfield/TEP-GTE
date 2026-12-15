@@ -61,3 +61,7 @@ results/**/*.hdf5
 
 .devin/
 manuscripts/
+
+# Cleanup / hygiene rules
+.pytest_cache/
+.venv*/

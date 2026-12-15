@@ -1,6 +1,6 @@
 {
   "name": "tep-gte-site",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "TEP-GTE",
   "comment": "Package version matches manuscript version v0.8 (Singapore)",
   "main": "index.html",

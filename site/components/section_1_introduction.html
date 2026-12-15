@@ -56,7 +56,7 @@
     long-period geophysical coupling that was inaccessible to earlier studies —
     though the sub-two-cycle record bounds each phase bin to at most two
     independent cycle realizations, limiting the coupling measurement to
-    R² = 0.641 ± 0.10.
+    preliminary R² = 0.6523 exact-phase (0.5920 pair-weighted).
     Analyses conducted prior to 2010 lacked sufficient temporal leverage to
     distinguish such signals from transient artifacts.
 </p>
@@ -159,7 +159,7 @@
     (2000–2025) using CODE products, analyzing 165.2 million station pairs from
     474 unique receivers. This long-span analysis enabled detection of
     previously inaccessible signatures including 18.6-year lunar nutation
-    coupling (R² = 0.641), and a recovered annual-phase direction near Earth's
+    coupling (preliminary R² = 0.6523 exact-phase, 0.5920 pair-weighted), and a recovered annual-phase direction near Earth's
     aphelion velocity tangent; the directed CMB-apex template is anti-phase and the Solar Apex is
     geometrically incompatible, predicting N-S anisotropy against the observed
     E-W dominance), and confirmed temporal stability of
@@ -269,7 +269,7 @@
 </p>
 
 <p>
-    <strong>GNSS Common-Mode Periodic Signals.</strong> Santamaria-Gomez et al.
+    <strong>GNSS Common-Mode Periodic Signals.</strong> Abraha et al.
     (2017) identified system-specific periodic signals in coordinate time series
     arising from "different orbital plane structures, orbit repeatability and
     incomplete constellation," achieving 52% horizontal reduction after
@@ -317,8 +317,9 @@
     clock-network correlation forecast—exponential decay with a
     screening-parameterized length and multi-center cross-validation—entered
     the versioned record on 15 September 2025 (v0.4, DOI:
-    10.5281/zenodo.17121655), one week before the first public deposit of the
-    GNSS analysis (Paper 1 v0.6α, 22 September 2025). The multi-center GNSS
+    10.5281/zenodo.17121655), two days before the first public deposit of the
+    GNSS analysis (Paper 1 v0.1, 17 September 2025, DOI: 10.5281/zenodo.17127230;
+    followed by v0.6α on 22 September 2025). The multi-center GNSS
     analysis was conducted from September through November
     2025; the 25-year CODE longspan analysis was completed in November 2025; and
     raw RINEX test confirmed the signal in fundamental observables in
@@ -371,7 +372,7 @@
         Breakdown of the equivalence principle in laboratory tests (universal
         coupling ensures the weak equivalence principle is preserved exactly;
         the TEP synodic-phase residual
-        $\kappa_{\rm LLR} \approx -3.91 \times 10^{-4}$ from the residual-channel
+        $\kappa_{\rm LLR} \approx -3.50 \times 10^{-4}$ from the residual-channel
         LLR analysis (Paper 17) is a post-fit residual proxy whose relationship
         to the standard Nordtvedt parameter has not yet been established — it
         is not directly comparable to the direct-fit LLR bound
@@ -428,16 +429,20 @@
         signal detection across all 72 metric combinations, t-statistics up to 112).
         The programme combines the following measurements and checks:
         distance-structured spatial decay over a finite scale, East-West/North-South anisotropy (ratio 2.16), orbital
-        velocity coupling (r = −0.888, 3.65σ autocorrelation-corrected;
-        surrogate p $\lt$ 2×10⁻⁷ as a resolution bound), a recovered annual-phase
+        velocity coupling (r = −0.888 on the 34-bin folded annual cycle;
+        strictly non-overlapping 30-day decimated subsets r = −0.930 to −0.857, p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ];
+        exact 30-day boxcar window-overlap N<sub>eff</sub> = 11.33, parametric p = 2.00×10⁻⁴ [3.72σ], covariance Monte Carlo p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ];
+        regression-residual AR(1) Monte Carlo p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ];
+        conditional phase-only FFT directional p = 0.080, IAAFT directional p = 0.051;
+        Southern strata lock within 0.32–0.85° of perihelion anti-phase at exact circular-shift p = 0.0294), a recovered annual-phase
         direction near Earth's aphelion velocity tangent on the CODE product
         (the directed CMB-apex template is anti-phase; the MGEX-product scan is
-        projection-degenerate), an SLR optical sensitivity bound with exploratory inter-station correlations (the spectral concentration is reproduced by sampling-matched noise),
+        projection-degenerate), an SLR optical sensitivity bound with cross-satellite inter-station correlation turnover beyond $R_T(M_\oplus) \approx 4{,}146\text{ km}$ ($z = -5.80$; while the single-station spectral concentration is reproduced by sampling-matched noise),
         planetary event catalogue (56/156 significant under the free-centre
         statistic; catalogue excess attributable to calendar-position sampling
         in season-preserving controls — a bounded channel whose continuous
         planetary-potential correlation survives at r = +0.116, p = 0.012), 18.6-year lunar
-        nutation coupling (R² = 0.641 ± 0.10), pulsar spin-down excess
+        preliminary nutation coupling (R² = 0.6523 exact-phase, 0.5920 pair-weighted), pulsar spin-down excess
         (exploratory channel), and
         host-potential H<sub>0</sub> correlation.
     </p>
