@@ -1,269 +1,269 @@
 <h2>6. Falsification and Experimental Program</h2>
 
 <p>
-    A theory that cannot be falsified is not science. TEP makes specific,
-    testable predictions with explicit null-result thresholds. This section
-    specifies the criteria that would exclude the framework and outlines the
-    experimental path to a definitive verdict.
+ A theory that cannot be falsified is not science. TEP makes specific,
+ testable predictions with explicit null-result thresholds. This section
+ specifies the criteria that would exclude the framework and outlines the
+ experimental path to a definitive verdict.
 </p>
 
 <h2>6.1 Explicit Falsification Criteria</h2>
 
 <p>
-    The TEP framework is falsified if any of the following observations are
-    confirmed:
+ The TEP framework is falsified if any of the following observations are
+ confirmed:
 </p>
 
 <div
-    class="tier-box"
-    style="
-        border-left: 4px solid #5a8fc7;
-        padding: 15px 20px;
-        margin: 20px 0;
-        background-color: #eef4f9;
-    "
+ class="tier-box"
+ style="
+ border-left: 4px solid #5a8fc7;
+ padding: 15px 20px;
+ margin: 20px 0;
+ background-color: #eef4f9;
+ "
 >
-    <h4 style="margin: 0 0 10px 0; color: #3a6a9c">
-        Tier 1: Terrestrial Falsification (GNSS Signal)
-    </h4>
+ <h4 style="margin: 0 0 10px 0; color: #3a6a9c">
+ Tier 1: Terrestrial Falsification (GNSS Signal)
+ </h4>
 
-    <ul style="line-height: 1.8">
-        <li>
-            <strong>Independent replication failure:</strong> Independent
-            research groups fail to reproduce exponential decay (λ<sub>T</sub> ≈ 3,000–5,000
-            km) using either raw carrier-phase observables (RINEX data with
-            Single Point Positioning) or independent clock solutions (CLK files
-            from CODE, IGS, ESA, or JPL). This would exclude the entire GNSS
-            evidence base.
-        </li>
+ <ul style="line-height: 1.8">
+ <li>
+ <strong>Independent replication failure:</strong> Independent
+ research groups fail to reproduce exponential decay (λ<sub>T</sub> ≈ 3,000–5,000
+ km) using either raw carrier-phase observables (RINEX data with
+ Single Point Positioning) or independent clock solutions (CLK files
+ from CODE, IGS, ESA, or JPL). This would exclude the entire GNSS
+ evidence base.
+ </li>
 
-        <li>
-            <strong>Correlation length out of bounds:</strong> Independently
-            replicated correlation length falls outside λ<sub>T</sub> = 500–20,000 km range.
-            This would exclude the TEP prediction of λ<sub>T</sub> ~ 4,000 km based on the
-            relaxation of Temporal Topology from Earth's potential well.
-        </li>
+ <li>
+ <strong>Correlation length out of bounds:</strong> Independently
+ replicated correlation length falls outside λ<sub>T</sub> = 500–20,000 km range.
+ This would exclude the TEP prediction of λ<sub>T</sub> ~ 4,000 km based on the
+ relaxation of Temporal Topology from Earth's potential well.
+ </li>
 
-        <li>
-            <strong>Ephemeris loophole confirmed:</strong> The ephemeris
-            question splits into two layers with different adjudicators.
-            (i) <em>GNSS-product provenance</em>: Satellite Laser Ranging
-            (SLR) residuals show no low-frequency spectral concentration or
-            distance-structured daily-aggregation signal when analyzed
-            using sampling-matched methods and demonstrated sensitivity to the predicted optical counterpart. Only a null at that sensitivity can exclude the specified common-clock transfer. The present spectral null alone does not establish a GNSS-product origin (Section 6.3.1.1).
-            (ii) <em>Generic orbit-projection confound</em>: a positive SLR
-            result cannot by itself exclude the wider hypothesis that any
-            satellite-range observable inherits distance-structured
-            residuals from its own orbit-determination chain; adjudicating
-            that layer requires the physical-confound forward model (the
-            orbit/product-error projection kernel) or an orbit-free clock
-            channel such as terrestrial fiber-link or transportable-clock
-            comparisons, which carry no satellite content at all.
-        </li>
-    </ul>
+ <li>
+ <strong>Ephemeris loophole confirmed:</strong> The ephemeris
+ question splits into two layers with different adjudicators.
+ (i) <em>GNSS-product provenance</em>: Satellite Laser Ranging
+ (SLR) residuals show no low-frequency spectral concentration or
+ distance-structured daily-aggregation signal when analyzed
+ using sampling-matched methods and demonstrated sensitivity to the predicted optical counterpart. Only a null at that sensitivity can exclude the specified common-clock transfer. The present spectral null alone does not establish a GNSS-product origin (Section 6.3.1.1).
+ (ii) <em>Generic orbit-projection confound</em>: a positive SLR
+ result cannot by itself exclude the wider hypothesis that any
+ satellite-range observable inherits distance-structured
+ residuals from its own orbit-determination chain; adjudicating
+ that layer requires the physical-confound forward model (the
+ orbit/product-error projection kernel) or an orbit-free clock
+ channel such as terrestrial fiber-link or transportable-clock
+ comparisons, which carry no satellite content at all.
+ </li>
+ </ul>
 </div>
 
 <div
-    class="tier-box"
-    style="
-        border-left: 4px solid #5a8fc7;
-        padding: 15px 20px;
-        margin: 20px 0;
-        background-color: #eef4f9;
-    "
+ class="tier-box"
+ style="
+ border-left: 4px solid #5a8fc7;
+ padding: 15px 20px;
+ margin: 20px 0;
+ background-color: #eef4f9;
+ "
 >
-    <h4 style="margin: 0 0 10px 0; color: #3a6a9c">
-        Tier 2: Synchronization Holonomy (Direct Test)
-    </h4>
+ <h4 style="margin: 0 0 10px 0; color: #3a6a9c">
+ Tier 2: Synchronization Holonomy (Direct Test)
+ </h4>
 
-    <ul style="line-height: 1.8">
-        <li>
-            <strong>Null holonomy at high precision:</strong> Closed-loop
-            one-way time-transfer around triangular geometry (1,000–3,000 km
-            legs) yields null synchronization holonomy ℋ/T<sub>loop</sub> &lt;
-            10<sup>-19</sup> after subtracting all known relativistic effects (Sagnac,
-            Shapiro, gravitational redshift, Lense-Thirring). This would
-            constrain disformal coupling B(φ) below cosmologically interesting
-            levels and exclude the non-integrable proper time prediction
-            (Section 6.3.3).
-        </li>
-    </ul>
+ <ul style="line-height: 1.8">
+ <li>
+ <strong>Null holonomy at high precision:</strong> Closed-loop
+ one-way time-transfer around triangular geometry (1,000–3,000 km
+ legs) yields null synchronization holonomy ℋ/T<sub>loop</sub> &lt;
+ 10<sup>-19</sup> after subtracting all known relativistic effects (Sagnac,
+ Shapiro, gravitational redshift, Lense-Thirring). This would
+ constrain disformal coupling B(φ) below cosmologically interesting
+ levels and exclude the non-integrable proper time prediction
+ (Section 6.3.3).
+ </li>
+ </ul>
 </div>
 
 <div
-    class="tier-box"
-    style="
-        border-left: 4px solid #5a8fc7;
-        padding: 15px 20px;
-        margin: 20px 0;
-        background-color: #eef4f9;
-    "
+ class="tier-box"
+ style="
+ border-left: 4px solid #5a8fc7;
+ padding: 15px 20px;
+ margin: 20px 0;
+ background-color: #eef4f9;
+ "
 >
-    <h4 style="margin: 0 0 10px 0; color: #3a6a9c">
-        Tier 3: Cosmological Falsification (Source-Dependence Channel)
-    </h4>
+ <h4 style="margin: 0 0 10px 0; color: #3a6a9c">
+ Tier 3: Cosmological Falsification (Source-Dependence Channel)
+ </h4>
 
-    <ul style="line-height: 1.8">
-        <li>
-            <strong>CMB-Galaxy source covariance:</strong>
-            Next-generation surveys (CMB-S4 + LSST) showing no systematic
-            dependence on source redshift or variability would exclude the
-            bounded temporal-composite reconstruction channel. The current
-            S<sub>8</sub> offset is a diagnostic to be confronted, not a
-            predicted correspondence.
-        </li>
-    </ul>
+ <ul style="line-height: 1.8">
+ <li>
+ <strong>CMB-Galaxy source covariance:</strong>
+ Next-generation surveys (CMB-S4 + LSST) showing no systematic
+ dependence on source redshift or variability would exclude the
+ bounded temporal-composite reconstruction channel. The current
+ S<sub>8</sub> offset is a diagnostic to be confronted, not a
+ predicted correspondence.
+ </li>
+ </ul>
 </div>
 
 <p style="margin-top: 20px; font-style: italic">
-    <strong>Framework Scope:</strong> Tier 1 tests the GNSS evidence base,
-    Tier 2 tests the synchronization-holonomy mechanism, and Tier 3 tests
-    the bounded weak-lensing source-dependence channel. Failure of a single
-    Tier 1 criterion is sufficient to exclude the GNSS evidence base; a null
-    Tier 3 result constrains that channel without deciding the dynamical
-    sector.
+ <strong>Framework Scope:</strong> Tier 1 tests the GNSS evidence base,
+ Tier 2 tests the synchronization-holonomy mechanism, and Tier 3 tests
+ the bounded weak-lensing source-dependence channel. Failure of a single
+ Tier 1 criterion is sufficient to exclude the GNSS evidence base; a null
+ Tier 3 result constrains that channel without deciding the dynamical
+ sector.
 </p>
 
 <h2>6.2 Consequences of Failed Replication</h2>
 
 <p>
-    If independent groups cannot replicate the raw RINEX signal, this would
-    indicate one of several possibilities: a subtle processing artifact specific
-    to the present pipeline that was not identified, a statistical fluctuation
-    in the particular dataset selection, or an unidentified systematic in the
-    cross-spectral analysis method.
+ If independent groups cannot replicate the raw RINEX signal, this would
+ indicate one of several possibilities: a subtle processing artifact specific
+ to the present pipeline that was not identified, a statistical fluctuation
+ in the particular dataset selection, or an unidentified systematic in the
+ cross-spectral analysis method.
 </p>
 
 <p>
-    In such a scenario, TEP would lose its primary empirical support. The
-    theoretical framework would remain mathematically consistent but empirically
-    unmotivated, and the cosmological predictions would become untestable
-    speculation. This outcome would represent the scientific method working as
-    intended.
+ In such a scenario, TEP would lose its primary empirical support. The
+ theoretical framework would remain mathematically consistent but empirically
+ unmotivated, and the cosmological predictions would become untestable
+ speculation. This outcome would represent the scientific method working as
+ intended.
 </p>
 
 <h2>6.3 Three-Tier Experimental Strategy</h2>
 
 <p>
-    TEP can be confirmed or excluded through a coordinated experimental program
-    organized by urgency and discriminating power.
+ TEP can be confirmed or excluded through a coordinated experimental program
+ organized by urgency and discriminating power.
 </p>
 
 <h3>6.3.1 Tier 1: Immediate Replication</h3>
 
 <p>
-    The most urgent priority is independent replication. If independent research
-    groups cannot replicate the raw RINEX signal, the GNSS evidence base is
-    excluded and TEP loses its primary empirical support.
+ The most urgent priority is independent replication. If independent research
+ groups cannot replicate the raw RINEX signal, the GNSS evidence base is
+ excluded and TEP loses its primary empirical support.
 </p>
 
 <p>
-    Required tests include independent clock analysis using either raw
-    carrier-phase data (RINEX files with SPP processing) or processed clock
-    solutions (CLK files from independent analysis centers), multi-constellation
-    cross-check (verifying that the signal appears identically in GPS, GLONASS,
-    Galileo, and BeiDou), and cross-center consistency (confirming
-    CODE/IGS/ESA/JPL agreement with CV $\lt$ 20%). Both RINEX and CLK approaches
-    provide valid replication pathways; the key requirement is independence from
-    the original analysis pipeline.
+ Required tests include independent clock analysis using either raw
+ carrier-phase data (RINEX files with SPP processing) or processed clock
+ solutions (CLK files from independent analysis centers), multi-constellation
+ cross-check (verifying that the signal appears identically in GPS, GLONASS,
+ Galileo, and BeiDou), and cross-center consistency (confirming
+ CODE/IGS/ESA/JPL agreement with CV $\lt$ 20%). Both RINEX and CLK approaches
+ provide valid replication pathways; the key requirement is independence from
+ the original analysis pipeline.
 </p>
 
 <p>
-    These tests can be performed by any institution with GNSS processing
-    capability, including IGS, NIST, PTB, SYRTE, and JPL. The publicly available
-    data (both raw RINEX observations and processed CLK solutions) enable
-    independent verification of the λ<sub>T</sub> ≈ 4,000 km exponential decay, and the
-    analysis can be completed in weeks using standard GNSS processing tools.
+ These tests can be performed by any institution with GNSS processing
+ capability, including IGS, NIST, PTB, SYRTE, and JPL. The publicly available
+ data (both raw RINEX observations and processed CLK solutions) enable
+ independent verification of the λ<sub>T</sub> ≈ 4,000 km exponential decay, and the
+ analysis can be completed in weeks using standard GNSS processing tools.
 </p>
 
 <h4>6.3.1.1 Addressing the Ephemeris Loophole</h4>
 
 <p>
-    A legitimate concern exists regarding the Single Point Positioning
-    test: SPP relies on broadcast ephemerides generated by control
-    segments using network adjustments. If the artifact originates in the
-    broadcast orbit determination, SPP would reproduce rather than eliminate it.
-    This represents a potential systematic loophole requiring independent
-    check.
+ A legitimate concern exists regarding the Single Point Positioning
+ test: SPP relies on broadcast ephemerides generated by control
+ segments using network adjustments. If the artifact originates in the
+ broadcast orbit determination, SPP would reproduce rather than eliminate it.
+ This represents a potential systematic loophole requiring independent
+ check.
 </p>
 
 <p>
-    Satellite Laser Ranging (SLR) provides the adjudicating test at the
-    product level, within a precisely stated scope. SLR is a purely
-    geometric, optical measurement independent of the GNSS microwave clock
-    and ephemeris loop: its satellites are passive retroreflectors, and its
-    orbits are determined from the laser ranges themselves — a
-    processing chain wholly disjoint from the GNSS broadcast and precise
-    products in which an ephemeris artifact would have to live. Within the
-    conformal channel, however, the SLR residual probes the same
-    endpoint-clock sector as GNSS: the ground event timer is itself a
-    clock, so a physical clock-rate field enters both observables at
-    co-located sites. The test therefore discriminates provenance rather
-    than sector: correlation structure present in SLR cannot originate in
-    the GNSS products, while structure absent at demonstrated sensitivity
-    supports a GNSS-product artifact.
+ Satellite Laser Ranging (SLR) provides the adjudicating test at the
+ product level, within a precisely stated scope. SLR is a purely
+ geometric, optical measurement independent of the GNSS microwave clock
+ and ephemeris loop: its satellites are passive retroreflectors, and its
+ orbits are determined from the laser ranges themselves — a
+ processing chain wholly disjoint from the GNSS broadcast and precise
+ products in which an ephemeris artifact would have to live. Within the
+ conformal channel, however, the SLR residual probes the same
+ endpoint-clock sector as GNSS: the ground event timer is itself a
+ clock, so a physical clock-rate field enters both observables at
+ co-located sites. The test therefore discriminates provenance rather
+ than sector: correlation structure present in SLR cannot originate in
+ the GNSS products, while structure absent at demonstrated sensitivity
+ supports a GNSS-product artifact.
 </p>
 
 <p>
-    Proposed Tier 1.5 Test: Correlate GNSS clock residuals with SLR range
-    residuals for co-located or nearby stations. The International Laser Ranging
-    Service (ILRS) operates approximately 40 SLR stations globally, with several
-    co-located with IGS GNSS stations. Analysis would proceed as follows: (1)
-    Extract SLR range residuals after precise orbit determination; (2) Compute
-    cross-correlation between SLR residuals and GNSS clock residuals for station
-    pairs as a function of distance; (3) Test whether the exponential decay
-    structure (λ<sub>T</sub> ≈ 4,000 km) appears in SLR data.
+ Proposed Tier 1.5 Test: Correlate GNSS clock residuals with SLR range
+ residuals for co-located or nearby stations. The International Laser Ranging
+ Service (ILRS) operates approximately 40 SLR stations globally, with several
+ co-located with IGS GNSS stations. Analysis would proceed as follows: (1)
+ Extract SLR range residuals after precise orbit determination; (2) Compute
+ cross-correlation between SLR residuals and GNSS clock residuals for station
+ pairs as a function of distance; (3) Test whether the exponential decay
+ structure (λ<sub>T</sub> ≈ 4,000 km) appears in SLR data.
 </p>
 
 <p>
-    Expected Outcome: If TEP is correct and the signal reflects physical
-    clock-rate modulation, SLR residuals should show distance-structured
-    correlations because the laser round-trip time depends on both the satellite
-    orbit and the ground station clock. If the signal is a GNSS-product
-    artifact, SLR residuals (which use independent orbit determination)
-    should show no correlation structure. Two qualifications bound the
-    verdict: the SLR measurement must reach the demonstrated sensitivity
-    for the GNSS-scale correlation before a null excludes the physical
-    reading, and an SLR-positive outcome remains degenerate with the
-    satellite-generic orbit-projection confound —
-    orbit-determination errors imprint spatially structured residuals on
-    any satellite-range observable. The differing orbit geometry of the
-    two systems (GNSS in medium Earth orbit, LAGEOS-class targets in low
-    Earth orbit) makes the correlation scale itself diagnostic: a common
-    λ<sub>T</sub> across independent orbit-determination chains
-    indicates station-level rather than product-level origin. Final
-    closure of the generic confound rests with the physical-confound
-    forward model or the orbit-free channel above. The test can be
-    performed with existing ILRS data.
+ Expected Outcome: If TEP is correct and the signal reflects physical
+ clock-rate modulation, SLR residuals should show distance-structured
+ correlations because the laser round-trip time depends on both the satellite
+ orbit and the ground station clock. If the signal is a GNSS-product
+ artifact, SLR residuals (which use independent orbit determination)
+ should show no correlation structure. Two qualifications bound the
+ verdict: the SLR measurement must reach the demonstrated sensitivity
+ for the GNSS-scale correlation before a null excludes the physical
+ reading, and an SLR-positive outcome remains degenerate with the
+ satellite-generic orbit-projection confound —
+ orbit-determination errors imprint spatially structured residuals on
+ any satellite-range observable. The differing orbit geometry of the
+ two systems (GNSS in medium Earth orbit, LAGEOS-class targets in low
+ Earth orbit) makes the correlation scale itself diagnostic: a common
+ λ<sub>T</sub> across independent orbit-determination chains
+ indicates station-level rather than product-level origin. Final
+ closure of the generic confound rests with the physical-confound
+ forward model or the orbit-free channel above. The test can be
+ performed with existing ILRS data.
 </p>
 
 <h3>6.3.2 Tier 2: Direct Holonomy Test</h3>
 
 <p>
-    The triangle holonomy test provides the most direct discrimination between
-    TEP and artifact hypotheses by measuring synchronization non-closure via
-    closed-loop, multi-leg, one-way time-transfer. The proposed geometry
-    involves two ground stations separated by 1,000–3,000 km plus a MEO
-    satellite. The target sensitivity is σ(H)/T<sub>loop</sub> ≤ 10<sup>−19</sup>
-    after averaging, with a signal forecast of H/T<sub>loop</sub> ~
-    10<sup>−16</sup>–10<sup>−18</sup> for parameters saturating current bounds
-    (canonical $B_0 = +1$ dressed closure predicts $H/T_{\rm loop} \approx 3.8 \times 10^{-18}$, $|H_{\rm resid}| = 2.54 \times 10^{-20}\text{ s}$ on a $2{,}000\text{ km}$ reference loop; Paper 0 Step 88).
-    This test requires a dedicated mission.
+ The triangle holonomy test provides the most direct discrimination between
+ TEP and artifact hypotheses by measuring synchronization non-closure via
+ closed-loop, multi-leg, one-way time-transfer. The proposed geometry
+ involves two ground stations separated by 1,000–3,000 km plus a MEO
+ satellite. The target sensitivity is σ(H)/T<sub>loop</sub> ≤ 10<sup>−19</sup>
+ after averaging, with a signal forecast of H/T<sub>loop</sub> ~
+ 10<sup>−16</sup>–10<sup>−18</sup> for parameters saturating current bounds
+ (canonical $B_0 = +1$ dressed closure predicts $H/T_{\rm loop} \approx 3.8 \times 10^{-18}$, $|H_{\rm resid}| = 2.54 \times 10^{-20}\text{ s}$ on a $2{,}000\text{ km}$ reference loop; Paper 0 Step 88).
+ This test requires a dedicated mission.
 </p>
 
 <h3>6.3.3 Tier 3: Cosmological Testing</h3>
 
 <p>
-    CMB-S4 combined with LSST weak lensing would test for source-dependent
-    kinematic noise. The discriminator is covariance with source redshift and
-    variability, not a universal 3–5% downward shift: the bounded Paper 4
-    temporal-composite channel is below the observed mean S<sub>8</sub>
-    discrepancy, while the implemented Paper 18 posterior lies above the
-    DES-Y3/KiDS-1000 central values under a CDM-containing likelihood. The
-    current S<sub>8</sub> difference is therefore a live diagnostic and
-    falsification target, not a demonstrated TEP correspondence. Absence of
-    the predicted source-class covariance at Stage-IV precision would
-    exclude this kinematic-noise channel.
+ CMB-S4 combined with LSST weak lensing would test for source-dependent
+ kinematic noise. The discriminator is covariance with source redshift and
+ variability, not a universal 3–5% downward shift: the bounded Paper 4
+ temporal-composite channel is below the observed mean S<sub>8</sub>
+ discrepancy, while the implemented Paper 18 posterior lies above the
+ DES-Y3/KiDS-1000 central values under a CDM-containing likelihood. The
+ current S<sub>8</sub> difference is therefore a live diagnostic and
+ falsification target, not a demonstrated TEP correspondence. Absence of
+ the predicted source-class covariance at Stage-IV precision would
+ exclude this kinematic-noise channel.
 </p>
 
 <h2>6.4 Path to Resolution</h2>
@@ -271,204 +271,203 @@
 <p>Table 10 summarizes the experimental program and its decision structure.</p>
 
 <table>
-    <caption>
-        Table 10. Three-tier experimental program for TEP testing.
-    </caption>
-    <thead>
-        <tr>
-            <th>Tier</th>
-            <th>Test</th>
-            <th>Null-Result Threshold</th>
-            <th>What It Would Exclude</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan="3">Tier 1</td>
-            <td>Raw carrier-phase replication</td>
-            <td>Signal absent</td>
-            <td>Entire GNSS evidence base</td>
-        </tr>
-        <tr>
-            <td>Multi-constellation cross-check</td>
-            <td>Different λ across constellations</td>
-            <td>Universal coupling</td>
-        </tr>
-        <tr>
-            <td>SLR ephemeris check (GNSS-product provenance)</td>
-            <td>No correlation in SLR residuals at demonstrated
-                sensitivity</td>
-            <td>Physical-clock origin; the generic orbit-projection
-                confound is excluded separately by the forward-model /
-                orbit-free test</td>
-        </tr>
-        <tr>
-            <td>Tier 2</td>
-            <td>Triangle holonomy test</td>
-            <td>Null $\lt$ 10<sup>−19</sup></td>
-            <td>Holonomy mechanism</td>
-        </tr>
-        <tr>
-            <td>Tier 3</td>
-            <td>CMB-S4 + LSST source covariance</td>
-            <td>No redshift/variability dependence</td>
-            <td>Temporal-composite reconstruction</td>
-        </tr>
-    </tbody>
+ <caption>
+ Table 10. Three-tier experimental program for TEP testing.
+ </caption>
+ <thead>
+ <tr>
+ <th>Tier</th>
+ <th>Test</th>
+ <th>Null-Result Threshold</th>
+ <th>What It Would Exclude</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td rowspan="3">Tier 1</td>
+ <td>Raw carrier-phase replication</td>
+ <td>Signal absent</td>
+ <td>Entire GNSS evidence base</td>
+ </tr>
+ <tr>
+ <td>Multi-constellation cross-check</td>
+ <td>Different λ across constellations</td>
+ <td>Universal coupling</td>
+ </tr>
+ <tr>
+ <td>SLR ephemeris check (GNSS-product provenance)</td>
+ <td>No correlation in SLR residuals at demonstrated
+ sensitivity</td>
+ <td>Physical-clock origin; the generic orbit-projection
+ confound is excluded separately by the forward-model /
+ orbit-free test</td>
+ </tr>
+ <tr>
+ <td>Tier 2</td>
+ <td>Triangle holonomy test</td>
+ <td>Null $\lt$ 10<sup>−19</sup></td>
+ <td>Holonomy mechanism</td>
+ </tr>
+ <tr>
+ <td>Tier 3</td>
+ <td>CMB-S4 + LSST source covariance</td>
+ <td>No redshift/variability dependence</td>
+ <td>Temporal-composite reconstruction</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    Tier 1 tests determine whether TEP survives as a viable hypothesis. If all
-    three Tier 1 tests confirm the signal, Tier 2 tests discriminate among
-    mechanisms. Tier 3 tests probe the cosmological regime. A definitive
-    verdict—confirmation or exclusion—is achievable through this coordinated
-    program.
+ Tier 1 tests determine whether TEP survives as a viable hypothesis. If all
+ three Tier 1 tests confirm the signal, Tier 2 tests discriminate among
+ mechanisms. Tier 3 tests probe the cosmological regime. A definitive
+ verdict—confirmation or exclusion—is achievable through this coordinated
+ program.
 </p>
 
 <h2>6.5 Prediction Provenance Register</h2>
 
 <p>
-    The pre-specification record is anchored to the immutable, timestamped
-    version history of the public Zenodo deposits rather than asserted. Each
-    tested expectation is mapped below to the earliest versioned manuscript
-    section containing it, with deposit timestamps (UTC) and version DOIs that
-    are independently checkable through the Zenodo API. All Paper 0
-    framework-level and pre-analysis entries (2025-08-21 through 2025-09-15,
-    culminating in Paper 0 v0.4) strictly precede the first public deposit of
-    the GNSS analysis (Paper 1 v0.1, deposited 2025-09-17, DOI
-    10.5281/zenodo.17127230, which already reports the multi-center correlation
-    analysis across 74.5 million station-pair measurements, $\lambda = 3{,}399\text{–}3{,}533$ km,
-    and $R^2 = 0.921\text{–}0.974$). Subsequent diagnostics introduced within the
-    Paper 1 v0.1–v0.6-alpha analysis sequence (2025-09-17 through 2025-09-22)—including
-    directional anisotropy (first reported in v0.1), the orbital-velocity
-    negative-sign expectation (first publicly deposited alongside the measured
-    correlations in Paper 1 v0.5 on 2025-09-21, DOI 10.5281/zenodo.17170965,
-    §3.6, and retained in v0.6-alpha on 2025-09-22), and the broad
-    $1{,}000\text{–}10{,}000$ km search window (v0.6-alpha, §1.2)—are explicitly
-    classified as within-analysis or framework-motivated a posteriori entries
-    rather than independently pre-registered predictions. The complete version
-    timeline is distributed as a machine-readable artifact
-    (<code>results/prediction_provenance.json</code>) so that the ordering can
-    be verified without trusting this manuscript.
+ The pre-specification record is anchored to the immutable, timestamped
+ version history of the public Zenodo deposits rather than asserted. Each
+ tested expectation is mapped below to the earliest versioned manuscript
+ section containing it, with deposit timestamps (UTC) and version DOIs that
+ are independently checkable through the Zenodo API. All Paper 0
+ framework-level and pre-analysis entries (2025-08-21 through 2025-09-15,
+ culminating in Paper 0 v0.4) strictly precede the first public deposit of
+ the GNSS analysis (Paper 1 v0.1, deposited 2025-09-17, DOI
+ 10.5281/zenodo.17127230, which already reports the multi-center correlation
+ analysis across 74.5 million station-pair measurements, $\lambda = 3{,}399\text{–}3{,}533$ km,
+ and $R^2 = 0.921\text{–}0.974$). Subsequent diagnostics introduced within the
+ Paper 1 v0.1–v0.6-alpha analysis sequence (2025-09-17 through 2025-09-22)—including
+ directional anisotropy (first reported in Paper 1 v0.1), the orbital-velocity
+ negative-sign expectation (first publicly deposited alongside the measured
+ correlations in Paper 1 v0.5 on 2025-09-21, DOI 10.5281/zenodo.17170965,
+ §3.6, and retained in Paper 1 v0.6-alpha on 2025-09-22), and the broad
+ $1{,}000\text{–}10{,}000$ km search window (Paper 1 v0.6-alpha, §1.2)—are explicitly
+ classified as within-analysis or framework-motivated a posteriori entries
+ rather than independently pre-registered predictions. The complete version
+ timeline is distributed as a machine-readable artifact
+ (<code>results/prediction_provenance.json</code>) so that the ordering can
+ be verified without trusting this manuscript.
 </p>
 
 <table>
-    <caption>
-        Table 11. Prediction provenance register: each tested expectation
-        mapped to its earliest versioned statement and provenance class. Deposit
-        timestamps are immutable per version DOI.
-    </caption>
-    <thead>
-        <tr>
-            <th>Tested expectation</th>
-            <th>Earliest versioned statement &amp; provenance class</th>
-            <th>Deposit (UTC)</th>
-            <th>Version DOI</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Distance-correlated clock-network residuals (observable class;
-                cross-spectral estimator, 3-D distance binning, multi-center
-                cross-validation)</td>
-            <td>Paper 0 v0.4 (Marseille), §E Phase I (pre-analysis, preceding
-                Paper 1 v0.1 by two days)</td>
-            <td>2025-09-15</td>
-            <td>10.5281/zenodo.17121655</td>
-        </tr>
-        <tr>
-            <td>Exponential spatial decay template,
-                $C(r)=A\exp(-r/\lambda)+C_0$</td>
-            <td>Paper 0 v0.4 (Marseille), §E Phase I (pre-analysis)</td>
-            <td>2025-09-15</td>
-            <td>10.5281/zenodo.17121655</td>
-        </tr>
-        <tr>
-            <td>Correlation-length forecast, screening-parameterized
-                $\lambda\sim2{,}000$–$3{,}000$ km</td>
-            <td>Paper 0 v0.4 (Marseille), §E forecast (pre-analysis)</td>
-            <td>2025-09-15</td>
-            <td>10.5281/zenodo.17121655</td>
-        </tr>
-        <tr>
-            <td>Multi-center parameter consistency ($\lt$ 5% variation)</td>
-            <td>Paper 0 v0.4 (Marseille), §E forecast (pre-analysis)</td>
-            <td>2025-09-15</td>
-            <td>10.5281/zenodo.17121655</td>
-        </tr>
-        <tr>
-            <td>Achromatic universality (coupling not
-                frequency-selective)</td>
-            <td>Paper 0 v0.1 (Guyana), axiom A4 universal coupling (framework
-                consequence, pre-analysis)</td>
-            <td>2025-08-21</td>
-            <td>10.5281/zenodo.16921912</td>
-        </tr>
-        <tr>
-            <td>Absence of $GM/r^2$ and $GM/r^3$ scaling in clock
-                correlations (selectivity profile)</td>
-            <td>Paper 0 v0.1 (Guyana), axioms A1–A4: conformal clock-sector
-                coupling is not a fifth-force channel (framework consequence,
-                pre-analysis)</td>
-            <td>2025-08-21</td>
-            <td>10.5281/zenodo.16921912</td>
-        </tr>
-        <tr>
-            <td>Annual orbital-phase directional structure</td>
-            <td>Paper 0 v0.1+ permits a background direction (framework
-                consequence, pre-analysis); the recovered phase near Earth's
-                aphelion velocity tangent is a measured identification and does
-                not identify the directed CMB rest frame</td>
-            <td>2025-08-21</td>
-            <td>10.5281/zenodo.16921912</td>
-        </tr>
-        <tr>
-            <td>Directional anisotropy of the correlation field (ecliptic
-                EW&gt;NS ordering)</td>
-            <td>Paper 1 v0.1 (Jaipur), directional anisotropy analysis (retained
-                in v0.6-alpha §3.2); within-analysis sequence, with the ecliptic
-                EW&gt;NS ordering ($2.16$) as a measured outcome</td>
-            <td>2025-09-17</td>
-            <td>10.5281/zenodo.17127230</td>
-        </tr>
-        <tr>
-            <td>Velocity-dependent coupling: EW/NS anisotropy anticorrelates
-                with Earth's orbital speed (negative sign)</td>
-            <td>Paper 1 v0.5 (Jaipur), §3.6 (retained in v0.6-alpha §3.6),
-                deposited alongside the reported negative correlations
-                ($r=-0.546, -0.638, -0.512$); framework-motivated a posteriori
-                evidence (basis in Paper 0 v0.1 velocity-dependent time
-                transport, not independently pre-registered before Paper 1
-                v0.1)</td>
-            <td>2025-09-21 (framework 2025-08-21)</td>
-            <td>10.5281/zenodo.17170965; 10.5281/zenodo.16921912</td>
-        </tr>
-        <tr>
-            <td>Broad correlation-length search range
-                $\lambda=1{,}000$–$10{,}000$ km</td>
-            <td>Paper 1 v0.6-alpha (Jaipur), §1.2 (within-analysis revision
-                post-v0.1; non-discriminating search window)</td>
-            <td>2025-09-22</td>
-            <td>10.5281/zenodo.17174802</td>
-        </tr>
-    </tbody>
+ <caption>
+ Table 11. Prediction provenance register: each tested expectation
+ mapped to its earliest versioned statement and provenance class. Deposit
+ timestamps are immutable per version DOI.
+ </caption>
+ <thead>
+ <tr>
+ <th>Tested expectation</th>
+ <th>Earliest versioned statement &amp; provenance class</th>
+ <th>Deposit (UTC)</th>
+ <th>Version DOI</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Distance-correlated clock-network residuals (observable class;
+ cross-spectral estimator, 3-D distance binning, multi-center
+ cross-validation)</td>
+ <td>Paper 0 v0.4 (Marseille), §E Phase I (pre-analysis, preceding
+ Paper 1 v0.1 by two days)</td>
+ <td>2025-09-15</td>
+ <td>10.5281/zenodo.17121655</td>
+ </tr>
+ <tr>
+ <td>Exponential spatial decay template,
+ $C(r)=A\exp(-r/\lambda)+C_0$</td>
+ <td>Paper 0 v0.4 (Marseille), §E Phase I (pre-analysis)</td>
+ <td>2025-09-15</td>
+ <td>10.5281/zenodo.17121655</td>
+ </tr>
+ <tr>
+ <td>Correlation-length forecast, screening-parameterized
+ $\lambda\sim2{,}000$–$3{,}000$ km</td>
+ <td>Paper 0 v0.4 (Marseille), §E forecast (pre-analysis)</td>
+ <td>2025-09-15</td>
+ <td>10.5281/zenodo.17121655</td>
+ </tr>
+ <tr>
+ <td>Multi-center parameter consistency ($\lt$ 5% variation)</td>
+ <td>Paper 0 v0.4 (Marseille), §E forecast (pre-analysis)</td>
+ <td>2025-09-15</td>
+ <td>10.5281/zenodo.17121655</td>
+ </tr>
+ <tr>
+ <td>Achromatic universality (coupling not
+ frequency-selective)</td>
+ <td>Paper 0 v0.1 (Guyana), axiom A4 universal coupling (framework
+ consequence, pre-analysis)</td>
+ <td>2025-08-21</td>
+ <td>10.5281/zenodo.16921912</td>
+ </tr>
+ <tr>
+ <td>Absence of $GM/r^2$ and $GM/r^3$ scaling in clock
+ correlations (selectivity profile)</td>
+ <td>Paper 0 v0.1 (Guyana), axioms A1–A4: conformal clock-sector
+ coupling is not a fifth-force channel (framework consequence,
+ pre-analysis)</td>
+ <td>2025-08-21</td>
+ <td>10.5281/zenodo.16921912</td>
+ </tr>
+ <tr>
+ <td>Annual orbital-phase directional structure</td>
+ <td>Paper 0 v0.1+ permits a background direction (framework
+ consequence, pre-analysis); the recovered phase near Earth's
+ aphelion velocity tangent is a measured identification and does
+ not identify the directed CMB rest frame</td>
+ <td>2025-08-21</td>
+ <td>10.5281/zenodo.16921912</td>
+ </tr>
+ <tr>
+ <td>Directional anisotropy of the correlation field (ecliptic
+ EW&gt;NS ordering)</td>
+ <td>Paper 1 v0.1 (Jaipur), directional anisotropy analysis (retained
+ in Paper 1 v0.6-alpha §3.2); within-analysis sequence, with the ecliptic
+ EW&gt;NS ordering ($2.16$) as a measured outcome</td>
+ <td>2025-09-17</td>
+ <td>10.5281/zenodo.17127230</td>
+ </tr>
+ <tr>
+ <td>Velocity-dependent coupling: EW/NS anisotropy anticorrelates
+ with Earth's orbital speed (negative sign)</td>
+ <td>Paper 1 v0.5 (Jaipur), §3.6 (retained in Paper 1 v0.6-alpha §3.6),
+ deposited alongside the reported negative correlations
+ ($r=-0.546, -0.638, -0.512$); framework-motivated a posteriori
+ evidence (basis in Paper 0 v0.1 velocity-dependent time
+ transport, not independently pre-registered before Paper 1 v0.1)</td>
+ <td>2025-09-21 (framework 2025-08-21)</td>
+ <td>10.5281/zenodo.17170965; 10.5281/zenodo.16921912</td>
+ </tr>
+ <tr>
+ <td>Broad correlation-length search range
+ $\lambda=1{,}000$–$10{,}000$ km</td>
+ <td>Paper 1 v0.6-alpha (Jaipur), §1.2 (within-analysis revision
+ post-Paper 1 v0.1; non-discriminating search window)</td>
+ <td>2025-09-22</td>
+ <td>10.5281/zenodo.17174802</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    Distinguishing the timestamped pre-analysis record from within-analysis
-    identifications clarifies the evidential structure. Strictly fixed before
-    the first public GNSS analysis deposit (Paper 1 v0.1, 2025-09-17) were the
-    observable class, the cross-spectral 3-D binning estimator, the finite-scale
-    decay search, the screening-parameterized correlation-length forecast
-    ($2{,}000\text{–}3{,}000$ km), the $\lt$ 5% cross-centre criterion,
-    achromatic universality, and the $GM/r^2$ / $GM/r^3$ selectivity null. Of
-    the quantitative pre-analysis forecasts, the $2{,}000\text{–}3{,}000$ km
-    band and the $\lt$ 5% cross-centre criterion were not met in full, while
-    the 25-year kernel preference falls in the derived Matérn/Gaussian family
-    rather than the historical exponential template (Table 5). The orbital-velocity
-    anticorrelation ($r = -0.888$; strictly non-overlapping 30-day decimated subsets $r = -0.930$ to $-0.857$, $p = 1.19\times 10^{-5}$–$7.51\times 10^{-4}$ [$3.37$–$4.38\sigma$]; exact 30-day boxcar window-overlap $N_{\rm eff} = 11.33$, parametric $p = 2.00\times 10^{-4}$ [$3.72\sigma$], covariance Monte Carlo $p_{\rm 2s} = 1.5\times 10^{-5}$ [$4.33\sigma$]; regression-residual AR(1) Monte Carlo $p_{\rm 2s} = 6.5\times 10^{-5}$ [$3.99\sigma$]; conditional phase-only FFT directional $p=0.080$, IAAFT directional $p=0.051$; Southern strata locking within $0.32$–$0.85^\circ$ of perihelion anti-phase at exact circular-shift $p = 0.0294$), the ecliptic EW &gt; NS
-    ordering ($2.16$), and the recovered annual phase stand as strong
-    framework-motivated a posteriori evidence corroborated across independent
-    processing chains and the 25-year longitudinal baseline, rather than
-    independently pre-registered predictions.
+ Distinguishing the timestamped pre-analysis record from within-analysis
+ identifications clarifies the evidential structure. Strictly fixed before
+ the first public GNSS analysis deposit (Paper 1 v0.1, 2025-09-17) were the
+ observable class, the cross-spectral 3-D binning estimator, the finite-scale
+ decay search, the screening-parameterized correlation-length forecast
+ ($2{,}000\text{–}3{,}000$ km), the $\lt$ 5% cross-centre criterion,
+ achromatic universality, and the $GM/r^2$ / $GM/r^3$ selectivity null. Of
+ the quantitative pre-analysis forecasts, the $2{,}000\text{–}3{,}000$ km
+ band and the $\lt$ 5% cross-centre criterion were not met in full, while
+ the 25-year kernel preference falls in the derived Matérn/Gaussian family
+ rather than the historical exponential template (Table 5). The orbital-velocity
+ anticorrelation ($r = -0.888$; strictly non-overlapping 30-day decimated subsets $r = -0.930$ to $-0.857$, $p = 1.19\times 10^{-5}$–$7.51\times 10^{-4}$ [$3.37$–$4.38\sigma$]; exact 30-day boxcar window-overlap $N_{\rm eff} = 11.33$, parametric $p = 2.00\times 10^{-4}$ [$3.72\sigma$], covariance Monte Carlo $p_{\rm 2s} = 1.5\times 10^{-5}$ [$4.33\sigma$]; regression-residual AR(1) Monte Carlo $p_{\rm 2s} = 6.5\times 10^{-5}$ [$3.99\sigma$]; conditional phase-only FFT directional $p=0.080$, IAAFT directional $p=0.051$; Southern strata locking within $0.32$–$0.85^\circ$ of perihelion anti-phase at exact circular-shift $p = 0.0294$), the ecliptic EW &gt; NS
+ ordering ($2.16$), and the recovered annual phase stand as strong
+ framework-motivated a posteriori evidence corroborated across independent
+ processing chains and the 25-year longitudinal baseline, rather than
+ independently pre-registered predictions.
 </p>

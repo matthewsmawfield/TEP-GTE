@@ -1,7 +1,7 @@
 # Global Time Echoes: Empirical Synthesis
 **Matthew Lukin Smawfield**
-Version: v0.9 (Singapore)
-First published: 21 December 2025 · Last updated: 15 December 2026
+Version: v0.10 (Singapore)
+First published: 21 December 2025 · Last updated: 27 December 2026
 DOI: 10.5281/zenodo.18004832
 
 ---
@@ -41,7 +41,7 @@ conditional single-cycle phase-only FFT directional p = 0.080, IAAFT directional
 Southern strata lock within 0.32–0.85° of perihelion anti-phase and hit the exact circular-shift floor p = 0.0294); a descriptive annual-phase
 direction near Earth's aphelion velocity tangent (RA = 6°, Dec = +4°,
 r = +0.7465 vs. fixed aphelion-tangent r = +0.7377, top 0.04% of grid directions on the folded seasonal curve; full-sky look-elsewhere surrogate p = 0.88, with the physical 369.82 km/s CMB-dipole template weak and anti-phase at r = −0.257, the Solar Apex null, and MGEX projection-degenerate);
-outer-planet opposition null controls (47 eligible oppositions, 2000–2024: estimator- and season-matched ±15-day contrast 1.07×, p = 0.43; exact same-DOY twins p = 0.69; GM/r² and GM/r³ scaling null, p > 0.5; alongside a continuous daily planetary-potential correlation r = +0.116, p = 0.012); preliminary 18.6-year lunar nutation coupling (R² = 0.6523 exact-phase, 0.5920 pair-weighted; F-test p = 0.0086, permutation p = 0.0014 over 1.36 cycles); an optical-domain consistency test from passive Satellite Laser Ranging (spectral bound $\delta A \lt 1.82\times 10^{-8}$ alongside positive cross-satellite correlations below 5,000 km, $+0.041$ to $+0.082$, turning over to $+0.007$, $-0.016$, $-0.019$ beyond $R_T(M_\oplus)\approx4{,}146$ km with combined label-swap $z=-5.80$; the current real-epoch $\sigma=1$ forward model passes all 15 gates and reproduces this positive-to-negative morphology, but does not derive the physical field amplitude or rerun the ILRS orbit solution); pulsar spin-down
+outer-planet opposition null controls (47 eligible oppositions, 2000–2024: estimator- and season-matched ±15-day contrast 1.07×, p = 0.43; exact same-DOY twins p = 0.69; GM/r² and GM/r³ scaling null, p > 0.5; alongside a continuous daily planetary-potential correlation r = +0.116, p = 0.012); preliminary 18.6-year lunar nutation coupling (R² = 0.6523 exact-phase, 0.5920 pair-weighted; F-test p = 0.0086, permutation p = 0.0010 over 1.36 cycles); an optical-domain consistency test from passive Satellite Laser Ranging (spectral bound $\delta A \lt 1.82\times 10^{-8}$ alongside positive cross-satellite correlations below 5,000 km, $+0.041$ to $+0.082$, turning over to $+0.007$, $-0.016$, $-0.019$ beyond $R_T(M_\oplus)\approx4{,}146$ km with combined label-swap $z=-5.80$; the current real-epoch $\sigma=1$ forward model passes 8 of 9 predeclared gates (registered partial closure) while reproducing the positive-to-negative near-to-far morphology, but does not derive the physical field amplitude or rerun the ILRS orbit solution); pulsar spin-down
 excess (exploratory channel); and host-potential H<sub>0</sub> correlation. On the held-out MGEX product the distance-structured coherence replicates (λ = 1,925 ± 123 km, R² = 0.731), while orbital coupling also replicates in the longitude-matched scale-ratio channel (r = −0.623, p = 0.010) and model-free PA difference (r = −0.881, p = 6.6×10⁻⁶); monthly isotropic-scale modulation (p = 0.647), distance-matched anisotropy (p = 0.132), and scale-ratio anisotropy (p = 0.198) remain non-decisive. Raw RINEX Single Point
 Positioning with broadcast ephemerides achieves consistent signal detection
 across all 72 metric combinations (t-statistics up to 112, Cohen's d up to
@@ -57,8 +57,8 @@ pre-analysis Paper 0 expectations of finite-scale distance-structured
 covariance, achromatic universality, and the GM/r² / GM/r³ selectivity
 null are met. The 2,000–3,000 km screening-parameterized forecast
 and the $\lt$ 5% cross-centre criterion are not met. The orbital-velocity
-negative sign (first deposited alongside the measurement in Paper 1 v0.5)
-and ecliptic EW > NS ordering (first reported in Paper 1 v0.1) stand as
+negative sign (first deposited alongside the measurement in Paper 1)
+and ecliptic EW > NS ordering (first reported in Paper 1) stand as
 corroborated framework-motivated a posteriori evidence rather than
 independently pre-registered predictions.
 
@@ -90,7 +90,7 @@ with the non-zero closed-loop holonomy predicted only by the
 non-exact/disformal sector. The empirical evidence presented here
 therefore supports the conformal sector alone.
 
-Paper 16 separately reports a locally repaired, single-sightline phase-closure detection in the disformal/non-exact sector after artifact exclusion. It does not claim continuous nanosecond proper-time circulation, exact $\pi$ quantization, or multi-sightline replication; injection-calibrated transfer efficiency and independent replication remain open. Paper 0 Step 88's kinetically dressed closure keeps canonical $B_0=+1$ within the Cassini bounds ($B_0 \le 18.1$ Shapiro, $B_0 \le 498.3$ Doppler) and predicts $|H_{\rm resid}| = 2.54 \times 10^{-20}$ s on the 2,000 km direction-reversed reference loop, placing the direct continuous-holonomy target in Paper 9's $10^{-18}$ optical-clock regime.
+Paper 16 separately reports a single-sightline phase-closure detection in the disformal/non-exact sector after artifact exclusion. It does not claim continuous nanosecond proper-time circulation, exact $\pi$ quantization, or multi-sightline replication; injection-calibrated transfer efficiency and independent replication remain open. Paper 0 Step 88's kinetically dressed closure keeps canonical $B_0=+1$ within the Cassini bounds ($B_0 \le 18.1$ Shapiro, $B_0 \le 498.3$ Doppler) and predicts $|H_{\rm resid}| = 2.54 \times 10^{-20}$ s on the 2,000 km direction-reversed reference loop, placing the direct continuous-holonomy target in Paper 9's $10^{-18}$ optical-clock regime.
 
 **Evidence Tiers:** A (Paper 0/EXP): Foundational theory with
 pre-specified search ranges; B (GNSS I–III): Primary timing-network
@@ -142,7 +142,7 @@ correlations are expected to be consistent with random noise.
 
 Analysis of 25.3 years of GNSS timing data reveals a different picture. A
 systematic, distance-structured correlation persists in the residuals,
-characterized by a decay length of approximately 4,000 km. Standard GNSS
+characterized by a product-conditioned decay length of 1,925–4,549 km across precise products (anchored near the terrestrial saturation scale R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,146 km). Standard GNSS
 processing explicitly suppresses spatial correlations to optimize
 positioning accuracy. The signal reported here survives precisely because it
 is geometric and differential rather than energetic or common-mode, placing
@@ -377,14 +377,14 @@ pre-specified expectations and theoretical search ranges established in prior th
 λ<sub>T</sub> = 1,000–10,000 km was derived from environmental screening theory before any
 GNSS data analysis was conducted.
 
-The chronology is significant: the TEP theory paper was first deposited in
-August 2025 (v0.1, DOI: 10.5281/zenodo.16921911), and the specific
+The chronology is significant: the TEP theory paper was first deposited on
+21 August 2025 (Paper 0 v0.1, DOI: 10.5281/zenodo.16921912), and the specific
 clock-network correlation forecast—exponential decay with a
 screening-parameterized length and multi-center cross-validation—entered
-the versioned record on 15 September 2025 (v0.4, DOI:
+the versioned record on 15 September 2025 (Paper 0 v0.4, DOI:
 10.5281/zenodo.17121655), two days before the first public deposit of the
 GNSS analysis (Paper 1 v0.1, 17 September 2025, DOI: 10.5281/zenodo.17127230;
-followed by v0.6α on 22 September 2025). The multi-center GNSS
+followed by Paper 1 v0.6-alpha on 22 September 2025, DOI: 10.5281/zenodo.17174802). The multi-center GNSS
 analysis was conducted from September through November
 2025; the 25-year CODE longspan analysis was completed in November 2025; and
 raw RINEX test confirmed the signal in fundamental observables in
@@ -475,9 +475,10 @@ Southern strata lock within 0.32–0.85° of perihelion anti-phase at exact circ
 direction near Earth's aphelion velocity tangent on the CODE product
 (the directed CMB-apex template is anti-phase; the MGEX-product scan is
 projection-degenerate), an SLR optical sensitivity bound with cross-satellite inter-station correlation turnover beyond $R_T(M_\oplus) \approx 4{,}146\text{ km}$ ($z = -5.80$; while the single-station spectral concentration is reproduced by sampling-matched noise),
-planetary event catalogue (56/156 significant under the free-centre
-statistic; catalogue excess attributable to calendar-position sampling
-in season-preserving controls — a bounded channel whose continuous
+planetary event catalogue (56/128 completed historical fits; 68/156
+nominal fits after interior-initialization replay, both descriptive only;
+matched season-preserving controls show the apparent excess is attributable
+to calendar-position sampling — a bounded channel whose continuous
 planetary-potential correlation survives at r = +0.116, p = 0.012), 18.6-year lunar
 preliminary nutation coupling (R² = 0.6523 exact-phase, 0.5920 pair-weighted), pulsar spin-down excess
 (exploratory channel), and
@@ -583,7 +584,7 @@ velocity-dependent, preferred-axis geometric mechanism.
 | Annual-Phase Direction Recovery | RA = 6°, Dec = +4° (r = +0.7465); ~6° from Earth's aphelion velocity tangent (fixed r = +0.7377) | Descriptive geometric phase specificity on the folded 34-bin curve (top 26/65,341 directions); full-sky LEE FFT surrogate p = 0.88; physical 369.82 km/s CMB template r = −0.257; Solar Apex null (r = +0.006) |
 | Optical-Domain Consistency Test | Passive ILRS ranging (Paper 8): spectral bound $\delta A \lt 1.82\times 10^{-8}$; cross-satellite $+0.041$ to $+0.082$ below 5,000 km, turning over to $+0.007$, $-0.016$, $-0.019$ at longer baselines (combined label-swap $z=-5.80$) | Independent hardware and orbit provenance. The time-dependent two-branch real-epoch replay (Paper 8, Step 3.5) reproduces the observed cross-satellite sign pattern bin for bin at fixed SNR, with eight-bin RMSE $0.0399$. Its frozen gate requires two negative far bins in that arm, while the measured signs are positive then negative, so the registered status is `PARTIAL`. |
 | Planetary Alignment Control | 47 eligible oppositions (2000–2024): matched ±15-day contrast 1.07× (p = 0.43), same-DOY twins p = 0.69; continuous r = +0.116 (p = 0.012) | Estimator- and season-matched opposition null consistent with GNSS datum absorption; GM/r² and GM/r³ scaling null (p > 0.5) rules out Newtonian/tidal impulse forcing; broader 156-event free-centre scan reflects seasonal-curve sampling (Papers 2–3) |
-| 18.6-Year Nutation | R² = 0.6523 exact-phase (0.5920 pair-weighted) | Preliminary: F-test p = 0.0086; permutation p = 0.0014 (1.36 cycles, cycle-limited) |
+| 18.6-Year Nutation | R² = 0.6523 exact-phase (0.5920 pair-weighted) | Preliminary: F-test p = 0.0086; permutation p = 0.0010 (1.36 cycles, cycle-limited) |
 | Pulsar Spin-Down Excess | κ<sub>MSP</sub> ~ 10<sup>6</sup> (fitted phenomenological coefficient) | Exploratory: globular-cluster density scaling (Paper 10); the standalone pulsar channel is uninformative — mildly GR-favouring (Paper 34, in preparation) |
 | Host-Potential H<sub>0</sub> Correlation | Fitted environmental response; corrected H<sub>0</sub> conditional on Paper 11's observing chain and anchor weights | Cepheid response (Paper 11) |
 
@@ -623,7 +624,7 @@ Reference-frame discrimination under the corrected convention does not identify 
 
 ## 2.4 Planetary Event Catalogue: Bounded Control Channel
 
-Analysis of 156 planetary conjunction and opposition events yields 56 events (35.9%) exceeding 2σ under the pre-specified free-centre pulse statistic, with 19 surviving family-wide Bonferroni correction. These counts quantify the repeatability of the estimator on the seasonal coherence series rather than event-locked physics, for two reasons established in the audit: (i) the fitted Gaussian pulse centre is unconstrained across the ±120-day window and can latch onto off-event seasonal excursions; (ii) the date-shuffled null destroys the autocorrelation of the seasonal curve and therefore under-controls for calendar position. The season-preserving controls of Paper 3 (Step 2.6b) make this explicit in the raw-RINEX channel: uniform-date nulls on the real 3-year series reproduce a 65.5% pulse-fit rate against 59.5% for real events (p = 0.805), and same-day-of-year calendar twins in non-event years reproduce the event rate exactly (59.46% versus 59.46%), for both the mean-coherence and phase-alignment metrics. The apparent catalogue excess is thus attributable to calendar-position sampling of the underlying annual modulation rather than to discrete planetary impulses.
+The historical 156-window catalogue artifact completed 128 fits, with 28 boundary-initialization failures, and reported 56 nominal ≥2σ fits; replay with the interior initialization now used by Step 2.2 completes all 156 windows and returns 68 nominal ≥2σ fits. These are descriptive outputs of a free-centre estimator on the seasonal coherence series, not event-locked detections: the Gaussian centre is selected across each ±120-day window, while date-shuffled nulls destroy seasonal autocorrelation and under-control calendar position. The season-preserving controls of Paper 3 (Step 2.6b) show this directly in raw RINEX: uniform-date nulls on the real 3-year series reproduce a 65.5% pulse-fit rate against 59.5% for real events (p = 0.805), and same-day-of-year calendar twins in non-event years reproduce the event rate exactly (59.46% versus 59.46%) for both mean-coherence and phase-alignment metrics. The apparent catalogue excess is therefore attributable to calendar-position sampling of the underlying annual modulation rather than discrete planetary impulses.
 
 In the 25-year CODE long-span series (Paper 2, Step 2.6), estimator- and season-matched null controls across all 47 eligible JPL outer-planet oppositions (2000–2024; excluding the post-coverage 2025 Saturn opposition) confirm the absence of a zero-lag ±15-day mean-coherence pulse excess: fixed-centre contrast is 1.07× versus 155 uniform random dates (Mann-Whitney p = 0.43), exact same-DOY seasonal twins return p = 0.69 (overlap-free p = 0.71), and the matched free-centre Gaussian SNR contrast is 1.20× (p = 0.41). This null is consistent with GNSS datum absorption of common-mode static potentials. Separately, the continuous daily network-coherence variability correlates with the composite planetary potential at r = +0.116 (autocorrelation-corrected p = 0.012, N<sub>eff</sub> ≈ 472; mean coherence r = −0.099, p = 0.032), a secondary baseline association that does not reduce to discrete opposition impulses.
 
@@ -680,7 +681,7 @@ The most immediate concern is that the signal arises from sophisticated processi
 
 The raw RINEX test dataset comprises 539 stations over three years (2022–2024), totaling 1.17 billion pair-samples. The signal is detected with consistent results across all 72 metric combinations tested, with mean R² = 0.93. Directional anisotropy matches the CODE findings, with East-West exceeding North-South by 2–22% at short distances ($\lt$500 km). A critical audit confirms this is robust to distance bias: E-W pairs are 13 km longer than N-S pairs (a bias *against* the signal), and distance-matching strengthens the ratio.
 
-The correlation length in raw data (λ ≈ 700–1,100 km) is shorter than in precise products (λ ≈ 4,000 km), consistent with ionospheric noise masking the long-range structure. When ionospheric effects are removed (Ionofree mode), the raw correlation length increases, supporting a "Ladder of Precision" where the signal scale converges toward the CODE benchmark as noise is mitigated. Orbital velocity coupling is detected at r = −0.763 (nominal 5.4σ; ≈2.8σ autocorrelation-corrected in Paper 3) in multi-GNSS mode, and the directional scan recovers RA = 8°, Dec = +5° under the corrected orbital-velocity convention — ~160° from the CMB apex as an arrow, ~20° from the dipole axis, and ~4° from the aphelion velocity tangent — consistent with the 25-year analysis. The signal therefore exists in the fundamental observables and is difficult to attribute solely to tested processing artifacts.
+The correlation length in raw data (λ ≈ 700–1,100 km) is shorter than in precise products (λ ≈ 1,925–4,549 km across multi-GNSS MGEX and single-constellation IGS/CODE solutions, anchored near ~4,000 km), consistent with ionospheric noise masking the long-range structure. When ionospheric effects are removed (Ionofree mode), the raw correlation length increases, supporting a "Ladder of Precision" where the signal scale converges toward the CODE benchmark as noise is mitigated. Orbital velocity coupling is detected at r = −0.763 (nominal 5.4σ; ≈2.8σ autocorrelation-corrected in Paper 3) in multi-GNSS mode, and the directional scan recovers RA = 8°, Dec = +5° under the corrected orbital-velocity convention — ~160° from the CMB apex as an arrow, ~20° from the dipole axis, and ~4° from the aphelion velocity tangent — consistent with the 25-year analysis. The signal therefore exists in the fundamental observables and is difficult to attribute solely to tested processing artifacts.
 
 ## 3.2 Ionospheric Hypothesis
 
@@ -706,7 +707,7 @@ The tropospheric column depth varies by approximately 20–30% between sea-level
 
 If the signal were a transient artifact of the analysis window, it would not persist across the full 25.3-year baseline or couple coherently to long-period geophysical phenomena.
 
-The data reveal coupling to multiple geophysical cycles. The 18.6-year lunar nutation shows preliminary R² = 0.6523 in exact circular-mean phase coordinates (0.5920 pair-weighted; F-test p = 0.0086 with N = 12 phase bins; 100,000-shuffle permutation p = 0.0014). Only 1.36 cycles are observed, so each phase bin carries at most two independent cycle realizations and fuller red-noise validation remains necessary. The physical semiannual component at 182.625 days shows R² = 0.9261 (0.9253 pair-weighted; F-test p = 8.1×10<sup>−6</sup>; 100,000-shuffle permutation p = 0.00013) over 50 complete cycles. On identical unfiltered data, the 175.7-day GPS draconitic/2 control gives R² = 0.3593 and permutation p = 0.133; the physical period is favoured by 8.74× in daily forced-sinusoid variance and 8.75× in weighted Lomb–Scargle power. The Chandler wobble (433 days) shows R² = 0.096 with phase stability of 0.72 across more than 21 cycles. Core signatures—correlation length, anisotropy, and orbital coupling—remain consistent across the full 25-year span. The phase-bin tests do not treat the 165 million station-pair observations as independent; the semiannual same-data period control separately discriminates the physical period from the GPS draconitic harmonic.
+The data reveal coupling to multiple geophysical cycles. The 18.6-year lunar nutation shows preliminary R² = 0.6523 in exact circular-mean phase coordinates (0.5920 pair-weighted; F-test p = 0.0086 with N = 12 phase bins; 100,000-shuffle permutation p = 0.0010). Only 1.36 cycles are observed, so each phase bin carries at most two independent cycle realizations and fuller red-noise validation remains necessary. The physical semiannual component at 182.625 days shows R² = 0.9261 (0.9253 pair-weighted; F-test p = 8.1×10<sup>−6</sup>; 100,000-shuffle permutation p = 0.00013) over 50 complete cycles. On identical unfiltered data, the 175.7-day GPS draconitic/2 control gives R² = 0.3593 and permutation p = 0.133; the physical period is favoured by 8.74× in daily forced-sinusoid variance and 8.75× in weighted Lomb–Scargle power. The Chandler wobble (433 days) shows R² = 0.096 with phase stability of 0.72 across more than 21 cycles. Core signatures—correlation length, anisotropy, and orbital coupling—remain consistent across the full 25-year span. The phase-bin tests do not treat the 165 million station-pair observations as independent; the semiannual same-data period control separately discriminates the physical period from the GPS draconitic harmonic.
 
 ## 3.6 Most Plausible Remaining Conventional Explanation
 
@@ -779,8 +780,8 @@ explanations.
 |  | Orbital velocity coupling | r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051) | Phase-stable over 25 years; multi-constellation |
 |  | Preferred-direction recovery | annual phase near aphelion tangent on CODE and RINEX; CMB apex anti-phase; Solar Apex null; MGEX scan projection-degenerate | orbit-coupled axis; direction product-unstable |
 |  | Semiannual coherence component | R² = 0.9261 at 182.625 d, F-test p = 8.1×10<sup>−6</sup>; permutation p = 0.00013 | 50+ cycles; same-data 175.7 d control R² = 0.3593, p = 0.133 |
-|  | Planetary event catalogue (bounded channel) | 56/156 events ≥2σ (descriptive); 47 eligible oppositions null under estimator- and season-matched controls (1.07×, p = 0.43; same-DOY p = 0.69); continuous r = +0.116, p = 0.012 | GM/r² and GM/r³ scaling null bounds unmodelled transient perturbations; catalogue excess reproduced by calendar position (Paper 3) |
-|  | 18.6-year lunar nutation | R² = 0.6523 exact-phase (0.5920 pair-weighted), F-test p = 0.0086; permutation p = 0.0014 | Preliminary: 1.36 cycles; longer baseline and fuller red-noise validation needed |
+|  | Planetary event catalogue (bounded channel) | 56/128 historical completed fits; 68/156 after interior-initialization replay (descriptive only); 47 eligible oppositions null under estimator- and season-matched controls (1.07×, p = 0.43; same-DOY p = 0.69); continuous r = +0.116, p = 0.012 | GM/r² and GM/r³ scaling null bounds unmodelled transient perturbations; catalogue excess reproduced by calendar position (Paper 3) |
+|  | 18.6-year lunar nutation | R² = 0.6523 exact-phase (0.5920 pair-weighted), F-test p = 0.0086; permutation p = 0.0010 | Preliminary: 1.36 cycles; longer baseline and fuller red-noise validation needed |
 |  | Selectivity profile (null results) | Solar rotation: null; Tides: null | Demonstrates physical specificity |
 | **Tier C**
 (Optical-domain consistency check) | SLR spectral bound; exploratory correlations | 10.12 stitched / 3.03 Lomb–Scargle vs. white null (4.35 / 1.05), bounded below red-noise families; δA < 1.82×10<sup>−8</sup> | Instrument-orthogonal; passive retroreflectors; same conformal clock channel |
@@ -891,7 +892,7 @@ microscopic completion, not a derived consequence of the master action —
 makes specific predictions for intermediate-mass systems:
 
 **Jupiter** (M ~ 300 M<sub>⊕</sub>): Predicted R<sub>T</sub>
-~ (300)<sup>1/3</sup> × 4,150 km ≈ 27,800 km. Testable with Juno mission
+~ (300)<sup>1/3</sup> × 4,146 km ≈ 27,800 km. Testable with Juno mission
 clock data or future Jupiter atmospheric probe networks.
 
 **Globular clusters** (M ~ 10<sup>5</sup> M<sub>☉</sub>):
@@ -1024,9 +1025,9 @@ the former; the latter awaits dedicated triangle tests.
 ## 4.6 Prediction Comparison
 
 TEP established pre-specified expectations and theoretical search targets
-before the GNSS analysis was conducted: the framework was first deposited in
-August 2025 (Smawfield 2025a, v0.1) and the clock-network correlation
-forecast was versioned on 15 September 2025 (v0.4 §E), strictly preceding the first
+before the GNSS analysis was conducted: the framework was first deposited on
+21 August 2025 (Smawfield 2025a, Paper 0 v0.1) and the clock-network correlation
+forecast was versioned on 15 September 2025 (Paper 0 v0.4 §E), strictly preceding the first
 public deposit of the GNSS analysis (Paper 1 v0.1, 17 September 2025) by two days (provenance register,
 Section 6.5). Table 5 compares both these pre-analysis forecasts and the within-analysis/a posteriori diagnostics (directional anisotropy first reported in Paper 1 v0.1 and orbital-velocity coupling first deposited in Paper 1 v0.5 on 21 September 2025) to
 observations.
@@ -1037,7 +1038,7 @@ observations.
 | Correlation length (search range) | 1,000–10,000 km | 4,201 ± 1,967 km (sector dispersion) | Consistent; non-discriminating (range subsumes leading systematic scales) |
 | Spatial decay form | Historical template: exponential (Paper 1, criterion iii). Derived covariance: Yukawa shell convolution in the Matérn/Gaussian family (TEP-UCD Step 14) — the exponential fits the derived surface kernel at only R² = 0.9269, and under the pipeline's own AIC rule the Gaussian family beats the exponential surrogate by ΔAIC ≈ 220 on the exported theory kernel | Gaussian/squared-exponential preferred; exponential ΔAIC = +12.8; power law ΔAIC > 30 | Met in the derived-kernel reading: the 25-year Gaussian-family preference matches the family the theory's own covariance belongs to; the ΔAIC = +12.8 mismatch is against the early exponential surrogate, not the derived shape. Direct numerical-kernel refit registered as the follow-up |
 | Multi-centre consistency | $\lt$ 5% variation in fitted parameters | CV of λ ≈ 13% across three centre exponential fits | Not met |
-| Velocity-dependent anisotropy | Modulates with v/c | r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051; Southern exact shift p = 0.0294) | Consistent in sign (framework-motivated a posteriori; first publicly deposited in Paper 1 v0.5 alongside the measured correlations, not independently pre-registered before v0.1); coupling magnitude not derived in the current framework |
+| Velocity-dependent anisotropy | Modulates with v/c | r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051; Southern exact shift p = 0.0294) | Consistent in sign (framework-motivated a posteriori; first publicly deposited in Paper 1 v0.5 alongside the measured correlations, not independently pre-registered before Paper 1 v0.1); coupling magnitude not derived in the current framework |
 | Geometric alignment | EW > NS in ecliptic frame | EW/NS = 2.16 | Consistent |
 | Broadband coupling | Not frequency-selective | Detected across 10–500 μHz | Consistent |
 | Annual-phase direction recovery | Orbital-phase modulation | RA = 6°, Dec = +4°; ~6° from aphelion velocity tangent; CMB apex anti-phase | Consistent with orbital-phase channel; no CMB-frame identification |
@@ -1647,7 +1648,7 @@ systematics before it can discriminate TEP.
 
 The TEP framework connects terrestrial timing phenomenology with astrophysical and galactic dynamics through two distinct, mathematically grounded scales:
 
-**The Clock Sector (Geometric Saturation Scale R<sub>T</sub>):** For macroscopic bodies of saturation density ρ<sub>T</sub> ≈ 20 g/cm<sup>3</sup>, the geometric saturation radius follows R<sub>T</sub>(M) = (3M/4πρ<sub>T</sub>)<sup>1/3</sup> ∝ M<sup>1/3</sup>. Calibrated through Earth's GNSS clock-covariance correlation length (R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,150 km; Paper 6), this scale fixes the unsaturated clock-amplitude factor S<sub>A</sub> = min[1, (ρ̄/ρ<sub>T</sub>)<sup>1/3</sup>] ≈ 0.65 for Earth. It characterizes static clock-sector depth; the measured GNSS covariance C<sub>A</sub>(r) and its dynamic environmental and processing transfer are distinct from this static S<sub>A</sub> level.
+**The Clock Sector (Geometric Saturation Scale R<sub>T</sub>):** For macroscopic bodies of saturation density ρ<sub>T</sub> ≈ 20 g/cm<sup>3</sup>, the geometric saturation radius follows R<sub>T</sub>(M) = (3M/4πρ<sub>T</sub>)<sup>1/3</sup> ∝ M<sup>1/3</sup>. Calibrated through Earth's GNSS clock-covariance correlation length (R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,146 km; Paper 6), this scale fixes the unsaturated clock-amplitude factor S<sub>A</sub> = min[1, (ρ̄/ρ<sub>T</sub>)<sup>1/3</sup>] ≈ 0.65 for Earth. It characterizes static clock-sector depth; the measured GNSS covariance C<sub>A</sub>(r) and its dynamic environmental and processing transfer are distinct from this static S<sub>A</sub> level.
 
 **The Force / Shear Sector (Kinetic Transition Scale r<sub>*</sub>):** For geodesic kinematics, orbital dynamics, and rotation curves, the selected two-branch kinetic action P(X,φ) = −V(φ) + (2k/3Λ<sub>X</sub><sup>2</sup>)X|X|<sup>1/2</sup> + X|X|/Λ<sub>X</sub><sup>4</sup>, with k = 4√2|β<sub>A</sub>|g<sub>t</sub>/a₀ ≈ 16 derived from the adopted acceleration constant, derives the two-body transition scale directly from first principles:
 $$r_*(M) = \sqrt{\frac{GM}{g_t}} \propto M^{1/2}$$
@@ -1657,7 +1658,7 @@ Galactic dark-matter-like phenomenology does *not* represent an M<sup>1/3</sup> 
 
 | Physical Regime | Governing Scale | Scaling Law | Observational Channel | Typical Domain |
 | --- | --- | --- | --- | --- |
-| Clock Sector (Saturation) | R<sub>T</sub> = (3M/4πρ<sub>T</sub>)<sup>1/3</sup> | R<sub>T</sub> ∝ M<sup>1/3</sup> | Static conformal-depth calibration (S<sub>A</sub>); clock covariance (C<sub>A</sub>) measured separately | Planetary bodies: Earth (R<sub>T</sub> ≈ 4,150 km) |
+| Clock Sector (Saturation) | R<sub>T</sub> = (3M/4πρ<sub>T</sub>)<sup>1/3</sup> | R<sub>T</sub> ∝ M<sup>1/3</sup> | Static conformal-depth calibration (S<sub>A</sub>); clock covariance (C<sub>A</sub>) measured separately | Planetary bodies: Earth (R<sub>T</sub> ≈ 4,146 km) |
 | Kinetic Shear Sector (Two-Body) | r<sub>*</sub> = √(GM/g<sub>t</sub>) | r<sub>*</sub> ∝ M<sup>1/2</sup> | Geodesics, wide-binary orbital velocity excess | Wide binaries (R<sub>s</sub> ≈ 2,646 AU at 1.24 M<sub>☉</sub>) |
 | Galactic Halo Regime | Low acceleration (g ≪ g<sub>t</sub>) | Low-gradient branch of the selected two-branch sector (ξ ≪ ξ<sub>*</sub>) | Flat-tail rotation curves and BTFR from the low-gradient branch (Paper 6, Steps 10–13); dynamical phantom mass from the same action | Galactic halos (r ~ 10–50 kpc) |
 
@@ -1679,7 +1680,7 @@ Under Paper 11's fitted environmental response and adopted anchor weights, the m
 
 $$H_0 = 67.83 \pm 1.56 \text{ km/s/Mpc}$$
 
-The Cepheid host-potential correlation is an empirical environmental result, while its causal interpretation remains model-dependent. Paper 11 finds that the bare conformal core-to-disk clock ratio cannot supply the fitted response. For the revised amplitude-sector, period-dependent carrier, Step 67 derives a host-independent $\lambda_0=0.00995\pm0.00401$ from the direct SH0ES fit ($\lambda_0\rho_T=0.199\pm0.080$ g cm⁻³), agreeing with the outer He II driving-zone mass fraction at $0.47\sigma$; nonlinear MESA/RSP pulsation modelling remains future work. The corrected local $H_0 = 67.83 \pm 1.56$ km/s/Mpc agrees with the companion TEP-CMB value $66.70 \pm 0.58$ km/s/Mpc at 0.68σ within the framework, not as an independent confirmation of the mechanism. The joint-ladder bookkeeping assigns the fitted response predominantly to the endpoint distance-modulus channel rather than propagation along the Hubble-flow leg (Paper 11, Appendix C.4). Host-uniform shifts can be absorbed into latent distance moduli, so the prespecified full-ladder matrix projection retains an identifiability-limited residual ($H_0 = 70.420 \pm 0.971$ km/s/Mpc, $2.77\sigma$ from Planck); the host-level reconstruction, which does not suffer that degeneracy, reaches $0.26\sigma$ statistical concordance — the route by which Paper 11 resolves the tension.
+The Cepheid host-potential correlation is an empirical environmental result, while its causal interpretation remains model-dependent. Paper 11 finds that the bare conformal core-to-disk clock ratio cannot supply the fitted response. For the revised amplitude-sector, period-dependent carrier, Paper 11 derives $\lambda_0\rho_T=0.233\pm0.086$ g cm⁻³ (six-model median; $0.226\pm0.084$ g cm⁻³ standalone screened, $\lambda_0=0.0113\pm0.0042$; baseline unscreened $\lambda_0\rho_T=0.199\pm0.080$ g cm⁻³, $\lambda_0=0.00995\pm0.00401$), agreeing with the outer He II driving-zone mass fraction at $0.47\sigma$; nonlinear MESA/RSP pulsation modelling remains future work. The corrected local $H_0 = 67.83 \pm 1.56$ km/s/Mpc agrees with the companion TEP-CMB value $66.70 \pm 0.58$ km/s/Mpc at 0.68σ within the framework, not as an independent confirmation of the mechanism. The joint-ladder bookkeeping assigns the fitted response predominantly to the endpoint distance-modulus channel rather than propagation along the Hubble-flow leg (Paper 11, Appendix C.4). Host-uniform shifts can be absorbed into latent distance moduli, so the prespecified full-ladder matrix projection retains an identifiability-limited residual ($H_0 = 70.420 \pm 0.971$ km/s/Mpc, $2.77\sigma$ from Planck); the host-level reconstruction, which does not suffer that degeneracy, reaches $0.26\sigma$ statistical concordance — the route by which Paper 11 resolves the tension.
 
 ## 5.7 Observational Predictions
 
@@ -1969,11 +1970,11 @@ the GNSS analysis (Paper 1 v0.1, deposited 2025-09-17, DOI
 analysis across 74.5 million station-pair measurements, $\lambda = 3{,}399\text{–}3{,}533$ km,
 and $R^2 = 0.921\text{–}0.974$). Subsequent diagnostics introduced within the
 Paper 1 v0.1–v0.6-alpha analysis sequence (2025-09-17 through 2025-09-22)—including
-directional anisotropy (first reported in v0.1), the orbital-velocity
+directional anisotropy (first reported in Paper 1 v0.1), the orbital-velocity
 negative-sign expectation (first publicly deposited alongside the measured
 correlations in Paper 1 v0.5 on 2025-09-21, DOI 10.5281/zenodo.17170965,
-§3.6, and retained in v0.6-alpha on 2025-09-22), and the broad
-$1{,}000\text{–}10{,}000$ km search window (v0.6-alpha, §1.2)—are explicitly
+§3.6, and retained in Paper 1 v0.6-alpha on 2025-09-22), and the broad
+$1{,}000\text{–}10{,}000$ km search window (Paper 1 v0.6-alpha, §1.2)—are explicitly
 classified as within-analysis or framework-motivated a posteriori entries
 rather than independently pre-registered predictions. The complete version
 timeline is distributed as a machine-readable artifact
@@ -2004,18 +2005,17 @@ aphelion velocity tangent is a measured identification and does
 not identify the directed CMB rest frame | 2025-08-21 | 10.5281/zenodo.16921912 |
 | Directional anisotropy of the correlation field (ecliptic
 EW>NS ordering) | Paper 1 v0.1 (Jaipur), directional anisotropy analysis (retained
-in v0.6-alpha §3.2); within-analysis sequence, with the ecliptic
+in Paper 1 v0.6-alpha §3.2); within-analysis sequence, with the ecliptic
 EW>NS ordering ($2.16$) as a measured outcome | 2025-09-17 | 10.5281/zenodo.17127230 |
 | Velocity-dependent coupling: EW/NS anisotropy anticorrelates
-with Earth's orbital speed (negative sign) | Paper 1 v0.5 (Jaipur), §3.6 (retained in v0.6-alpha §3.6),
+with Earth's orbital speed (negative sign) | Paper 1 v0.5 (Jaipur), §3.6 (retained in Paper 1 v0.6-alpha §3.6),
 deposited alongside the reported negative correlations
 ($r=-0.546, -0.638, -0.512$); framework-motivated a posteriori
 evidence (basis in Paper 0 v0.1 velocity-dependent time
-transport, not independently pre-registered before Paper 1
-v0.1) | 2025-09-21 (framework 2025-08-21) | 10.5281/zenodo.17170965; 10.5281/zenodo.16921912 |
+transport, not independently pre-registered before Paper 1 v0.1) | 2025-09-21 (framework 2025-08-21) | 10.5281/zenodo.17170965; 10.5281/zenodo.16921912 |
 | Broad correlation-length search range
 $\lambda=1{,}000$–$10{,}000$ km | Paper 1 v0.6-alpha (Jaipur), §1.2 (within-analysis revision
-post-v0.1; non-discriminating search window) | 2025-09-22 | 10.5281/zenodo.17174802 |
+post-Paper 1 v0.1; non-discriminating search window) | 2025-09-22 | 10.5281/zenodo.17174802 |
 
 Distinguishing the timestamped pre-analysis record from within-analysis
 identifications clarifies the evidential structure. Strictly fixed before
@@ -2047,7 +2047,7 @@ This integrated manuscript synthesizes results from a systematic research progra
 
 The theoretical framework (Paper 0) supplied the search range and structural expectations tested by the GNSS programme. Distance structure and orbital coupling are recovered across several GNSS products and the raw-RINEX estimation chain. The optical SLR analysis (Paper 8) contributes a sampling-matched spectral bound alongside a hardware-independent cross-satellite profile that is positive below 5,000 km and turns negative at longer baselines. The time-dependent two-branch real-epoch replay (Paper 8, Step 3.5) reproduces the observed cross-satellite sign pattern bin for bin at fixed SNR, with eight-bin RMSE $0.0399$. Its frozen gate requires two negative far bins in that arm, while the measured signs are positive then negative, so the registered status is `PARTIAL`. Physical amplitude and full-POD channel separation remain open.
 
-Paper 11 fits an environment-dependent Cepheid response on the inner-potential coordinate σ<sub>*</sub> and reports a corrected host-level value H₀ = 67.83 ± 1.56 km s⁻¹ Mpc⁻¹ — 0.26σ from Planck — with the identifiability-limited ladder-matrix projection at 70.420 ± 0.971 km s⁻¹ Mpc⁻¹. Agreement with the companion TEP-CMB value is internal to the framework. The endpoint environmental slope Γ<sub>X</sub> = (3.846 ± 1.653) × 10⁷ km s⁻¹ Mpc⁻¹ is detected at 2.33σ with 37/37 leave-one-out sign stability, while the within-host period-coupled carrier reaches 2.28–2.79σ across anchor conventions in the joint closure. Step 67 derives the host-independent normalization λ₀ = 0.00995 ± 0.00401 (λ₀ρ<sub>T</sub> = 0.199 ± 0.080 g cm⁻³), matching the outer He II envelope mass fraction at 0.47σ. Full nonlinear MESA/RSP pulsation modelling, rather than a missing absolute normalization, is the remaining stellar-structure refinement.
+Paper 11 fits an environment-dependent Cepheid response on the inner-potential coordinate σ<sub>*</sub> and reports a corrected host-level value H₀ = 67.83 ± 1.56 km s⁻¹ Mpc⁻¹ — 0.26σ from Planck — with the identifiability-limited ladder-matrix projection at 70.420 ± 0.971 km s⁻¹ Mpc⁻¹. Agreement with the companion TEP-CMB value is internal to the framework. The endpoint environmental slope Γ<sub>X</sub> = (3.846 ± 1.653) × 10⁷ km s⁻¹ Mpc⁻¹ is detected at 2.33σ with 37/37 leave-one-out sign stability, while the within-host period-coupled carrier reaches 2.28–2.79σ across anchor conventions in the joint closure. Paper 11 constrains the host-independent amplitude-sector product to λ₀ρ<sub>T</sub> = 0.233 ± 0.086 g cm⁻³ (six-model median; 0.226 ± 0.084 g cm⁻³ standalone screened, λ₀ = 0.0113 ± 0.0042; baseline unscreened λ₀ρ<sub>T</sub> = 0.199 ± 0.080 g cm⁻³, λ₀ = 0.00995 ± 0.00401), matching the outer He II envelope mass fraction at 0.47σ. Full nonlinear MESA/RSP pulsation modelling, rather than a missing absolute normalization, is the remaining stellar-structure refinement.
 
 The evidence programme combines timing-network signatures, environmental tests and an optical sensitivity bound:
 (1) distance-structured spatial decay over a finite scale (azimuth-averaged λ ≈ 3,210 km), (2) spatial anisotropy
@@ -2102,9 +2102,8 @@ fundamental-mode Cepheid period–mean-density relation
 ⟨ρ⟩(P) = ρ<sub>☉</sub>(Q/P)<sup>2</sup> at the P₀ = 10 d pivot gives
 ρ<sub>T</sub>/⟨ρ⟩(10 d) = 8.45 × 10<sup>5</sup>, which multiplied by the
 Wesenheit Leavitt projector |b<sub>W</sub>|/ln 10 = 1.416 mag and the
-direct SH0ES period-quadratic fit κ<sub>P²</sub> = (1.191 ± 0.480) × 10<sup>4</sup> mag
-constrains the host-independent envelope coupling weight to
-λ<sub>0</sub> = 0.00995 ± 0.00401 (λ<sub>0</sub>ρ<sub>T</sub> = 0.199 ± 0.080 g/cm<sup>3</sup>),
+direct SH0ES period-quadratic fit constrains the host-independent envelope coupling weight to
+λ<sub>0</sub>ρ<sub>T</sub> = 0.233 ± 0.086 g/cm<sup>3</sup> (six-model median; 0.226 ± 0.084 g/cm<sup>3</sup> standalone screened, λ<sub>0</sub> = 0.0113 ± 0.0042; baseline unscreened 0.199 ± 0.080 g/cm<sup>3</sup>, λ<sub>0</sub> = 0.00995 ± 0.00401),
 matching the outer pulsating He II driving-zone mass fraction of an
 n = 3 Eddington radiative supergiant envelope (f<sub>env</sub> = 0.0081–0.0109
 for r > 0.70–0.72 R<sub>*</sub>; Paper 11 Step 67), while the terrestrial
@@ -2114,7 +2113,7 @@ to ~12% (equivalently Λ ≈ α<sup>1/3</sup>m<sub>e</sub>c<sup>2</sup>, 3%).
 
 ## 7.3 Cosmological Implications
 
-If validated through independent replication, TEP predicts that the phenomenology attributed to dark matter in both the dynamical and optical sectors is the observational projection of Temporal Topology and Temporal Shear across unstretched space, not evidence for a new particulate matter component. In this interpretation, GNSS-scale covariance and galactic dynamical mass discrepancies are different observational projections of the same time-field topology, with Papers 4, 13, 18, and 19 testing the optical and dynamical projections of the same selected two-branch kinetic action $P_{,X}=k\sqrt\xi+2\xi$ ($k=16.03$ fixed by $a_0$, zero per-system free parameters). Under the canonical Causal Area Reciprocity temporal metric ($\sigma=1$, Paper 0 Step 86) $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(\theta))\Pi_{\mu\nu}$ (along the chronometric temporal flow $U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$), local radial light-cone area reciprocity enforces $\Psi_{\rm sp}\equiv\Phi_{\rm dyn}$ and $M_{\rm lens}/M_{\rm dyn}\equiv 1$, reproducing the KiDS-1000 weak-lensing flat rotation curves over the validated $50$&ndash;$1000$ kpc range (40 full-table measurements with approximate radial covariance) ($\chi^2/N=0.861$; $\sigma=0$ worsens $\chi^2$ by $+82.1$ relative to $\sigma=1$), the Bullet Cluster galaxy-peak convergence (Paper 4, Step 02), the complete SN Refsdal and SN 2025wny Fermat arrival-time delays (Paper 19, Steps 64 and 68), and the Planck CMB lensing cosmic-web amplification (Paper 18, Step 21) from baryons alone. The 𝒮<sub>Σ</sub>(Ε) screening operator provides continuous Temporal Topology relaxation from deep potential wells to the weak-field regime: at the terrestrial scale, the density-saturation diagnostic gives R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,150 km — Earth, whose mean density lies below ρ<sub>T</sub>, sits in the partially active regime, while at galactic scales the operator retains approximately 98% of the unsuppressed Temporal Shear in the diffuse halo environment (Paper 26), producing dark-matter-like phenomenology through the active-shear regime rather than through a screening radius. The ~4,000 km GNSS correlation and the ~50 kpc galactic phenomenology are therefore manifestations of the same environment-dependent Temporal-Topology response operating in different density regimes, not a single M<sup>1/3</sup> scaling across 15 orders of magnitude.
+If validated through independent replication, TEP predicts that the phenomenology attributed to dark matter in both the dynamical and optical sectors is the observational projection of Temporal Topology and Temporal Shear across unstretched space, not evidence for a new particulate matter component. In this interpretation, GNSS-scale covariance and galactic dynamical mass discrepancies are different observational projections of the same time-field topology, with Papers 4, 13, 18, and 19 testing the optical and dynamical projections of the same selected two-branch kinetic action $P_{,X}=k\sqrt\xi+2\xi$ ($k=16.03$ fixed by $a_0$, zero per-system free parameters). Under the canonical Causal Area Reciprocity temporal metric ($\sigma=1$, Paper 0 Step 86) $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(\theta))\Pi_{\mu\nu}$ (along the chronometric temporal flow $U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$), local radial light-cone area reciprocity enforces $\Psi_{\rm sp}\equiv\Phi_{\rm dyn}$ and $M_{\rm lens}/M_{\rm dyn}\equiv 1$, reproducing the KiDS-1000 weak-lensing flat rotation curves over the validated $50$–$1000$ kpc range (40 full-table measurements with approximate radial covariance) ($\chi^2/N=0.861$; $\sigma=0$ worsens $\chi^2$ by $+82.1$ relative to $\sigma=1$), the Bullet Cluster galaxy-peak convergence (Paper 4, Step 02), the complete SN Refsdal and SN 2025wny Fermat arrival-time delays (Paper 19, Steps 64 and 68), and the Planck CMB lensing cosmic-web amplification (Paper 18, Step 21) from baryons alone. The 𝒮<sub>Σ</sub>(Ε) screening operator provides continuous Temporal Topology relaxation from deep potential wells to the weak-field regime: at the terrestrial scale, the density-saturation diagnostic gives R<sub>T</sub>(M<sub>⊕</sub>) ≈ 4,146 km — Earth, whose mean density lies below ρ<sub>T</sub>, sits in the partially active regime, while at galactic scales the operator retains approximately 98% of the unsuppressed Temporal Shear in the diffuse halo environment (Paper 26), producing dark-matter-like phenomenology through the active-shear regime rather than through a screening radius. The ~4,000 km GNSS correlation and the ~50 kpc galactic phenomenology are therefore manifestations of the same environment-dependent Temporal-Topology response operating in different density regimes, not a single M<sup>1/3</sup> scaling across 15 orders of magnitude.
 
 The framework offers an environmental-response account of the
 H<sub>0</sub> discrepancy, a source-dependent covariance diagnostic
@@ -2129,7 +2128,7 @@ available benchmark dataset; separately processed per-constellation solutions
 to isolate individual orbital shells; lensed FRB timing to probe
 achromatic residuals at millisecond precision; and triangle holonomy tests
 to directly measure synchronization non-closure. It is stated plainly
-that the disformal-sector holonomy is now probed by Paper 16's locally repaired,
+that the disformal-sector holonomy is now probed by Paper 16's
 single-sightline J0437 phase-closure detection (Steps 070–071), rather than cleanly bounded by a null.
 The raw continuous delay remains artifact-dominated and is not primary evidence. Artifact-excluded
 phase closure survives the reported permutation controls, but acceptance-weighted injection calibration,
@@ -2254,45 +2253,47 @@ Riess, A. G. et al. (2022). A comprehensive measurement of the local value of th
 
 Abraha, K. E., Teferle, F. N., Hunegnaw, A. & Dach, R. (2017). GNSS related periodic signals in coordinate time-series from Precise Point Positioning. *Geophysical Journal International* 208(3), 1449–1462. DOI: [10.1093/gji/ggw467](https://doi.org/10.1093/gji/ggw467)
 
-Smawfield, M. L. (2025). *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint v0.19 (Jakarta). Zenodo. DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911) (Paper 0)
+Smawfield, M. L. (2025). *Temporal Equivalence Principle: Dynamic Time & Emergent Light Speed*. Preprint (Jakarta). Zenodo. DOI: [10.5281/zenodo.16921911](https://doi.org/10.5281/zenodo.16921911) (Paper 0)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint v0.29 (Jaipur). Zenodo. DOI: [10.5281/zenodo.17127229](https://doi.org/10.5281/zenodo.17127229) (Paper 1)
+Smawfield, M. L. (2025). *Global Time Echoes: Distance-Structured Correlations in GNSS Clocks*. Preprint (Jaipur). Zenodo. DOI: [10.5281/zenodo.17127229](https://doi.org/10.5281/zenodo.17127229) (Paper 1)
 
-Smawfield, M. L. (2025). *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint v0.23 (Cairo). Zenodo. DOI: [10.5281/zenodo.17517141](https://doi.org/10.5281/zenodo.17517141) (Paper 2)
+Smawfield, M. L. (2025). *Global Time Echoes: 25-Year Analysis of CODE Precise Clock Products*. Preprint (Cairo). Zenodo. DOI: [10.5281/zenodo.17517141](https://doi.org/10.5281/zenodo.17517141) (Paper 2)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Raw RINEX Consistency Test*. Preprint v0.10 (Kathmandu). Zenodo. DOI: [10.5281/zenodo.17860166](https://doi.org/10.5281/zenodo.17860166) (Paper 3)
+Smawfield, M. L. (2025). *Global Time Echoes: Raw RINEX Consistency Test*. Preprint (Kathmandu). Zenodo. DOI: [10.5281/zenodo.17860166](https://doi.org/10.5281/zenodo.17860166) (Paper 3)
 
-Smawfield, M. L. (2025). *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint v0.11 (Tortola). Zenodo. DOI: [10.5281/zenodo.17982540](https://doi.org/10.5281/zenodo.17982540) (Paper 4)
+Smawfield, M. L. (2025). *Temporal-Spatial Coupling in Gravitational Lensing: A Reinterpretation of Dark Matter Observations*. Preprint (Tortola). Zenodo. DOI: [10.5281/zenodo.17982540](https://doi.org/10.5281/zenodo.17982540) (Paper 4)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Empirical Synthesis*. Preprint v0.9 (Singapore). Zenodo. DOI: [10.5281/zenodo.18004832](https://doi.org/10.5281/zenodo.18004832) (Paper 5 — this work)
+Smawfield, M. L. (2025). *Global Time Echoes: Empirical Synthesis*. Preprint (Singapore). Zenodo. DOI: [10.5281/zenodo.18004832](https://doi.org/10.5281/zenodo.18004832) (Paper 5 — this work)
 
-Smawfield, M. L. (2025). *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint v0.13 (New Delhi). Zenodo. DOI: [10.5281/zenodo.18064365](https://doi.org/10.5281/zenodo.18064365) (Paper 6)
+Smawfield, M. L. (2025). *Temporal Topology Saturation Scale: Cross-Scale Consistency of ρ_T*. Preprint (New Delhi). Zenodo. DOI: [10.5281/zenodo.18064365](https://doi.org/10.5281/zenodo.18064365) (Paper 6)
 
-Smawfield, M. L. (2025). *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint v0.6 (Blantyre). Zenodo. DOI: [10.5281/zenodo.18059250](https://doi.org/10.5281/zenodo.18059250) (Paper 7)
+Smawfield, M. L. (2025). *The Soliton Wake: Exploring RBH-1 as a Temporal Topology Candidate*. Preprint (Blantyre). Zenodo. DOI: [10.5281/zenodo.18059250](https://doi.org/10.5281/zenodo.18059250) (Paper 7)
 
-Smawfield, M. L. (2025). *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint v0.8 (Mombasa). Zenodo. DOI: [10.5281/zenodo.18064581](https://doi.org/10.5281/zenodo.18064581) (Paper 8)
+Smawfield, M. L. (2025). *Global Time Echoes: Optical-Domain Consistency Test via Satellite Laser Ranging*. Preprint (Mombasa). Zenodo. DOI: [10.5281/zenodo.18064581](https://doi.org/10.5281/zenodo.18064581) (Paper 8)
 
-Smawfield, M. L. (2025). *What Do Precision Tests of General Relativity Actually Measure?*. Preprint v0.10 (Istanbul). Zenodo. DOI: [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760) (Paper 9)
+Smawfield, M. L. (2025). *What Do Precision Tests of General Relativity Actually Measure?*. Preprint (Istanbul). Zenodo. DOI: [10.5281/zenodo.18109760](https://doi.org/10.5281/zenodo.18109760) (Paper 9)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint v0.11 (Caracas). Zenodo. DOI: [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798) (Paper 10)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Suppressed Density Scaling in Globular Cluster Pulsars*. Preprint (Caracas). Zenodo. DOI: [10.5281/zenodo.18165798](https://doi.org/10.5281/zenodo.18165798) (Paper 10)
 
-Smawfield, M. L. (2026). *The Cepheid Bias: Resolving the Hubble Tension*. Preprint v0.13 (Kingston upon Hull). Zenodo. DOI: [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) (Paper 11)
+Smawfield, M. L. (2026). *The Cepheid Bias: Resolving the Hubble Tension*. Preprint (Kingston upon Hull). Zenodo. DOI: [10.5281/zenodo.18209702](https://doi.org/10.5281/zenodo.18209702) (Paper 11)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint v0.10 (Kos). Zenodo. DOI: [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) (Paper 12)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Unified Resolution to the JWST High-Redshift Anomalies*. Preprint (Kos). Zenodo. DOI: [10.5281/zenodo.19000827](https://doi.org/10.5281/zenodo.19000827) (Paper 12)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint v0.8 (Kilifi). Zenodo. DOI: [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) (Paper 13)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear Recovery in Gaia DR3 Wide Binaries*. Preprint (Kilifi). Zenodo. DOI: [10.5281/zenodo.19102061](https://doi.org/10.5281/zenodo.19102061) (Paper 13)
 
-Smawfield, M. L. (2026). *Global Time Echoes: MGEX Multi-GNSS Clock Replication*. Preprint v0.6 (Suva). Zenodo. DOI: [10.5281/zenodo.20572726](https://doi.org/10.5281/zenodo.20572726) (Paper 14)
+Smawfield, M. L. (2026). *Global Time Echoes: MGEX Multi-GNSS Clock Replication*. Preprint (Suva). Zenodo. DOI: [10.5281/zenodo.20572726](https://doi.org/10.5281/zenodo.20572726) (Paper 14)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear in the Earth Flyby Anomaly*. Preprint v0.5 (Yogyakarta). Zenodo. DOI: [10.5281/zenodo.19454862](https://doi.org/10.5281/zenodo.19454862) (Paper 15)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Temporal Shear in the Earth Flyby Anomaly*. Preprint (Yogyakarta). Zenodo. DOI: [10.5281/zenodo.19454862](https://doi.org/10.5281/zenodo.19454862) (Paper 15)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: Lunar Laser Ranging and the Nordtvedt Effect*. Preprint v0.6 (Lucknow). Zenodo. DOI: [10.5281/zenodo.19446028](https://doi.org/10.5281/zenodo.19446028) (Paper 17)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Synchronization Holonomy in Pulsar Scintillation*. Preprint (Sintra). Zenodo. DOI: [10.5281/zenodo.19454619](https://doi.org/10.5281/zenodo.19454619) (Paper 16)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Blind-Prediction Residual Test in Multiply-Imaged Supernovae*. Preprint v0.5 (Lisboa). Zenodo. DOI: [10.5281/zenodo.20572719](https://doi.org/10.5281/zenodo.20572719) (Paper 19)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: Lunar Laser Ranging and the Nordtvedt Effect*. Preprint (Lucknow). Zenodo. DOI: [10.5281/zenodo.19446028](https://doi.org/10.5281/zenodo.19446028) (Paper 17)
 
-Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Covariant Alternative to Cosmic Expansion*. Preprint v0.6 (Athens). Zenodo. DOI: [10.5281/zenodo.20370143](https://doi.org/10.5281/zenodo.20370143) (Paper 26)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Blind-Prediction Residual Test in Multiply-Imaged Supernovae*. Preprint (Lisboa). Zenodo. DOI: [10.5281/zenodo.20572719](https://doi.org/10.5281/zenodo.20572719) (Paper 19)
 
-Smawfield, M. L. (2026). *TEP-PPP: Operational Time Echoes — Phase-Resolved Spatial Clock Priors for GNSS Outage Bridging*. Preprint v0.7 (Pune). Zenodo. DOI: [10.5281/zenodo.23704945](https://doi.org/10.5281/zenodo.23704945) (Paper 33)
+Smawfield, M. L. (2026). *Temporal Equivalence Principle: A Covariant Alternative to Cosmic Expansion*. Preprint (Athens). Zenodo. DOI: [10.5281/zenodo.20370143](https://doi.org/10.5281/zenodo.20370143) (Paper 26)
+
+Smawfield, M. L. (2026). *TEP-PPP: Operational Time Echoes — Phase-Resolved Spatial Clock Priors for GNSS Outage Bridging*. Preprint (Pune). Zenodo. DOI: [10.5281/zenodo.23704945](https://doi.org/10.5281/zenodo.23704945) (Paper 33)
 
 Teunissen, P. J. G. & Montenbruck, O. (Eds.) (2017). *Springer Handbook of Global Navigation Satellite Systems*. Springer.
 

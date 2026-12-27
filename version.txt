@@ -1,6 +1,4 @@
-v0.9 (Singapore) — 15 December 2026 — Standalone chronometric cross-scale synthesis and updated optical-ranging and multi-GNSS integration
+v0.10 (Singapore) — 27 December 2026 — Cross-corpus synthesis alignment and equation formatting
 
-- Formulated the cross-scale geodetic and galactic synthesis natively within the standalone two-metric chronometric action without external effective-field-theory or preferred-frame labels
-- Integrated the updated Satellite Laser Ranging cross-satellite and weekly station range-bias controls alongside the multi-constellation inter-system-bias filter-transfer reconciliation
-- Added cross-repository traceability verification linking every synthesized statistic directly to primary geodetic and galactic outputs
-- Updated the propagated GNSS orbital-velocity coupling evidence to the corrected overlap-aware inference (3.37-4.38 sigma strictly non-overlapping subsets; 3.72-4.33 sigma exact window-overlap nulls), separating the strong standalone detection from the descriptive sky-direction scan
+- Updated cross-corpus synthesis links and holonomy context to Paper 0 (Jakarta), Paper 6 (New Delhi), Paper 10 (Caracas), Paper 11 (Kingston upon Hull), Paper 17 (Lucknow), Paper 26 (Athens), and Paper 33 (Pune).
+- Streamlined abstract phrasing and standardized equation boxing and sequential numbering throughout.

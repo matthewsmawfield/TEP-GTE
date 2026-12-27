@@ -1,94 +1,94 @@
 <h2>3. Testing</h2>
 
 <p>
-    Extraordinary claims require extraordinary testing. This section systematically addresses the most plausible artifact hypotheses, demonstrating that the signal survives each challenge.
+ Extraordinary claims require extraordinary testing. This section systematically addresses the most plausible artifact hypotheses, demonstrating that the signal survives each challenge.
 </p>
 
 <h2>3.1 Processing Artifact Hypothesis</h2>
 
 <p>
-    The most immediate concern is that the signal arises from sophisticated processing chains—network adjustments, Kalman filtering, or integer ambiguity resolution. To address this possibility, raw RINEX observation files were processed using Single Point Positioning with broadcast ephemerides only, representing the simplest possible processing chain and one entirely independent of the network adjustments employed by CODE, IGS, and ESA.
+ The most immediate concern is that the signal arises from sophisticated processing chains—network adjustments, Kalman filtering, or integer ambiguity resolution. To address this possibility, raw RINEX observation files were processed using Single Point Positioning with broadcast ephemerides only, representing the simplest possible processing chain and one entirely independent of the network adjustments employed by CODE, IGS, and ESA.
 </p>
 
 <p>
-    The raw RINEX test dataset comprises 539 stations over three years (2022–2024), totaling 1.17 billion pair-samples. The signal is detected with consistent results across all 72 metric combinations tested, with mean R² = 0.93. Directional anisotropy matches the CODE findings, with East-West exceeding North-South by 2–22% at short distances ($\lt$500 km). A critical audit confirms this is robust to distance bias: E-W pairs are 13 km longer than N-S pairs (a bias <em>against</em> the signal), and distance-matching strengthens the ratio.
+ The raw RINEX test dataset comprises 539 stations over three years (2022–2024), totaling 1.17 billion pair-samples. The signal is detected with consistent results across all 72 metric combinations tested, with mean R² = 0.93. Directional anisotropy matches the CODE findings, with East-West exceeding North-South by 2–22% at short distances ($\lt$500 km). A critical audit confirms this is robust to distance bias: E-W pairs are 13 km longer than N-S pairs (a bias <em>against</em> the signal), and distance-matching strengthens the ratio.
 </p>
 
 <p>
-    The correlation length in raw data (λ ≈ 700–1,100 km) is shorter than in precise products (λ ≈ 4,000 km), consistent with ionospheric noise masking the long-range structure. When ionospheric effects are removed (Ionofree mode), the raw correlation length increases, supporting a "Ladder of Precision" where the signal scale converges toward the CODE benchmark as noise is mitigated. Orbital velocity coupling is detected at r = −0.763 (nominal 5.4σ; ≈2.8σ autocorrelation-corrected in Paper 3) in multi-GNSS mode, and the directional scan recovers RA = 8°, Dec = +5° under the corrected orbital-velocity convention — ~160° from the CMB apex as an arrow, ~20° from the dipole axis, and ~4° from the aphelion velocity tangent — consistent with the 25-year analysis. The signal therefore exists in the fundamental observables and is difficult to attribute solely to tested processing artifacts.
+ The correlation length in raw data (λ ≈ 700–1,100 km) is shorter than in precise products (λ ≈ 1,925–4,549 km across multi-GNSS MGEX and single-constellation IGS/CODE solutions, anchored near ~4,000 km), consistent with ionospheric noise masking the long-range structure. When ionospheric effects are removed (Ionofree mode), the raw correlation length increases, supporting a "Ladder of Precision" where the signal scale converges toward the CODE benchmark as noise is mitigated. Orbital velocity coupling is detected at r = −0.763 (nominal 5.4σ; ≈2.8σ autocorrelation-corrected in Paper 3) in multi-GNSS mode, and the directional scan recovers RA = 8°, Dec = +5° under the corrected orbital-velocity convention — ~160° from the CMB apex as an arrow, ~20° from the dipole axis, and ~4° from the aphelion velocity tangent — consistent with the 25-year analysis. The signal therefore exists in the fundamental observables and is difficult to attribute solely to tested processing artifacts.
 </p>
 
 <h2>3.2 Ionospheric Hypothesis</h2>
 
 <p>
-    If the signal were ionospheric in origin—driven by solar activity modulating electron density along signal paths—it should correlate with solar cycle variations. The 25-year baseline spans Solar Cycles 23, 24, and 25, encompassing three solar maxima (2001, 2014, 2024) and two deep minima, providing substantial leverage for this test.
+ If the signal were ionospheric in origin—driven by solar activity modulating electron density along signal paths—it should correlate with solar cycle variations. The 25-year baseline spans Solar Cycles 23, 24, and 25, encompassing three solar maxima (2001, 2014, 2024) and two deep minima, providing substantial leverage for this test.
 </p>
 
 <p>
-    The correlation between the signal and the Solar Flux Index is r ≈ 0, indicating no significant relationship. The correlation length λ remains stable across solar maxima within uncertainty bounds. Moreover, the signal persists in the dual-frequency ionosphere-free L1+L2 combination (λ = 1,069 km, R² = 0.969), and excluding high-ionosphere periods improves the signal by 21–23%. This last observation indicates that the ionosphere suppresses rather than creates the correlation. A simple ionospheric origin is therefore strongly disfavoured by these controls.
+ The correlation between the signal and the Solar Flux Index is r ≈ 0, indicating no significant relationship. The correlation length λ remains stable across solar maxima within uncertainty bounds. Moreover, the signal persists in the dual-frequency ionosphere-free L1+L2 combination (λ = 1,069 km, R² = 0.969), and excluding high-ionosphere periods improves the signal by 21–23%. This last observation indicates that the ionosphere suppresses rather than creates the correlation. A simple ionospheric origin is therefore strongly disfavoured by these controls.
 </p>
 
 <h2>3.3 Geomagnetic Hypothesis</h2>
 
 <p>
-    If the signal were driven by geomagnetic storms affecting clock electronics or signal propagation, it should vary systematically with geomagnetic activity. Stratification by GFZ Kp index data across all 72 metric combinations yields median Δλ ≈ −1% at the primary threshold (Kp $\lt$ 3 versus Kp ≥ 3), with 60 of 72 tests falling within ±5% across all station filters and processing modes. No systematic deviation appears at higher storm thresholds (Kp ≥ 4, Kp ≥ 5). The signal is therefore geomagnetically invariant.
+ If the signal were driven by geomagnetic storms affecting clock electronics or signal propagation, it should vary systematically with geomagnetic activity. Stratification by GFZ Kp index data across all 72 metric combinations yields median Δλ ≈ −1% at the primary threshold (Kp $\lt$ 3 versus Kp ≥ 3), with 60 of 72 tests falling within ±5% across all station filters and processing modes. No systematic deviation appears at higher storm thresholds (Kp ≥ 4, Kp ≥ 5). The signal is therefore geomagnetically invariant.
 </p>
 
 <h2>3.4 Tropospheric Hypothesis</h2>
 
 <p>
-    If the signal were tropospheric in origin—driven by water vapor or pressure variations that correlate spatially—stations at high altitude (with thinner atmospheric columns) should show systematically different correlation lengths than sea-level stations.
+ If the signal were tropospheric in origin—driven by water vapor or pressure variations that correlate spatially—stations at high altitude (with thinner atmospheric columns) should show systematically different correlation lengths than sea-level stations.
 </p>
 
 <p>
-    Analysis of 360 regressions spanning global and latitude-controlled altitude quintiles reveals that only 3.1% exhibit p $\lt$ 0.05 slopes, consistent with chance expectation. The Q5/Q1 ratio (highest to lowest altitude quintile) has median 0.97 (IQR 0.76–1.27), indicating that low-altitude and high-altitude stations yield statistically indistinguishable λ values.
+ Analysis of 360 regressions spanning global and latitude-controlled altitude quintiles reveals that only 3.1% exhibit p $\lt$ 0.05 slopes, consistent with chance expectation. The Q5/Q1 ratio (highest to lowest altitude quintile) has median 0.97 (IQR 0.76–1.27), indicating that low-altitude and high-altitude stations yield statistically indistinguishable λ values.
 </p>
 
 <p>
-    The tropospheric column depth varies by approximately 20–30% between sea-level and high-altitude stations. If the correlation structure were tropospheric, one would expect systematic increase in λ at high altitude, latitude dependence correlated with tropopause height, and seasonal modulation correlated with monsoon patterns. None of these signatures are observed. The signal is altitude-invariant, consistent with a phenomenon operating at gravitational potential scales (~6,400 km) rather than atmospheric scales (~10 km).
+ The tropospheric column depth varies by approximately 20–30% between sea-level and high-altitude stations. If the correlation structure were tropospheric, one would expect systematic increase in λ at high altitude, latitude dependence correlated with tropopause height, and seasonal modulation correlated with monsoon patterns. None of these signatures are observed. The signal is altitude-invariant, consistent with a phenomenon operating at gravitational potential scales (~6,400 km) rather than atmospheric scales (~10 km).
 </p>
 
 <p>
-    <strong>Comprehensive Test Summary:</strong> The altitude independence test represents one component of a broader testing framework spanning 388 independent statistical tests across multiple analysis families. False Discovery Rate correction (FDR-BH: 52.3%, Hierarchical Empirical Bayes: 39.7%, Bonferroni: 40.0%) demonstrates robustness against multiple comparison artifacts. This extensive empirical testing, combined with cross-center consistency (cross-centre coefficient of variation ≈ 13% on the exponential λ<sub>T</sub> triplet (CODE, IGS, ESA; §2.1)), establishes that the observed correlations survive rigorous scrutiny across independent processing pipelines, environmental conditions, and statistical frameworks.
+ <strong>Comprehensive Test Summary:</strong> The altitude independence test represents one component of a broader testing framework spanning 388 independent statistical tests across multiple analysis families. False Discovery Rate correction (FDR-BH: 52.3%, Hierarchical Empirical Bayes: 39.7%, Bonferroni: 40.0%) demonstrates robustness against multiple comparison artifacts. This extensive empirical testing, combined with cross-center consistency (cross-centre coefficient of variation ≈ 13% on the exponential λ<sub>T</sub> triplet (CODE, IGS, ESA; §2.1)), establishes that the observed correlations survive rigorous scrutiny across independent processing pipelines, environmental conditions, and statistical frameworks.
 </p>
 
 <h2>3.5 Long-Period Stability</h2>
 
 <p>
-    If the signal were a transient artifact of the analysis window, it would not persist across the full 25.3-year baseline or couple coherently to long-period geophysical phenomena.
+ If the signal were a transient artifact of the analysis window, it would not persist across the full 25.3-year baseline or couple coherently to long-period geophysical phenomena.
 </p>
 
 <p>
-    The data reveal coupling to multiple geophysical cycles. The 18.6-year lunar nutation shows preliminary R² = 0.6523 in exact circular-mean phase coordinates (0.5920 pair-weighted; F-test p = 0.0086 with N = 12 phase bins; 100,000-shuffle permutation p = 0.0014). Only 1.36 cycles are observed, so each phase bin carries at most two independent cycle realizations and fuller red-noise validation remains necessary. The physical semiannual component at 182.625 days shows R² = 0.9261 (0.9253 pair-weighted; F-test p = 8.1×10<sup>−6</sup>; 100,000-shuffle permutation p = 0.00013) over 50 complete cycles. On identical unfiltered data, the 175.7-day GPS draconitic/2 control gives R² = 0.3593 and permutation p = 0.133; the physical period is favoured by 8.74× in daily forced-sinusoid variance and 8.75× in weighted Lomb–Scargle power. The Chandler wobble (433 days) shows R² = 0.096 with phase stability of 0.72 across more than 21 cycles. Core signatures—correlation length, anisotropy, and orbital coupling—remain consistent across the full 25-year span. The phase-bin tests do not treat the 165 million station-pair observations as independent; the semiannual same-data period control separately discriminates the physical period from the GPS draconitic harmonic.
+ The data reveal coupling to multiple geophysical cycles. The 18.6-year lunar nutation shows preliminary R² = 0.6523 in exact circular-mean phase coordinates (0.5920 pair-weighted; F-test p = 0.0086 with N = 12 phase bins; 100,000-shuffle permutation p = 0.0010). Only 1.36 cycles are observed, so each phase bin carries at most two independent cycle realizations and fuller red-noise validation remains necessary. The physical semiannual component at 182.625 days shows R² = 0.9261 (0.9253 pair-weighted; F-test p = 8.1×10<sup>−6</sup>; 100,000-shuffle permutation p = 0.00013) over 50 complete cycles. On identical unfiltered data, the 175.7-day GPS draconitic/2 control gives R² = 0.3593 and permutation p = 0.133; the physical period is favoured by 8.74× in daily forced-sinusoid variance and 8.75× in weighted Lomb–Scargle power. The Chandler wobble (433 days) shows R² = 0.096 with phase stability of 0.72 across more than 21 cycles. Core signatures—correlation length, anisotropy, and orbital coupling—remain consistent across the full 25-year span. The phase-bin tests do not treat the 165 million station-pair observations as independent; the semiannual same-data period control separately discriminates the physical period from the GPS draconitic harmonic.
 </p>
 
 <h2>3.6 Most Plausible Remaining Conventional Explanation</h2>
 
 <p>
-    The strongest remaining conventional hypothesis is that the observed correlations arise from a presently unmodeled, long-baseline GNSS systematic that survives both network adjustment and raw SPP processing. This section defines the exact cumulative constraints that any such systematic must satisfy simultaneously across the completed test battery.
+ The strongest remaining conventional hypothesis is that the observed correlations arise from a presently unmodeled, long-baseline GNSS systematic that survives both network adjustment and raw SPP processing. This section defines the exact cumulative constraints that any such systematic must satisfy simultaneously across the completed test battery.
 </p>
 
 <p>
-    <strong>The Hypothesis:</strong> A sophisticated, distance-dependent systematic error exists in GNSS observations that: (1) produces exponential decay with λ ≈ 4,000 km; (2) exhibits East-West/North-South anisotropy ratio of 2.16; (3) couples to Earth's orbital velocity with r = −0.888; (4) reproduces an annual phase near Earth's aphelion velocity tangent while the CMB-apex template is anti-phase; (5) produces repeatable seasonal-window coherence modulation in the planetary event catalogue without mass scaling; (6) couples to 18.6-year lunar nutation and the semiannual coherence component; (7) survives independent processing by CODE, IGS, and ESA; (8) persists in raw RINEX data processed with broadcast ephemerides only; and (9) retains compatible distance structure across 72 non-independent metric combinations, with metric-dependent response.
+ <strong>The Hypothesis:</strong> A sophisticated, distance-dependent systematic error exists in GNSS observations that: (1) produces exponential decay with λ ≈ 4,000 km; (2) exhibits East-West/North-South anisotropy ratio of 2.16; (3) couples to Earth's orbital velocity with r = −0.888; (4) reproduces an annual phase near Earth's aphelion velocity tangent while the CMB-apex template is anti-phase; (5) produces repeatable seasonal-window coherence modulation in the planetary event catalogue without mass scaling; (6) couples to 18.6-year lunar nutation and the semiannual coherence component; (7) survives independent processing by CODE, IGS, and ESA; (8) persists in raw RINEX data processed with broadcast ephemerides only; and (9) retains compatible distance structure across 72 non-independent metric combinations, with metric-dependent response.
 </p>
 
 <p>
-    <strong>Constraints from Tests:</strong> Each test step constrains this hypothesis without claiming impossibility:
+ <strong>Constraints from Tests:</strong> Each test step constrains this hypothesis without claiming impossibility:
 </p>
 
 <ul>
-    <li><strong>Multi-center consistency (R² = 0.92–0.97, cross-centre CV ≈ 13% on the exponential λ<sub>T</sub> triplet (§2.1)):</strong> The systematic must be present in three software- and estimator-diverse product families (Bernese, the IGS combination product, NAPEOS) within the shared IGS tracking ecosystem. This excludes center-specific artifacts but does not exclude shared-network, constellation-geometry, or datum-convention systematics, nor systematics inherent to GNSS observation geometry or satellite constellation design.</li>
-    <li><strong>Raw RINEX test (all combinations, t-stats up to 112):</strong> The systematic must survive Single Point Positioning with broadcast ephemerides, which processes each station independently without network adjustment. This excludes network-adjustment artifacts but does not exclude systematics in the broadcast ephemeris itself (the "ephemeris loophole" addressed in Section 6.3.1.1).</li>
-    <li><strong>25-year temporal stability:</strong> The systematic must persist across satellite constellation changes, hardware upgrades, and processing methodology evolution spanning 1.4 complete cycles of the 18.6-year lunar nutation. This excludes transient artifacts but does not exclude systematics tied to fundamental GNSS geometry.</li>
-    <li><strong>Annual-phase recovery:</strong> The systematic must reproduce a phase near Earth's aphelion velocity tangent. The directed CMB-apex template is anti-phase and the Solar Apex is null. An annually phased direction tracking orbital velocity is geometrically difficult to explain through satellite constellation geometry but remains a possible confound if an unrecognized coupling exists between GNSS observation geometry and Earth's heliocentric motion.</li>
+ <li><strong>Multi-center consistency (R² = 0.92–0.97, cross-centre CV ≈ 13% on the exponential λ<sub>T</sub> triplet (§2.1)):</strong> The systematic must be present in three software- and estimator-diverse product families (Bernese, the IGS combination product, NAPEOS) within the shared IGS tracking ecosystem. This excludes center-specific artifacts but does not exclude shared-network, constellation-geometry, or datum-convention systematics, nor systematics inherent to GNSS observation geometry or satellite constellation design.</li>
+ <li><strong>Raw RINEX test (all combinations, t-stats up to 112):</strong> The systematic must survive Single Point Positioning with broadcast ephemerides, which processes each station independently without network adjustment. This excludes network-adjustment artifacts but does not exclude systematics in the broadcast ephemeris itself (the "ephemeris loophole" addressed in Section 6.3.1.1).</li>
+ <li><strong>25-year temporal stability:</strong> The systematic must persist across satellite constellation changes, hardware upgrades, and processing methodology evolution spanning 1.4 complete cycles of the 18.6-year lunar nutation. This excludes transient artifacts but does not exclude systematics tied to fundamental GNSS geometry.</li>
+ <li><strong>Annual-phase recovery:</strong> The systematic must reproduce a phase near Earth's aphelion velocity tangent. The directed CMB-apex template is anti-phase and the Solar Apex is null. An annually phased direction tracking orbital velocity is geometrically difficult to explain through satellite constellation geometry but remains a possible confound if an unrecognized coupling exists between GNSS observation geometry and Earth's heliocentric motion.</li>
 </ul>
 
 <p>
-    <strong>Remaining Possibility:</strong> The most plausible remaining conventional explanation is a systematic tied to the fundamental geometry of GNSS satellite constellations that couples to Earth's motion through space in a way not previously recognized. Such a systematic would need to produce all observed signatures through a single coherent mechanism—a requirement that becomes increasingly implausible as the number of convergent signatures grows, but cannot be definitively excluded without independent check through non-GNSS methods (the SLR provenance check, the orbit-projection forward model, and the triangle holonomy test).
+ <strong>Remaining Possibility:</strong> The most plausible remaining conventional explanation is a systematic tied to the fundamental geometry of GNSS satellite constellations that couples to Earth's motion through space in a way not previously recognized. Such a systematic would need to produce all observed signatures through a single coherent mechanism—a requirement that becomes increasingly implausible as the number of convergent signatures grows, but cannot be definitively excluded without independent check through non-GNSS methods (the SLR provenance check, the orbit-projection forward model, and the triangle holonomy test).
 </p>
 
 <p>
-    <strong>Path to Resolution:</strong> Definitive exclusion of this hypothesis requires: (1) SLR check (Section 6.3.1.1) to close the GNSS-product branch of the ephemeris loophole, with the generic orbit-projection branch closed by the physical-confound forward model or an orbit-free clock channel; (2) independently processed per-constellation cross-check recovering the same finite covariance family and band ordering across GPS, GLONASS, Galileo, and BeiDou while allowing product- and estimator-dependent scales; and (3) triangle holonomy test (Section 6.3.3) providing direct measurement of synchronization non-closure. Until these tests are completed, the possibility of an unrecognized GNSS systematic, however implausible given the convergence of evidence, cannot be completely excluded.
+ <strong>Path to Resolution:</strong> Definitive exclusion of this hypothesis requires: (1) SLR check (Section 6.3.1.1) to close the GNSS-product branch of the ephemeris loophole, with the generic orbit-projection branch closed by the physical-confound forward model or an orbit-free clock channel; (2) independently processed per-constellation cross-check recovering the same finite covariance family and band ordering across GPS, GLONASS, Galileo, and BeiDou while allowing product- and estimator-dependent scales; and (3) triangle holonomy test (Section 6.3.3) providing direct measurement of synchronization non-closure. Until these tests are completed, the possibility of an unrecognized GNSS systematic, however implausible given the convergence of evidence, cannot be completely excluded.
 </p>
 
 <h2>3.7 SLR Check: Optical Sensitivity and Sampling Controls</h2>
@@ -100,164 +100,164 @@
 <h2>3.8 Why the Signal Was Not Previously Identified</h2>
 
 <p>
-    The correlation structure documented here has been present in GNSS data since the network's inception but was systematically removed by processing algorithms optimized for positioning accuracy rather than fundamental physics characterization. Three factors explain why it was not identified earlier.
+ The correlation structure documented here has been present in GNSS data since the network's inception but was systematically removed by processing algorithms optimized for positioning accuracy rather than fundamental physics characterization. Three factors explain why it was not identified earlier.
 </p>
 
 <p>
-    Standard GNSS processing is designed to eliminate correlations, not to characterize them. The processing chain includes network adjustment (which removes common-mode signals), Kalman filtering (which smooths residuals toward zero-mean white noise), reference frame alignment (which forces consistency with ITRF, absorbing systematic offsets), and outlier rejection (which discards data points deviating from expected behavior).
+ Standard GNSS processing is designed to eliminate correlations, not to characterize them. The processing chain includes network adjustment (which removes common-mode signals), Kalman filtering (which smooths residuals toward zero-mean white noise), reference frame alignment (which forces consistency with ITRF, absorbing systematic offsets), and outlier rejection (which discards data points deviating from expected behavior).
 </p>
 
 <p>
-    The correlation structure detected in this analysis is precisely what these algorithms are designed to remove. From the perspective of positioning accuracy, this is appropriate—the signal degrades positioning solutions. From the perspective of fundamental physics, however, it constitutes signal that reveals underlying structure.
+ The correlation structure detected in this analysis is precisely what these algorithms are designed to remove. From the perspective of positioning accuracy, this is appropriate—the signal degrades positioning solutions. From the perspective of fundamental physics, however, it constitutes signal that reveals underlying structure.
 </p>
 
 <p>
-    The present analysis examines the residuals that standard processing discards, employing phase-coherent cross-spectral methods that preserve correlation structure. The signal was present throughout the history of GNSS operation but was categorized as systematic error rather than physical phenomenon.
+ The present analysis examines the residuals that standard processing discards, employing phase-coherent cross-spectral methods that preserve correlation structure. The signal was present throughout the history of GNSS operation but was categorized as systematic error rather than physical phenomenon.
 </p>
 
 <h2>3.9 Summary of Excluded Hypotheses</h2>
 
 <p>
-    Table 3 summarizes the artifact hypotheses tested and their outcomes.
+ Table 3 summarizes the artifact hypotheses tested and their outcomes.
 </p>
 
 <table>
-    <caption>Table 3. Summary of artifact hypotheses and test results.</caption>
-    <thead>
-        <tr>
-            <th>Hypothesis</th>
-            <th>Test</th>
-            <th>Result</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Processing artifact</td>
-            <td>Raw RINEX/SPP</td>
-            <td>Signal persists (all combinations)</td>
-        </tr>
-        <tr>
-            <td>Ionospheric</td>
-            <td>25-year solar cycle</td>
-            <td>No correlation (r ≈ 0)</td>
-        </tr>
-        <tr>
-            <td>Tropospheric</td>
-            <td>Altitude stratification</td>
-            <td>No altitude dependence (Q5/Q1 = 0.97)</td>
-        </tr>
-        <tr>
-            <td>Geomagnetic</td>
-            <td>Kp stratification</td>
-            <td>Near-invariant (Δλ ≈ −1%)</td>
-        </tr>
-        <tr>
-            <td>Tidal forcing</td>
-            <td>GM/r² and GM/r³ scaling</td>
-            <td>Neither force nor tidal scaling (p &gt; 0.5)</td>
-        </tr>
-        <tr>
-            <td>Random noise</td>
-            <td>Shuffle test</td>
-            <td>30× R² ratio (real vs. shuffled)</td>
-        </tr>
-        <tr>
-            <td>Center-specific bias</td>
-            <td>Multi-center consistency</td>
-            <td>Cross-centre CV ≈ 13% on the exponential λ<sub>T</sub> triplet (§2.1)</td>
-        </tr>
-    </tbody>
+ <caption>Table 3. Summary of artifact hypotheses and test results.</caption>
+ <thead>
+ <tr>
+ <th>Hypothesis</th>
+ <th>Test</th>
+ <th>Result</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Processing artifact</td>
+ <td>Raw RINEX/SPP</td>
+ <td>Signal persists (all combinations)</td>
+ </tr>
+ <tr>
+ <td>Ionospheric</td>
+ <td>25-year solar cycle</td>
+ <td>No correlation (r ≈ 0)</td>
+ </tr>
+ <tr>
+ <td>Tropospheric</td>
+ <td>Altitude stratification</td>
+ <td>No altitude dependence (Q5/Q1 = 0.97)</td>
+ </tr>
+ <tr>
+ <td>Geomagnetic</td>
+ <td>Kp stratification</td>
+ <td>Near-invariant (Δλ ≈ −1%)</td>
+ </tr>
+ <tr>
+ <td>Tidal forcing</td>
+ <td>GM/r² and GM/r³ scaling</td>
+ <td>Neither force nor tidal scaling (p &gt; 0.5)</td>
+ </tr>
+ <tr>
+ <td>Random noise</td>
+ <td>Shuffle test</td>
+ <td>30× R² ratio (real vs. shuffled)</td>
+ </tr>
+ <tr>
+ <td>Center-specific bias</td>
+ <td>Multi-center consistency</td>
+ <td>Cross-centre CV ≈ 13% on the exponential λ<sub>T</sub> triplet (§2.1)</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    The tests are complementary but not statistically independent; several are derived from the same underlying GNSS covariance data. The signal survives all challenges, constraining viable explanations to physical mechanisms operating at planetary scales with velocity-dependent, preferred-axis geometry.
+ The tests are complementary but not statistically independent; several are derived from the same underlying GNSS covariance data. The signal survives all challenges, constraining viable explanations to physical mechanisms operating at planetary scales with velocity-dependent, preferred-axis geometry.
 </p>
 
 <h2>3.10 Evidence Tier Classification</h2>
 
 <p>
-    The convergent signatures supporting the Temporal Topology interpretation
-    span two tiers of timing-network evidence plus an orthogonal optical-domain
-    check, reflecting both statistical strength and resilience to alternative
-    explanations.
+ The convergent signatures supporting the Temporal Topology interpretation
+ span two tiers of timing-network evidence plus an orthogonal optical-domain
+ check, reflecting both statistical strength and resilience to alternative
+ explanations.
 </p>
 
 <table>
-    <caption>Table 4. Evidence tier classification of convergent signatures.</caption>
-    <thead>
-        <tr>
-            <th>Tier</th>
-            <th>Signature</th>
-            <th>Statistical Strength</th>
-            <th>Artifact Resilience</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td><strong>Tier B</strong><br>(Primary timing-network evidence)</td>
-            <td>Exponential spatial decay</td>
-            <td>R² = 0.92–0.97</td>
-            <td>Survives all processing modes; raw RINEX confirmed</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>East-West/North-South anisotropy</td>
-            <td>Ratio 2.16, p $\lt$ 10<sup>−15</sup></td>
-            <td>Cross-center validated; multi-constellation</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>Orbital velocity coupling</td>
-            <td>r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051)</td>
-            <td>Phase-stable over 25 years; multi-constellation</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>Preferred-direction recovery</td>
-            <td>annual phase near aphelion tangent on CODE and RINEX; CMB apex anti-phase; Solar Apex null; MGEX scan projection-degenerate</td>
-            <td>orbit-coupled axis; direction product-unstable</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>Semiannual coherence component</td>
-            <td>R² = 0.9261 at 182.625 d, F-test p = 8.1×10<sup>−6</sup>; permutation p = 0.00013</td>
-            <td>50+ cycles; same-data 175.7 d control R² = 0.3593, p = 0.133</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>Planetary event catalogue (bounded channel)</td>
-            <td>56/156 events ≥2σ (descriptive); 47 eligible oppositions null under estimator- and season-matched controls (1.07×, p = 0.43; same-DOY p = 0.69); continuous r = +0.116, p = 0.012</td>
-            <td>GM/r² and GM/r³ scaling null bounds unmodelled transient perturbations; catalogue excess reproduced by calendar position (Paper 3)</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>18.6-year lunar nutation</td>
-            <td>R² = 0.6523 exact-phase (0.5920 pair-weighted), F-test p = 0.0086; permutation p = 0.0014</td>
-            <td>Preliminary: 1.36 cycles; longer baseline and fuller red-noise validation needed</td>
-        </tr>
-        <tr>
-            <td></td>
-            <td>Selectivity profile (null results)</td>
-            <td>Solar rotation: null; Tides: null</td>
-            <td>Demonstrates physical specificity</td>
-        </tr>
-        <tr>
-            <td><strong>Tier C</strong><br>(Optical-domain consistency check)</td>
-            <td>SLR spectral bound; exploratory correlations</td>
-            <td>10.12 stitched / 3.03 Lomb–Scargle vs. white null (4.35 / 1.05), bounded below red-noise families; δA &lt; 1.82×10<sup>−8</sup></td>
-            <td>Instrument-orthogonal; passive retroreflectors; same conformal clock channel</td>
-        </tr>
-    </tbody>
+ <caption>Table 4. Evidence tier classification of convergent signatures.</caption>
+ <thead>
+ <tr>
+ <th>Tier</th>
+ <th>Signature</th>
+ <th>Statistical Strength</th>
+ <th>Artifact Resilience</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td><strong>Tier B</strong><br>(Primary timing-network evidence)</td>
+ <td>Exponential spatial decay</td>
+ <td>R² = 0.92–0.97</td>
+ <td>Survives all processing modes; raw RINEX confirmed</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>East-West/North-South anisotropy</td>
+ <td>Ratio 2.16, p $\lt$ 10<sup>−15</sup></td>
+ <td>Cross-center validated; multi-constellation</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>Orbital velocity coupling</td>
+ <td>r = −0.888 (non-overlapping 30d subsets p = 1.19×10⁻⁵–7.51×10⁻⁴ [3.37–4.38σ]; boxcar N<sub>eff</sub> = 11.33, p = 2.00×10⁻⁴ [3.72σ], MC p<sub>2s</sub> = 1.5×10⁻⁵ [4.33σ]; residual AR(1) MC p<sub>2s</sub> = 6.5×10⁻⁵ [3.99σ]; conditional FFT dir. 0.080 / IAAFT 0.051)</td>
+ <td>Phase-stable over 25 years; multi-constellation</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>Preferred-direction recovery</td>
+ <td>annual phase near aphelion tangent on CODE and RINEX; CMB apex anti-phase; Solar Apex null; MGEX scan projection-degenerate</td>
+ <td>orbit-coupled axis; direction product-unstable</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>Semiannual coherence component</td>
+ <td>R² = 0.9261 at 182.625 d, F-test p = 8.1×10<sup>−6</sup>; permutation p = 0.00013</td>
+ <td>50+ cycles; same-data 175.7 d control R² = 0.3593, p = 0.133</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>Planetary event catalogue (bounded channel)</td>
+ <td>56/128 historical completed fits; 68/156 after interior-initialization replay (descriptive only); 47 eligible oppositions null under estimator- and season-matched controls (1.07×, p = 0.43; same-DOY p = 0.69); continuous r = +0.116, p = 0.012</td>
+ <td>GM/r² and GM/r³ scaling null bounds unmodelled transient perturbations; catalogue excess reproduced by calendar position (Paper 3)</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>18.6-year lunar nutation</td>
+ <td>R² = 0.6523 exact-phase (0.5920 pair-weighted), F-test p = 0.0086; permutation p = 0.0010</td>
+ <td>Preliminary: 1.36 cycles; longer baseline and fuller red-noise validation needed</td>
+ </tr>
+ <tr>
+ <td></td>
+ <td>Selectivity profile (null results)</td>
+ <td>Solar rotation: null; Tides: null</td>
+ <td>Demonstrates physical specificity</td>
+ </tr>
+ <tr>
+ <td><strong>Tier C</strong><br>(Optical-domain consistency check)</td>
+ <td>SLR spectral bound; exploratory correlations</td>
+ <td>10.12 stitched / 3.03 Lomb–Scargle vs. white null (4.35 / 1.05), bounded below red-noise families; δA &lt; 1.82×10<sup>−8</sup></td>
+ <td>Instrument-orthogonal; passive retroreflectors; same conformal clock channel</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    Tier B signatures constitute the foundational timing-network evidence: they are
-    detected with high statistical confidence across all GNSS test modes and
-    processing pipelines. Tier C provides an instrument-level optical-domain check
-    using an independent measurement technology and orbit-determination chain; it is consistent with the
-    timing-network results but probes the same conformal clock sector rather
-    than a second physical channel, and does not carry the same statistical weight owing
-    to sparser station coverage and asymmetric global distribution. The pattern
-    across both tiers consistently favors a velocity-dependent, preferred-axis
-    geometric mechanism over conventional explanations.
+ Tier B signatures constitute the foundational timing-network evidence: they are
+ detected with high statistical confidence across all GNSS test modes and
+ processing pipelines. Tier C provides an instrument-level optical-domain check
+ using an independent measurement technology and orbit-determination chain; it is consistent with the
+ timing-network results but probes the same conformal clock sector rather
+ than a second physical channel, and does not carry the same statistical weight owing
+ to sparser station coverage and asymmetric global distribution. The pattern
+ across both tiers consistently favors a velocity-dependent, preferred-axis
+ geometric mechanism over conventional explanations.
 </p>

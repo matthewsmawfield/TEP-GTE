@@ -1,9 +1,9 @@
 {
-  "version": "0.9",
+  "version": "0.10",
   "codename": "Singapore",
-  "date": "2026-12-15",
+  "date": "2026-12-27",
   "description": "Paper 5: Global Time Echoes: Empirical Synthesis",
   "doi": "10.5281/zenodo.18004832",
-  "previous_version": "0.8",
+  "previous_version": "0.9",
   "paper": "5"
 }
